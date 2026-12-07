@@ -1,0 +1,931 @@
+[
+ {
+  "id": "wooden_club",
+  "name": "Clava de Madeira",
+  "type": "weapon",
+  "slot": "weapon",
+  "description": "Um tronco bem talhado, grosso numa ponta. A primeira arma de todo caçador da tribo.",
+  "icon": "club",
+  "color": "#a8723a",
+  "stackable": false,
+  "maxStack": 1,
+  "value": 5,
+  "rarity": "common",
+  "stats": {
+   "attack": 3
+  },
+  "weapon": {
+   "range": 44,
+   "arc": 110,
+   "cooldown": 460
+  },
+  "visual": "club"
+ },
+ {
+  "id": "stone_axe",
+  "name": "Machado de Pedra",
+  "type": "weapon",
+  "slot": "weapon",
+  "description": "Lasca de sílex presa ao cabo com tendões. Pesado, mas devastador.",
+  "icon": "axe",
+  "color": "#8d939c",
+  "stackable": false,
+  "maxStack": 1,
+  "value": 70,
+  "rarity": "uncommon",
+  "stats": {
+   "attack": 8
+  },
+  "weapon": {
+   "range": 50,
+   "arc": 120,
+   "cooldown": 430
+  },
+  "visual": "axe"
+ },
+ {
+  "id": "bone_spear",
+  "name": "Lança de Osso",
+  "type": "weapon",
+  "slot": "weapon",
+  "description": "Haste longa com ponta de osso afiado. Alcança mais longe, mas num arco bem menor.",
+  "icon": "spear",
+  "color": "#eadfc0",
+  "stackable": false,
+  "maxStack": 1,
+  "value": 90,
+  "rarity": "uncommon",
+  "stats": {
+   "attack": 10
+  },
+  "weapon": {
+   "range": 72,
+   "arc": 46,
+   "cooldown": 540
+  },
+  "visual": "spear"
+ },
+ {
+  "id": "hide_vest",
+  "name": "Colete de Couro Cru",
+  "type": "armor",
+  "slot": "body",
+  "description": "Couro de dinossauro costurado com tiras de tendão. Fedido, mas resistente.",
+  "icon": "vest",
+  "color": "#a8703c",
+  "stackable": false,
+  "maxStack": 1,
+  "value": 40,
+  "rarity": "common",
+  "stats": {
+   "defense": 3,
+   "maxHp": 10
+  },
+  "visual": "1"
+ },
+ {
+  "id": "skull_helm",
+  "name": "Elmo de Crânio",
+  "type": "armor",
+  "slot": "head",
+  "description": "O crânio de um pequeno predador, usado como elmo. Assusta os inimigos (e os amigos).",
+  "icon": "skullhelm",
+  "color": "#eadfc0",
+  "stackable": false,
+  "maxStack": 1,
+  "value": 55,
+  "rarity": "uncommon",
+  "stats": {
+   "defense": 3
+  },
+  "visual": "1"
+ },
+ {
+  "id": "tooth_amulet",
+  "name": "Amuleto de Dente",
+  "type": "armor",
+  "slot": "accessory",
+  "description": "Um dente enorme preso a um cordão. Os antigos dizem que guia os passos do caçador.",
+  "icon": "amulet",
+  "color": "#f1e8c8",
+  "stackable": false,
+  "maxStack": 1,
+  "value": 120,
+  "rarity": "rare",
+  "stats": {
+   "speed": 12,
+   "maxEnergy": 15
+  }
+ },
+ {
+  "id": "healing_salve",
+  "name": "Pasta Curativa",
+  "type": "consumable",
+  "description": "Argila, ervas e gordura num pote de barro. Restaura 50 de vida e estanca sangramento e veneno (espera de 7s).",
+  "icon": "pot",
+  "color": "#c8643c",
+  "stackable": true,
+  "maxStack": 20,
+  "value": 25,
+  "rarity": "common",
+  "use": {
+   "heal": 50,
+   "cure": [
+    "bleed",
+    "poison"
+   ],
+   "cooldown": 7
+  }
+ },
+ {
+  "id": "stamina_brew",
+  "name": "Infusão de Raízes",
+  "type": "consumable",
+  "description": "Raízes amargas fervidas em casca de fruta. Restaura 60 de energia.",
+  "icon": "pot",
+  "color": "#6fbf5a",
+  "stackable": true,
+  "maxStack": 20,
+  "value": 30,
+  "rarity": "common",
+  "use": {
+   "energy": 60,
+   "cure": [
+    "slow"
+   ]
+  }
+ },
+ {
+  "id": "roasted_meat",
+  "name": "Carne Assada",
+  "type": "consumable",
+  "description": "Carne passada no fogo. Restaura 20 de vida. Cozinhe carne crua numa fogueira!",
+  "icon": "meat",
+  "color": "#b5502e",
+  "stackable": true,
+  "maxStack": 20,
+  "value": 8,
+  "rarity": "common",
+  "use": {
+   "heal": 20,
+   "cooldown": 5
+  }
+ },
+ {
+  "id": "raw_meat",
+  "name": "Carne Crua",
+  "type": "resource",
+  "description": "Um pedaço sangrento. Leve a uma fogueira para cozinhar (tecla de interação).",
+  "icon": "meat",
+  "color": "#e0706a",
+  "stackable": true,
+  "maxStack": 99,
+  "value": 3,
+  "rarity": "common"
+ },
+ {
+  "id": "herb",
+  "name": "Erva Medicinal",
+  "type": "resource",
+  "description": "Folhas amargas usadas pela curandeira nas pastas e infusões.",
+  "icon": "leaf",
+  "color": "#5fbf4f",
+  "stackable": true,
+  "maxStack": 99,
+  "value": 4,
+  "rarity": "common"
+ },
+ {
+  "id": "wood",
+  "name": "Lenha",
+  "type": "resource",
+  "description": "Galhos secos, bons para manter a fogueira acesa.",
+  "icon": "log",
+  "color": "#8a5a30",
+  "stackable": true,
+  "maxStack": 99,
+  "value": 2,
+  "rarity": "common"
+ },
+ {
+  "id": "flint",
+  "name": "Sílex",
+  "type": "resource",
+  "description": "Pedra que solta faíscas e lasca em gumes afiados.",
+  "icon": "flint",
+  "color": "#6f747e",
+  "stackable": true,
+  "maxStack": 99,
+  "value": 3,
+  "rarity": "common"
+ },
+ {
+  "id": "raptor_claw",
+  "name": "Garra de Raptor",
+  "type": "resource",
+  "description": "A garra em foice do pé de um raptor. Curva, afiada e orgulho de caçador.",
+  "icon": "claw",
+  "color": "#f1e8c8",
+  "stackable": true,
+  "maxStack": 99,
+  "value": 12,
+  "rarity": "common"
+ },
+ {
+  "id": "ptero_wing",
+  "name": "Membrana de Pterossauro",
+  "type": "resource",
+  "description": "Pele fina e resistente de asa de pterossauro.",
+  "icon": "wing",
+  "color": "#9a7a50",
+  "stackable": true,
+  "maxStack": 99,
+  "value": 9,
+  "rarity": "common"
+ },
+ {
+  "id": "trike_horn",
+  "name": "Chifre de Tricerátops",
+  "type": "resource",
+  "description": "Um chifre pesado e rugoso.",
+  "icon": "horn",
+  "color": "#eadfc0",
+  "stackable": true,
+  "maxStack": 99,
+  "value": 14,
+  "rarity": "common"
+ },
+ {
+  "id": "saber_fang",
+  "name": "Presa de Dente-de-Sabre",
+  "type": "resource",
+  "description": "Uma presa do tamanho de uma mão. Muito valiosa.",
+  "icon": "tusk",
+  "color": "#f4efe0",
+  "stackable": true,
+  "maxStack": 99,
+  "value": 18,
+  "rarity": "uncommon"
+ },
+ {
+  "id": "trex_tooth",
+  "name": "Dente de T-Rex",
+  "type": "resource",
+  "description": "Um dente serrilhado maior que uma faca. Troféu de um verdadeiro rei-caçador.",
+  "icon": "tooth",
+  "color": "#f4efe0",
+  "stackable": true,
+  "maxStack": 20,
+  "value": 80,
+  "rarity": "rare"
+ },
+ {
+  "stackable": true,
+  "maxStack": 99,
+  "rarity": "common",
+  "value": 6,
+  "id": "hide",
+  "name": "Couro Cru",
+  "type": "resource",
+  "description": "Pele grossa arrancada de um dinossauro. Base de toda armadura.",
+  "icon": "pelt",
+  "color": "#a8703c"
+ },
+ {
+  "stackable": true,
+  "maxStack": 99,
+  "rarity": "common",
+  "value": 8,
+  "id": "big_bone",
+  "name": "Osso Grande",
+  "type": "resource",
+  "description": "Um osso pesado e resistente, ótimo para armas e armaduras.",
+  "icon": "bone",
+  "color": "#efe6cc"
+ },
+ {
+  "stackable": true,
+  "maxStack": 99,
+  "rarity": "uncommon",
+  "value": 12,
+  "id": "dino_scale",
+  "name": "Escama de Dinossauro",
+  "type": "resource",
+  "description": "Escama dura como pedra.",
+  "icon": "scale",
+  "color": "#6fa86a"
+ },
+ {
+  "stackable": true,
+  "maxStack": 99,
+  "rarity": "uncommon",
+  "value": 20,
+  "id": "amber",
+  "name": "Âmbar",
+  "type": "resource",
+  "description": "Resina fossilizada que guarda a luz do sol.",
+  "icon": "amber",
+  "color": "#e8a64c"
+ },
+ {
+  "stackable": true,
+  "maxStack": 99,
+  "rarity": "common",
+  "value": 14,
+  "id": "venom_gland",
+  "name": "Glândula de Veneno",
+  "type": "resource",
+  "description": "Cheira mal e pinga um líquido esverdeado.",
+  "icon": "gland",
+  "color": "#8fd65a"
+ },
+ {
+  "stackable": true,
+  "maxStack": 99,
+  "rarity": "common",
+  "value": 10,
+  "id": "swamp_lotus",
+  "name": "Lótus do Pântano",
+  "type": "resource",
+  "description": "Flor azulada que cresce em águas paradas. Medicinal.",
+  "icon": "lotus",
+  "color": "#7fb8e8"
+ },
+ {
+  "stackable": true,
+  "maxStack": 99,
+  "rarity": "uncommon",
+  "value": 18,
+  "id": "obsidian",
+  "name": "Obsidiana",
+  "type": "resource",
+  "description": "Vidro vulcânico negro, afiado como um gume.",
+  "icon": "crystal",
+  "color": "#2a2634"
+ },
+ {
+  "stackable": true,
+  "maxStack": 20,
+  "rarity": "rare",
+  "value": 60,
+  "id": "spino_sail",
+  "name": "Vela de Espinossauro",
+  "type": "resource",
+  "description": "A membrana colorida das costas do gigante do pântano.",
+  "icon": "sail",
+  "color": "#d0583a"
+ },
+ {
+  "stackable": true,
+  "maxStack": 5,
+  "rarity": "rare",
+  "value": 0,
+  "id": "totem_fragment_swamp",
+  "name": "Fragmento do Totem: Pântano",
+  "type": "resource",
+  "description": "Um pedaço de pedra rúnica que pulsa baixinho.",
+  "icon": "shard",
+  "color": "#5fe0d0"
+ },
+ {
+  "stackable": true,
+  "maxStack": 5,
+  "rarity": "rare",
+  "value": 0,
+  "id": "totem_fragment_bones",
+  "name": "Fragmento do Totem: Ossos",
+  "type": "resource",
+  "description": "Um pedaço de pedra rúnica, frio como osso.",
+  "icon": "shard",
+  "color": "#e8e0c8"
+ },
+ {
+  "stackable": true,
+  "maxStack": 5,
+  "rarity": "rare",
+  "value": 0,
+  "id": "magma_heart",
+  "name": "Coração de Magma",
+  "type": "resource",
+  "description": "Uma pedra incandescente que bate como um coração.",
+  "icon": "heart",
+  "color": "#ff6a22"
+ },
+ {
+  "stackable": true,
+  "maxStack": 20,
+  "rarity": "uncommon",
+  "value": 60,
+  "id": "greater_salve",
+  "name": "Pasta Curativa Forte",
+  "type": "consumable",
+  "description": "Argila, âmbar e ervas raras. Restaura 100 de vida.",
+  "icon": "pot",
+  "color": "#e8a64c",
+  "use": {
+   "heal": 100,
+   "cure": [
+    "bleed",
+    "poison"
+   ],
+   "cooldown": 9
+  }
+ },
+ {
+  "stackable": true,
+  "maxStack": 20,
+  "rarity": "uncommon",
+  "value": 40,
+  "id": "hunter_stew",
+  "name": "Ensopado de Caçador",
+  "type": "consumable",
+  "description": "Carne, ervas e raízes. Restaura 80 de vida e 30 de energia.",
+  "icon": "meat",
+  "color": "#c9783a",
+  "use": {
+   "heal": 80,
+   "energy": 30,
+   "cure": [
+    "bleed"
+   ],
+   "cooldown": 10
+  }
+ },
+ {
+  "stackable": false,
+  "maxStack": 1,
+  "rarity": "common",
+  "value": 30,
+  "id": "flint_knife",
+  "name": "Faca de Sílex",
+  "type": "weapon",
+  "slot": "weapon",
+  "description": "Leve e rápida: ataca quase o dobro, mas alcança pouco.",
+  "icon": "knife",
+  "color": "#8d939c",
+  "stats": {
+   "attack": 5
+  },
+  "weapon": {
+   "range": 34,
+   "arc": 100,
+   "cooldown": 280,
+   "energy": 5,
+   "knockback": 90
+  },
+  "visual": "dagger"
+ },
+ {
+  "stackable": false,
+  "maxStack": 1,
+  "rarity": "uncommon",
+  "value": 70,
+  "id": "hunter_sling",
+  "name": "Funda do Caçador",
+  "type": "weapon",
+  "slot": "weapon",
+  "description": "Arremessa pedras à distância. Gasta bastante energia.",
+  "icon": "sling",
+  "color": "#a8723a",
+  "stats": {
+   "attack": 9
+  },
+  "weapon": {
+   "range": 280,
+   "arc": 20,
+   "cooldown": 650,
+   "energy": 12,
+   "knockback": 120,
+   "ranged": {
+    "speed": 380
+   }
+  },
+  "visual": "sling"
+ },
+ {
+  "stackable": false,
+  "maxStack": 1,
+  "rarity": "uncommon",
+  "value": 95,
+  "id": "stone_maul",
+  "name": "Marreta de Pedra",
+  "type": "weapon",
+  "slot": "weapon",
+  "description": "Lenta e pesada: empurra tudo que acerta em um grande arco.",
+  "icon": "maul",
+  "color": "#8d939c",
+  "stats": {
+   "attack": 22
+  },
+  "weapon": {
+   "range": 54,
+   "arc": 150,
+   "cooldown": 900,
+   "energy": 16,
+   "knockback": 340
+  },
+  "visual": "maul"
+ },
+ {
+  "stackable": false,
+  "maxStack": 1,
+  "rarity": "uncommon",
+  "value": 110,
+  "id": "claw_blade",
+  "name": "Lâmina de Garra",
+  "type": "weapon",
+  "slot": "weapon",
+  "description": "Garras de raptor presas a um cabo. Rápida e afiada.",
+  "icon": "knife",
+  "color": "#f1e8c8",
+  "stats": {
+   "attack": 13
+  },
+  "weapon": {
+   "range": 38,
+   "arc": 110,
+   "cooldown": 340,
+   "energy": 6,
+   "knockback": 110
+  },
+  "visual": "dagger"
+ },
+ {
+  "stackable": false,
+  "maxStack": 1,
+  "rarity": "rare",
+  "value": 150,
+  "id": "fang_spear",
+  "name": "Lança de Presa",
+  "type": "weapon",
+  "slot": "weapon",
+  "description": "Ponta de presa de dente-de-sabre. Longa e mortal.",
+  "icon": "spear",
+  "color": "#f4efe0",
+  "stats": {
+   "attack": 17
+  },
+  "weapon": {
+   "range": 80,
+   "arc": 42,
+   "cooldown": 520,
+   "energy": 9,
+   "knockback": 160
+  },
+  "visual": "spear"
+ },
+ {
+  "stackable": false,
+  "maxStack": 1,
+  "rarity": "rare",
+  "value": 190,
+  "id": "obsidian_axe",
+  "name": "Machado de Obsidiana",
+  "type": "weapon",
+  "slot": "weapon",
+  "description": "Gume de vidro vulcânico: corta couro de dinossauro como manteiga.",
+  "icon": "axe",
+  "color": "#2a2634",
+  "stats": {
+   "attack": 26
+  },
+  "weapon": {
+   "range": 54,
+   "arc": 125,
+   "cooldown": 470,
+   "energy": 11,
+   "knockback": 180
+  },
+  "visual": "axe"
+ },
+ {
+  "stackable": false,
+  "maxStack": 1,
+  "rarity": "rare",
+  "value": 320,
+  "id": "rex_cleaver",
+  "name": "Cutelo do Rei Tirano",
+  "type": "weapon",
+  "slot": "weapon",
+  "description": "Forjado com dentes de T-Rex e obsidiana. Esmaga qualquer coisa.",
+  "icon": "maul",
+  "color": "#efe6cc",
+  "stats": {
+   "attack": 36
+  },
+  "weapon": {
+   "range": 58,
+   "arc": 130,
+   "cooldown": 580,
+   "energy": 14,
+   "knockback": 260
+  },
+  "visual": "maul"
+ },
+ {
+  "stackable": false,
+  "maxStack": 1,
+  "rarity": "uncommon",
+  "value": 60,
+  "id": "bone_plate",
+  "name": "Peitoral de Ossos",
+  "type": "armor",
+  "slot": "body",
+  "description": "Costelas de dinossauro amarradas com couro. Pesado e firme.",
+  "icon": "vest",
+  "color": "#efe6cc",
+  "stats": {
+   "defense": 6,
+   "maxHp": 15
+  },
+  "visual": "2"
+ },
+ {
+  "stackable": false,
+  "maxStack": 1,
+  "rarity": "rare",
+  "value": 160,
+  "id": "scale_mail",
+  "name": "Couraça de Escamas",
+  "type": "armor",
+  "slot": "body",
+  "description": "Escamas sobrepostas, como a pele de um dilofossauro.",
+  "icon": "vest",
+  "color": "#6fa86a",
+  "stats": {
+   "defense": 9,
+   "maxHp": 25
+  },
+  "visual": "3"
+ },
+ {
+  "stackable": false,
+  "maxStack": 1,
+  "rarity": "rare",
+  "value": 320,
+  "id": "rex_mantle",
+  "name": "Manto de Rex",
+  "type": "armor",
+  "slot": "body",
+  "description": "Couro de tiranossauro: o orgulho de um rei-caçador.",
+  "icon": "vest",
+  "color": "#7a5a3a",
+  "stats": {
+   "defense": 14,
+   "maxHp": 40,
+   "maxEnergy": 10
+  },
+  "visual": "4"
+ },
+ {
+  "stackable": false,
+  "maxStack": 1,
+  "rarity": "uncommon",
+  "value": 60,
+  "id": "horn_helm",
+  "name": "Elmo de Chifres",
+  "type": "armor",
+  "slot": "head",
+  "description": "Dois chifres de tricerátops em um crânio reforçado.",
+  "icon": "skullhelm",
+  "color": "#eadfc0",
+  "stats": {
+   "defense": 5
+  },
+  "visual": "2"
+ },
+ {
+  "stackable": false,
+  "maxStack": 1,
+  "rarity": "rare",
+  "value": 280,
+  "id": "rex_helm",
+  "name": "Elmo de Crânio de Rex",
+  "type": "armor",
+  "slot": "head",
+  "description": "Metade do crânio de um tiranossauro. Assusta até dinossauros.",
+  "icon": "skullhelm",
+  "color": "#d8cfb0",
+  "stats": {
+   "defense": 8,
+   "maxHp": 20
+  },
+  "visual": "3"
+ },
+ {
+  "stackable": false,
+  "maxStack": 1,
+  "rarity": "common",
+  "value": 30,
+  "id": "hide_boots",
+  "name": "Botas de Couro",
+  "type": "armor",
+  "slot": "boots",
+  "description": "Couro cru enrolado nos pés. Silenciosas.",
+  "icon": "boots",
+  "color": "#a8703c",
+  "stats": {
+   "defense": 1,
+   "speed": 6
+  },
+  "visual": "1"
+ },
+ {
+  "stackable": false,
+  "maxStack": 1,
+  "rarity": "uncommon",
+  "value": 120,
+  "id": "raptor_boots",
+  "name": "Botas de Raptor",
+  "type": "armor",
+  "slot": "boots",
+  "description": "Leves como o salto de um raptor.",
+  "icon": "boots",
+  "color": "#c8643c",
+  "stats": {
+   "defense": 2,
+   "speed": 16
+  },
+  "visual": "2"
+ },
+ {
+  "stackable": false,
+  "maxStack": 1,
+  "rarity": "common",
+  "value": 50,
+  "id": "wood_shield",
+  "name": "Escudo de Madeira",
+  "type": "armor",
+  "slot": "shield",
+  "description": "Tábuas e couro. Desvia parte dos golpes.",
+  "icon": "shield",
+  "color": "#a8723a",
+  "stats": {
+   "defense": 2,
+   "block": 0.1
+  },
+  "visual": "1"
+ },
+ {
+  "stackable": false,
+  "maxStack": 1,
+  "rarity": "rare",
+  "value": 180,
+  "id": "trike_shield",
+  "name": "Escudo de Tricerátops",
+  "type": "armor",
+  "slot": "shield",
+  "description": "A gola óssea de um tricerátops. Bloqueia muita coisa.",
+  "icon": "shield",
+  "color": "#c98a62",
+  "stats": {
+   "defense": 5,
+   "block": 0.2
+  },
+  "visual": "2"
+ },
+ {
+  "stackable": false,
+  "maxStack": 1,
+  "rarity": "uncommon",
+  "value": 110,
+  "id": "amber_charm",
+  "name": "Amuleto de Âmbar",
+  "type": "armor",
+  "slot": "accessory",
+  "description": "Um inseto preso na luz do sol. Fortalece o corpo.",
+  "icon": "amulet",
+  "color": "#e8a64c",
+  "stats": {
+   "maxHp": 25,
+   "defense": 1
+  }
+ },
+ {
+  "stackable": false,
+  "maxStack": 1,
+  "rarity": "uncommon",
+  "value": 130,
+  "id": "fang_necklace",
+  "name": "Colar de Presas",
+  "type": "armor",
+  "slot": "accessory",
+  "description": "Presas de dente-de-sabre num cordão. Aumenta a fúria.",
+  "icon": "amulet",
+  "color": "#f4efe0",
+  "stats": {
+   "attack": 4,
+   "speed": 6
+  }
+ },
+ {
+  "stackable": false,
+  "maxStack": 1,
+  "rarity": "rare",
+  "value": 350,
+  "id": "magma_charm",
+  "name": "Amuleto de Magma",
+  "type": "armor",
+  "slot": "accessory",
+  "description": "Uma fagulha do coração do vulcão. Queima em suas mãos.",
+  "icon": "amulet",
+  "color": "#ff6a22",
+  "stats": {
+   "attack": 7,
+   "maxHp": 25,
+   "maxEnergy": 10
+  }
+ },
+ {
+  "stackable": true,
+  "maxStack": 20,
+  "rarity": "uncommon",
+  "value": 40,
+  "id": "raptor_egg",
+  "name": "Ovo de Raptor",
+  "type": "resource",
+  "description": "Um ovo grande e pintado, ainda quente. A tribo paga bem por ele.",
+  "icon": "egg",
+  "color": "#d8c8a8"
+ },
+ {
+  "stackable": true,
+  "maxStack": 99,
+  "rarity": "uncommon",
+  "value": 30,
+  "id": "dimetro_sail",
+  "name": "Vela de Dimetrodonte",
+  "type": "resource",
+  "description": "A vela das costas de um dimetrodonte, cheia de nervuras.",
+  "icon": "sail",
+  "color": "#d8783a"
+ },
+ {
+  "stackable": true,
+  "maxStack": 99,
+  "rarity": "common",
+  "value": 22,
+  "id": "scorpion_stinger",
+  "name": "Ferrão de Escorpião",
+  "type": "resource",
+  "description": "Ferrão preto que ainda pinga veneno.",
+  "icon": "claw",
+  "color": "#7a3a8a"
+ },
+ {
+  "stackable": true,
+  "maxStack": 99,
+  "rarity": "uncommon",
+  "value": 35,
+  "id": "carno_horn",
+  "name": "Chifre de Carnotauro",
+  "type": "resource",
+  "description": "Chifre curto e grosso do predador mais bravo da planície.",
+  "icon": "horn",
+  "color": "#c9a07a"
+ },
+ {
+  "stackable": true,
+  "maxStack": 99,
+  "rarity": "common",
+  "value": 6,
+  "id": "galli_feather",
+  "name": "Pena de Gallimimus",
+  "type": "resource",
+  "description": "Pena macia e rápida como o bicho que a perdeu.",
+  "icon": "feather",
+  "color": "#e8a86a"
+ },
+ {
+  "stackable": true,
+  "maxStack": 99,
+  "rarity": "common",
+  "value": 25,
+  "id": "para_crest",
+  "name": "Crista de Parassaurolofo",
+  "type": "resource",
+  "description": "Um pedaço da crista oca que ressoa como trombeta.",
+  "icon": "horn",
+  "color": "#6fa8c8"
+ },
+ {
+  "stackable": true,
+  "maxStack": 20,
+  "rarity": "uncommon",
+  "value": 35,
+  "id": "antidote",
+  "name": "Antídoto de Lótus",
+  "type": "consumable",
+  "description": "Cura veneno e sangramento. Restaura 15 de vida.",
+  "icon": "pot",
+  "color": "#7fb8e8",
+  "use": {
+   "heal": 15,
+   "cure": [
+    "poison",
+    "bleed"
+   ],
+   "cooldown": 4
+  }
+ }
+]

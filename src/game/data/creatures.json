@@ -1,0 +1,1129 @@
+[
+ {
+  "id": "compy",
+  "name": "Compsognathus",
+  "sprite": "compy",
+  "hp": 16,
+  "damage": 5,
+  "speed": 68,
+  "behavior": "aggressive",
+  "aggroRange": 100,
+  "attackRange": 18,
+  "attackCooldown": 1200,
+  "attackWindup": 300,
+  "leash": 260,
+  "patrolRadius": 80,
+  "size": 7,
+  "xp": 8,
+  "gold": [
+   1,
+   3
+  ],
+  "drops": [
+   {
+    "item": "raw_meat",
+    "chance": 0.6,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "healing_salve",
+    "chance": 0.04,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "hide",
+    "chance": 0.2,
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "respawn": 40,
+  "pack": 230,
+  "flank": true,
+  "moves": [
+   {
+    "kind": "bite",
+    "weight": 1,
+    "range": 20,
+    "windup": 260
+   },
+   {
+    "kind": "lunge",
+    "weight": 0.8,
+    "dash": 64,
+    "windup": 300,
+    "damage": 0.9,
+    "minRange": 36,
+    "maxRange": 100
+   }
+  ]
+ },
+ {
+  "id": "raptor",
+  "name": "Velociraptor",
+  "sprite": "raptor",
+  "hp": 38,
+  "damage": 11,
+  "speed": 112,
+  "behavior": "aggressive",
+  "aggroRange": 160,
+  "attackRange": 26,
+  "attackCooldown": 1100,
+  "attackWindup": 300,
+  "leash": 380,
+  "patrolRadius": 110,
+  "size": 9,
+  "xp": 18,
+  "gold": [
+   2,
+   6
+  ],
+  "drops": [
+   {
+    "item": "raptor_claw",
+    "chance": 0.55,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "raw_meat",
+    "chance": 0.5,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "hide",
+    "chance": 0.5,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "dino_scale",
+    "chance": 0.12,
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "respawn": 60,
+  "pack": 280,
+  "flank": true,
+  "moves": [
+   {
+    "kind": "bite",
+    "weight": 1,
+    "range": 30,
+    "windup": 280
+   },
+   {
+    "kind": "lunge",
+    "weight": 1.2,
+    "dash": 110,
+    "windup": 360,
+    "damage": 1.15,
+    "status": "bleed",
+    "statusChance": 0.5,
+    "minRange": 55,
+    "maxRange": 150
+   }
+  ]
+ },
+ {
+  "id": "ptero",
+  "name": "Pteranodonte",
+  "sprite": "ptero",
+  "hp": 20,
+  "damage": 8,
+  "speed": 120,
+  "behavior": "aggressive",
+  "aggroRange": 150,
+  "attackRange": 24,
+  "attackCooldown": 900,
+  "attackWindup": 250,
+  "leash": 330,
+  "patrolRadius": 130,
+  "size": 8,
+  "flying": true,
+  "xp": 12,
+  "gold": [
+   1,
+   4
+  ],
+  "drops": [
+   {
+    "item": "ptero_wing",
+    "chance": 0.5,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "stamina_brew",
+    "chance": 0.06,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "amber",
+    "chance": 0.05,
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "respawn": 50,
+  "moves": [
+   {
+    "kind": "swoop",
+    "weight": 1,
+    "dash": 150,
+    "windup": 420,
+    "damage": 1.1,
+    "minRange": 60,
+    "maxRange": 190
+   },
+   {
+    "kind": "bite",
+    "weight": 0.6,
+    "range": 24,
+    "windup": 250
+   }
+  ]
+ },
+ {
+  "id": "smilodon",
+  "name": "Tigre-dentes-de-sabre",
+  "sprite": "smilodon",
+  "hp": 60,
+  "damage": 16,
+  "speed": 100,
+  "behavior": "aggressive",
+  "aggroRange": 150,
+  "attackRange": 30,
+  "attackCooldown": 1300,
+  "attackWindup": 400,
+  "leash": 360,
+  "patrolRadius": 100,
+  "size": 10,
+  "xp": 32,
+  "gold": [
+   4,
+   10
+  ],
+  "drops": [
+   {
+    "item": "saber_fang",
+    "chance": 0.5,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "raw_meat",
+    "chance": 0.7,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "hide",
+    "chance": 0.6,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "big_bone",
+    "chance": 0.4,
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "respawn": 80,
+  "moves": [
+   {
+    "kind": "bite",
+    "weight": 1,
+    "range": 34,
+    "windup": 320,
+    "status": "bleed",
+    "statusChance": 0.55
+   },
+   {
+    "kind": "lunge",
+    "weight": 1,
+    "dash": 120,
+    "windup": 420,
+    "damage": 1.35,
+    "status": "bleed",
+    "statusChance": 0.7,
+    "minRange": 60,
+    "maxRange": 160
+   }
+  ]
+ },
+ {
+  "id": "trike",
+  "name": "Tricerátops",
+  "sprite": "trike",
+  "hp": 90,
+  "damage": 15,
+  "speed": 70,
+  "behavior": "defensive",
+  "aggroRange": 0,
+  "attackRange": 34,
+  "attackCooldown": 1800,
+  "attackWindup": 600,
+  "leash": 340,
+  "patrolRadius": 90,
+  "size": 13,
+  "xp": 40,
+  "gold": [
+   5,
+   12
+  ],
+  "drops": [
+   {
+    "item": "trike_horn",
+    "chance": 0.5,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "raw_meat",
+    "chance": 0.9,
+    "min": 1,
+    "max": 3
+   },
+   {
+    "item": "hide",
+    "chance": 0.7,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "big_bone",
+    "chance": 0.5,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "dino_scale",
+    "chance": 0.15,
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "respawn": 90,
+  "moves": [
+   {
+    "kind": "charge",
+    "weight": 1,
+    "dash": 230,
+    "windup": 700,
+    "damage": 1.5,
+    "status": "stun",
+    "statusChance": 0.5,
+    "minRange": 80,
+    "maxRange": 260,
+    "recover": 1.5
+   },
+   {
+    "kind": "stomp",
+    "weight": 0.9,
+    "radius": 62,
+    "windup": 650,
+    "damage": 0.8,
+    "maxRange": 70
+   }
+  ]
+ },
+ {
+  "id": "trex",
+  "name": "Tiranossauro Rex",
+  "sprite": "trex",
+  "hp": 165,
+  "damage": 28,
+  "speed": 62,
+  "behavior": "aggressive",
+  "aggroRange": 170,
+  "attackRange": 44,
+  "attackCooldown": 2200,
+  "attackWindup": 800,
+  "leash": 320,
+  "patrolRadius": 60,
+  "size": 15,
+  "xp": 110,
+  "gold": [
+   15,
+   30
+  ],
+  "drops": [
+   {
+    "item": "trex_tooth",
+    "chance": 0.7,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "raw_meat",
+    "chance": 1,
+    "min": 2,
+    "max": 3
+   },
+   {
+    "item": "healing_salve",
+    "chance": 0.4,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "big_bone",
+    "chance": 0.9,
+    "min": 1,
+    "max": 3
+   },
+   {
+    "item": "hide",
+    "chance": 1,
+    "min": 2,
+    "max": 3
+   },
+   {
+    "item": "dino_scale",
+    "chance": 0.5,
+    "min": 1,
+    "max": 2
+   }
+  ],
+  "respawn": 150,
+  "moves": [
+   {
+    "kind": "bite",
+    "weight": 1,
+    "range": 60,
+    "windup": 820
+   },
+   {
+    "kind": "stomp",
+    "weight": 0.8,
+    "radius": 96,
+    "windup": 900,
+    "damage": 0.75,
+    "status": "stun",
+    "statusChance": 0.6,
+    "maxRange": 100
+   }
+  ],
+  "enragedMoves": [
+   {
+    "kind": "lunge",
+    "weight": 1,
+    "dash": 130,
+    "windup": 520,
+    "damage": 1.2,
+    "minRange": 70,
+    "maxRange": 190
+   }
+  ]
+ },
+ {
+  "behavior": "aggressive",
+  "id": "dilo",
+  "name": "Dilofossauro",
+  "sprite": "dilo",
+  "hp": 44,
+  "damage": 12,
+  "speed": 92,
+  "aggroRange": 190,
+  "attackRange": 26,
+  "attackCooldown": 1700,
+  "attackWindup": 500,
+  "leash": 360,
+  "patrolRadius": 100,
+  "size": 9,
+  "xp": 30,
+  "gold": [
+   3,
+   8
+  ],
+  "ranged": {
+   "range": 190,
+   "speed": 250,
+   "damage": 14,
+   "color": "#8fd65a"
+  },
+  "drops": [
+   {
+    "item": "venom_gland",
+    "chance": 0.5,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "raw_meat",
+    "chance": 0.6,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "dino_scale",
+    "chance": 0.35,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "hide",
+    "chance": 0.4,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "amber",
+    "chance": 0.06,
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "respawn": 70,
+  "moves": [
+   {
+    "kind": "spit",
+    "weight": 1,
+    "windup": 520,
+    "status": "poison",
+    "statusChance": 0.9,
+    "minRange": 60
+   },
+   {
+    "kind": "bite",
+    "weight": 0.5,
+    "range": 28,
+    "windup": 300
+   }
+  ]
+ },
+ {
+  "behavior": "defensive",
+  "id": "ankylo",
+  "name": "Anquilossauro",
+  "sprite": "ankylo",
+  "hp": 190,
+  "damage": 22,
+  "speed": 55,
+  "aggroRange": 0,
+  "attackRange": 40,
+  "attackCooldown": 2000,
+  "attackWindup": 700,
+  "leash": 320,
+  "patrolRadius": 80,
+  "size": 14,
+  "xp": 58,
+  "gold": [
+   8,
+   16
+  ],
+  "drops": [
+   {
+    "item": "dino_scale",
+    "chance": 0.6,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "big_bone",
+    "chance": 0.6,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "raw_meat",
+    "chance": 1,
+    "min": 1,
+    "max": 3
+   },
+   {
+    "item": "hide",
+    "chance": 0.7,
+    "min": 1,
+    "max": 2
+   }
+  ],
+  "respawn": 100,
+  "moves": [
+   {
+    "kind": "sweep",
+    "weight": 1,
+    "radius": 72,
+    "windup": 800,
+    "damage": 1.25,
+    "maxRange": 80,
+    "knockback": 300
+   }
+  ]
+ },
+ {
+  "behavior": "aggressive",
+  "id": "spino",
+  "name": "Espinossauro",
+  "sprite": "spino",
+  "hp": 520,
+  "damage": 34,
+  "speed": 80,
+  "aggroRange": 230,
+  "attackRange": 52,
+  "attackCooldown": 1700,
+  "attackWindup": 650,
+  "leash": 420,
+  "patrolRadius": 50,
+  "size": 17,
+  "xp": 420,
+  "gold": [
+   60,
+   90
+  ],
+  "boss": true,
+  "enrage": true,
+  "summon": {
+   "creature": "dilo",
+   "count": 2
+  },
+  "drops": [
+   {
+    "item": "totem_fragment_swamp",
+    "chance": 1,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "spino_sail",
+    "chance": 0.6,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "raw_meat",
+    "chance": 1,
+    "min": 3,
+    "max": 5
+   },
+   {
+    "item": "big_bone",
+    "chance": 1,
+    "min": 2,
+    "max": 4
+   },
+   {
+    "item": "dino_scale",
+    "chance": 1,
+    "min": 3,
+    "max": 5
+   },
+   {
+    "item": "greater_salve",
+    "chance": 0.5,
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "respawn": 0,
+  "moves": [
+   {
+    "kind": "bite",
+    "weight": 1,
+    "range": 58,
+    "windup": 650
+   },
+   {
+    "kind": "sweep",
+    "weight": 0.8,
+    "radius": 96,
+    "windup": 600,
+    "damage": 0.85,
+    "maxRange": 100
+   },
+   {
+    "kind": "lunge",
+    "weight": 1,
+    "dash": 150,
+    "windup": 560,
+    "damage": 1.2,
+    "minRange": 70,
+    "maxRange": 190
+   }
+  ],
+  "enragedMoves": [
+   {
+    "kind": "stomp",
+    "weight": 1,
+    "radius": 120,
+    "windup": 800,
+    "damage": 0.8,
+    "status": "stun",
+    "statusChance": 0.6,
+    "maxRange": 130
+   }
+  ]
+ },
+ {
+  "behavior": "defensive",
+  "id": "ankylo_elder",
+  "name": "Anquilossauro Ancião",
+  "sprite": "ankylo",
+  "tint": "#ffd8a8",
+  "scale": 1.5,
+  "hp": 760,
+  "damage": 38,
+  "speed": 52,
+  "aggroRange": 0,
+  "attackRange": 56,
+  "attackCooldown": 2300,
+  "attackWindup": 900,
+  "leash": 420,
+  "patrolRadius": 40,
+  "size": 21,
+  "xp": 520,
+  "gold": [
+   70,
+   110
+  ],
+  "boss": true,
+  "enrage": true,
+  "summon": {
+   "creature": "compy",
+   "count": 4
+  },
+  "drops": [
+   {
+    "item": "totem_fragment_bones",
+    "chance": 1,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "dino_scale",
+    "chance": 1,
+    "min": 4,
+    "max": 7
+   },
+   {
+    "item": "big_bone",
+    "chance": 1,
+    "min": 4,
+    "max": 6
+   },
+   {
+    "item": "raw_meat",
+    "chance": 1,
+    "min": 3,
+    "max": 5
+   },
+   {
+    "item": "greater_salve",
+    "chance": 0.6,
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "respawn": 0,
+  "moves": [
+   {
+    "kind": "sweep",
+    "weight": 1,
+    "radius": 96,
+    "windup": 900,
+    "damage": 1.2,
+    "maxRange": 105,
+    "knockback": 340
+   }
+  ],
+  "enragedMoves": [
+   {
+    "kind": "stomp",
+    "weight": 1,
+    "radius": 130,
+    "windup": 900,
+    "damage": 0.9,
+    "status": "stun",
+    "statusChance": 0.7,
+    "maxRange": 140
+   }
+  ]
+ },
+ {
+  "behavior": "aggressive",
+  "id": "rex_alpha",
+  "name": "Rex Alfa, Rei da Caldeira",
+  "sprite": "trex",
+  "tint": "#ffb890",
+  "scale": 1.35,
+  "hp": 1150,
+  "damage": 46,
+  "speed": 74,
+  "aggroRange": 260,
+  "attackRange": 58,
+  "attackCooldown": 1700,
+  "attackWindup": 750,
+  "leash": 480,
+  "patrolRadius": 40,
+  "size": 21,
+  "xp": 900,
+  "gold": [
+   150,
+   220
+  ],
+  "boss": true,
+  "enrage": true,
+  "summon": {
+   "creature": "raptor",
+   "count": 4
+  },
+  "drops": [
+   {
+    "item": "magma_heart",
+    "chance": 1,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "trex_tooth",
+    "chance": 1,
+    "min": 2,
+    "max": 3
+   },
+   {
+    "item": "big_bone",
+    "chance": 1,
+    "min": 4,
+    "max": 6
+   },
+   {
+    "item": "hide",
+    "chance": 1,
+    "min": 4,
+    "max": 6
+   },
+   {
+    "item": "greater_salve",
+    "chance": 0.8,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "raw_meat",
+    "chance": 1,
+    "min": 3,
+    "max": 5
+   }
+  ],
+  "respawn": 0,
+  "moves": [
+   {
+    "kind": "bite",
+    "weight": 1,
+    "range": 64,
+    "windup": 750
+   },
+   {
+    "kind": "stomp",
+    "weight": 0.9,
+    "radius": 110,
+    "windup": 850,
+    "damage": 0.8,
+    "status": "stun",
+    "statusChance": 0.6,
+    "maxRange": 120
+   },
+   {
+    "kind": "charge",
+    "weight": 0.8,
+    "dash": 220,
+    "windup": 700,
+    "damage": 1.3,
+    "status": "stun",
+    "statusChance": 0.5,
+    "minRange": 90,
+    "maxRange": 260,
+    "recover": 1.4
+   }
+  ]
+ },
+ {
+  "behavior": "skittish",
+  "id": "galli",
+  "name": "Gallimimus",
+  "sprite": "galli",
+  "hp": 28,
+  "damage": 6,
+  "speed": 150,
+  "aggroRange": 190,
+  "attackRange": 18,
+  "attackCooldown": 1200,
+  "attackWindup": 300,
+  "leash": 300,
+  "patrolRadius": 120,
+  "size": 8,
+  "xp": 14,
+  "gold": [
+   1,
+   3
+  ],
+  "drops": [
+   {
+    "item": "raw_meat",
+    "chance": 1,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "galli_feather",
+    "chance": 0.6,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "hide",
+    "chance": 0.25,
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "respawn": 70
+ },
+ {
+  "behavior": "peaceful",
+  "id": "para",
+  "name": "Parassaurolofo",
+  "sprite": "para",
+  "hp": 80,
+  "damage": 9,
+  "speed": 95,
+  "aggroRange": 170,
+  "attackRange": 30,
+  "attackCooldown": 1500,
+  "attackWindup": 500,
+  "leash": 320,
+  "patrolRadius": 100,
+  "size": 12,
+  "xp": 20,
+  "gold": [
+   2,
+   5
+  ],
+  "drops": [
+   {
+    "item": "raw_meat",
+    "chance": 1,
+    "min": 2,
+    "max": 3
+   },
+   {
+    "item": "hide",
+    "chance": 0.6,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "para_crest",
+    "chance": 0.4,
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "respawn": 90
+ },
+ {
+  "behavior": "aggressive",
+  "id": "dimetro",
+  "name": "Dimetrodonte",
+  "sprite": "dimetro",
+  "hp": 85,
+  "damage": 17,
+  "speed": 80,
+  "aggroRange": 150,
+  "attackRange": 32,
+  "attackCooldown": 1500,
+  "attackWindup": 450,
+  "leash": 320,
+  "patrolRadius": 90,
+  "size": 11,
+  "xp": 42,
+  "gold": [
+   5,
+   12
+  ],
+  "moves": [
+   {
+    "kind": "bite",
+    "weight": 1,
+    "range": 34,
+    "windup": 420,
+    "status": "bleed",
+    "statusChance": 0.55
+   },
+   {
+    "kind": "lunge",
+    "weight": 0.8,
+    "dash": 80,
+    "windup": 500,
+    "damage": 1.2,
+    "minRange": 50,
+    "maxRange": 130
+   }
+  ],
+  "drops": [
+   {
+    "item": "dimetro_sail",
+    "chance": 0.55,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "raw_meat",
+    "chance": 0.8,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "hide",
+    "chance": 0.5,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "big_bone",
+    "chance": 0.3,
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "respawn": 90
+ },
+ {
+  "behavior": "aggressive",
+  "id": "carno",
+  "name": "Carnotauro",
+  "sprite": "carno",
+  "hp": 140,
+  "damage": 26,
+  "speed": 94,
+  "aggroRange": 190,
+  "attackRange": 36,
+  "attackCooldown": 1500,
+  "attackWindup": 500,
+  "leash": 380,
+  "patrolRadius": 90,
+  "size": 13,
+  "xp": 85,
+  "gold": [
+   10,
+   22
+  ],
+  "moves": [
+   {
+    "kind": "charge",
+    "weight": 1.2,
+    "dash": 240,
+    "windup": 620,
+    "damage": 1.4,
+    "status": "stun",
+    "statusChance": 0.45,
+    "minRange": 90,
+    "maxRange": 270,
+    "recover": 1.4
+   },
+   {
+    "kind": "bite",
+    "weight": 1,
+    "range": 44,
+    "windup": 520
+   }
+  ],
+  "drops": [
+   {
+    "item": "carno_horn",
+    "chance": 0.5,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "raw_meat",
+    "chance": 1,
+    "min": 2,
+    "max": 3
+   },
+   {
+    "item": "hide",
+    "chance": 0.6,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "big_bone",
+    "chance": 0.5,
+    "min": 1,
+    "max": 2
+   }
+  ],
+  "respawn": 110
+ },
+ {
+  "behavior": "aggressive",
+  "id": "scorpion",
+  "name": "Escorpião Gigante",
+  "sprite": "scorpion",
+  "hp": 46,
+  "damage": 11,
+  "speed": 84,
+  "aggroRange": 130,
+  "attackRange": 26,
+  "attackCooldown": 1100,
+  "attackWindup": 320,
+  "leash": 300,
+  "patrolRadius": 80,
+  "size": 9,
+  "xp": 28,
+  "gold": [
+   3,
+   8
+  ],
+  "moves": [
+   {
+    "kind": "bite",
+    "weight": 1,
+    "range": 28,
+    "windup": 320,
+    "status": "poison",
+    "statusChance": 0.8
+   },
+   {
+    "kind": "lunge",
+    "weight": 0.7,
+    "dash": 70,
+    "windup": 380,
+    "damage": 1.1,
+    "status": "poison",
+    "statusChance": 0.7,
+    "minRange": 40,
+    "maxRange": 110
+   }
+  ],
+  "drops": [
+   {
+    "item": "scorpion_stinger",
+    "chance": 0.55,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "venom_gland",
+    "chance": 0.25,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "hide",
+    "chance": 0.2,
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "respawn": 60
+ }
+]

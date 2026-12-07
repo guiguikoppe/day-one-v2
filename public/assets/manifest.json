@@ -1,0 +1,4 @@
+{
+  "_comment": "Substitua arte procedural por PNGs: adicione { \"key\": \"obj_tree_oak\", \"url\": \"sprites/arvore.png\" } em images. Veja public/assets/README.md",
+  "images": []
+}

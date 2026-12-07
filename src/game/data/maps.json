@@ -1,0 +1,1643 @@
+{
+ "id": "primeva",
+ "name": "Vale Primevo",
+ "width": 320,
+ "height": 320,
+ "chunkSize": 16,
+ "seed": 20260,
+ "spawn": {
+  "x": 100,
+  "y": 104
+ },
+ "noise": {
+  "scale": 34,
+  "moistureScale": 28,
+  "contrast": 1.9,
+  "ridgeScale": 9,
+  "deep": 0.27,
+  "shallow": 0.33,
+  "sand": 0.37,
+  "rock": 0.72,
+  "cliff": 0.8,
+  "snow": 0.9,
+  "forestMoisture": 0.58
+ },
+ "defaultRegion": "Planícies de Pangeia",
+ "influences": [
+  {
+   "kind": "elevation",
+   "x": 150,
+   "y": 50,
+   "radius": 38,
+   "amount": 0.42
+  },
+  {
+   "kind": "elevation",
+   "x": 58,
+   "y": 66,
+   "radius": 15,
+   "amount": -0.5
+  },
+  {
+   "kind": "moisture",
+   "x": 55,
+   "y": 125,
+   "radius": 34,
+   "amount": 0.5
+  },
+  {
+   "kind": "moisture",
+   "x": 100,
+   "y": 100,
+   "radius": 22,
+   "amount": -0.5
+  },
+  {
+   "kind": "elevation",
+   "x": 240,
+   "y": 50,
+   "radius": 52,
+   "amount": 0.3
+  },
+  {
+   "kind": "elevation",
+   "x": 175,
+   "y": 165,
+   "radius": 44,
+   "amount": 0.14
+  },
+  {
+   "kind": "moisture",
+   "x": 175,
+   "y": 165,
+   "radius": 40,
+   "amount": 0.5
+  },
+  {
+   "kind": "moisture",
+   "x": 245,
+   "y": 130,
+   "radius": 46,
+   "amount": -0.6
+  },
+  {
+   "kind": "elevation",
+   "x": 150,
+   "y": 292,
+   "radius": 40,
+   "amount": -0.3
+  }
+ ],
+ "regions": [
+  {
+   "id": "vila",
+   "name": "Aldeia da Brasa",
+   "x": 100,
+   "y": 100,
+   "radius": 14
+  },
+  {
+   "id": "monolitos",
+   "name": "Monólitos Ancestrais",
+   "x": 140,
+   "y": 74,
+   "radius": 10
+  },
+  {
+   "id": "lago",
+   "name": "Lago Primordial",
+   "x": 58,
+   "y": 66,
+   "radius": 17
+  },
+  {
+   "id": "selva",
+   "name": "Selva Antiga",
+   "x": 55,
+   "y": 125,
+   "radius": 32
+  },
+  {
+   "id": "montanhas",
+   "name": "Montanhas de Cinzas",
+   "x": 150,
+   "y": 50,
+   "radius": 34
+  },
+  {
+   "id": "pantano",
+   "name": "Pântano Podre",
+   "x": 175,
+   "y": 165,
+   "radius": 32
+  },
+  {
+   "id": "covil_spino",
+   "name": "Covil do Espinossauro",
+   "x": 188,
+   "y": 184,
+   "radius": 10
+  },
+  {
+   "id": "ossario",
+   "name": "Planície Ossária",
+   "x": 245,
+   "y": 130,
+   "radius": 38
+  },
+  {
+   "id": "covil_anquilo",
+   "name": "Covil do Ancião",
+   "x": 262,
+   "y": 150,
+   "radius": 9
+  },
+  {
+   "id": "caldeira",
+   "name": "Caldeira do Vulcão",
+   "x": 240,
+   "y": 50,
+   "radius": 30
+  },
+  {
+   "id": "coracao",
+   "name": "Coração da Caldeira",
+   "x": 240,
+   "y": 52,
+   "radius": 9
+  },
+  {
+   "id": "costa",
+   "name": "Costa dos Gigantes",
+   "x": 150,
+   "y": 258,
+   "radius": 30
+  }
+ ],
+ "pois": [
+  {
+   "id": "aldeia_brasa",
+   "name": "Aldeia da Brasa",
+   "x": 100,
+   "y": 100,
+   "radius": 12,
+   "clear": 11
+  },
+  {
+   "id": "acampamento_brakk",
+   "name": "Acampamento de Brakk",
+   "x": 63,
+   "y": 118,
+   "radius": 8,
+   "clear": 7
+  },
+  {
+   "id": "monolitos",
+   "name": "Monólitos Ancestrais",
+   "x": 140,
+   "y": 74,
+   "radius": 8,
+   "clear": 8,
+   "terrain": "rock"
+  },
+  {
+   "id": "caverna_oru",
+   "name": "Caverna do Pintor",
+   "x": 151,
+   "y": 51,
+   "radius": 7,
+   "clear": 7,
+   "terrain": "rock"
+  },
+  {
+   "id": "mirante_lago",
+   "name": "Mirante do Lago",
+   "x": 70,
+   "y": 78,
+   "radius": 6,
+   "clear": 4
+  },
+  {
+   "id": "acampamento_zul",
+   "name": "Acampamento de Zul",
+   "x": 168,
+   "y": 162,
+   "radius": 8,
+   "clear": 7
+  },
+  {
+   "id": "covil_spino",
+   "name": "Covil do Espinossauro",
+   "x": 188,
+   "y": 184,
+   "radius": 8,
+   "clear": 6
+  },
+  {
+   "id": "ossuario",
+   "name": "Ossuário dos Gigantes",
+   "x": 245,
+   "y": 126,
+   "radius": 10,
+   "clear": 7,
+   "terrain": "dry"
+  },
+  {
+   "id": "covil_anquilo",
+   "name": "Covil do Ancião",
+   "x": 262,
+   "y": 150,
+   "radius": 8,
+   "clear": 6,
+   "terrain": "dry"
+  },
+  {
+   "id": "caldeira_entrada",
+   "name": "Entrada da Caldeira",
+   "x": 200,
+   "y": 50,
+   "radius": 9,
+   "clear": 5,
+   "terrain": "rock"
+  },
+  {
+   "id": "coracao_caldeira",
+   "name": "Coração da Caldeira",
+   "x": 240,
+   "y": 52,
+   "radius": 10,
+   "clear": 8,
+   "terrain": "ash"
+  },
+  {
+   "id": "praia_gigantes",
+   "name": "Praia dos Gigantes",
+   "x": 150,
+   "y": 252,
+   "radius": 10,
+   "clear": 6,
+   "terrain": "sand"
+  }
+ ],
+ "structures": [
+  {
+   "type": "big_hut",
+   "x": 93,
+   "y": 91
+  },
+  {
+   "type": "big_hut",
+   "x": 105,
+   "y": 91
+  },
+  {
+   "type": "small_hut",
+   "x": 106,
+   "y": 101
+  },
+  {
+   "type": "small_hut",
+   "x": 92,
+   "y": 101
+  },
+  {
+   "type": "campfire",
+   "x": 100,
+   "y": 98
+  },
+  {
+   "type": "stone_basin",
+   "x": 97,
+   "y": 102
+  },
+  {
+   "type": "totem",
+   "x": 101,
+   "y": 107
+  },
+  {
+   "type": "totem",
+   "x": 96,
+   "y": 96
+  },
+  {
+   "type": "hide_tent",
+   "x": 59,
+   "y": 115
+  },
+  {
+   "type": "hide_tent",
+   "x": 66,
+   "y": 114
+  },
+  {
+   "type": "campfire",
+   "x": 63,
+   "y": 119
+  },
+  {
+   "type": "monolith",
+   "x": 136,
+   "y": 71
+  },
+  {
+   "type": "monolith",
+   "x": 144,
+   "y": 71
+  },
+  {
+   "type": "monolith",
+   "x": 136,
+   "y": 78
+  },
+  {
+   "type": "monolith",
+   "x": 144,
+   "y": 78
+  },
+  {
+   "type": "bone_arch",
+   "x": 139,
+   "y": 69
+  },
+  {
+   "type": "cave",
+   "x": 148,
+   "y": 47
+  },
+  {
+   "type": "campfire",
+   "x": 151,
+   "y": 53
+  },
+  {
+   "type": "totem",
+   "x": 69,
+   "y": 76
+  },
+  {
+   "type": "hide_tent",
+   "x": 164,
+   "y": 158
+  },
+  {
+   "type": "hide_tent",
+   "x": 172,
+   "y": 157
+  },
+  {
+   "type": "campfire",
+   "x": 169,
+   "y": 163
+  },
+  {
+   "type": "totem",
+   "x": 166,
+   "y": 166
+  },
+  {
+   "type": "stone_basin",
+   "x": 172,
+   "y": 164
+  },
+  {
+   "type": "giant_ribs",
+   "x": 240,
+   "y": 121
+  },
+  {
+   "type": "giant_ribs",
+   "x": 250,
+   "y": 130
+  },
+  {
+   "type": "bone_arch",
+   "x": 243,
+   "y": 134
+  },
+  {
+   "type": "monolith",
+   "x": 239,
+   "y": 126
+  },
+  {
+   "type": "totem",
+   "x": 186,
+   "y": 181
+  },
+  {
+   "type": "bone_arch",
+   "x": 190,
+   "y": 186
+  },
+  {
+   "type": "giant_ribs",
+   "x": 258,
+   "y": 146
+  },
+  {
+   "type": "bone_arch",
+   "x": 265,
+   "y": 152
+  },
+  {
+   "type": "obsidian",
+   "x": 236,
+   "y": 47
+  },
+  {
+   "type": "obsidian",
+   "x": 245,
+   "y": 47
+  },
+  {
+   "type": "obsidian",
+   "x": 235,
+   "y": 57
+  },
+  {
+   "type": "obsidian",
+   "x": 246,
+   "y": 57
+  },
+  {
+   "type": "obsidian",
+   "x": 240,
+   "y": 43
+  },
+  {
+   "type": "totem",
+   "x": 199,
+   "y": 47
+  },
+  {
+   "type": "totem",
+   "x": 148,
+   "y": 250
+  },
+  {
+   "type": "small_hut",
+   "x": 153,
+   "y": 254
+  }
+ ],
+ "rivers": [
+  {
+   "id": "rio_norte",
+   "width": 2,
+   "points": [
+    [
+     58,
+     66
+    ],
+    [
+     70,
+     58
+    ],
+    [
+     80,
+     46
+    ],
+    [
+     88,
+     28
+    ],
+    [
+     90,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "rio_sudoeste",
+   "width": 2,
+   "points": [
+    [
+     58,
+     66
+    ],
+    [
+     50,
+     84
+    ],
+    [
+     44,
+     100
+    ],
+    [
+     40,
+     130
+    ],
+    [
+     38,
+     199
+    ],
+    [
+     37,
+     260
+    ],
+    [
+     36,
+     318
+    ]
+   ]
+  },
+  {
+   "id": "rio_leste",
+   "width": 3,
+   "points": [
+    [
+     112,
+     30
+    ],
+    [
+     110,
+     60
+    ],
+    [
+     113,
+     82
+    ],
+    [
+     116,
+     98
+    ],
+    [
+     120,
+     122
+    ],
+    [
+     122,
+     150
+    ],
+    [
+     124,
+     199
+    ],
+    [
+     128,
+     260
+    ],
+    [
+     130,
+     318
+    ]
+   ]
+  }
+ ],
+ "roads": [
+  {
+   "id": "estrada_oeste",
+   "width": 3,
+   "points": [
+    [
+     100,
+     102
+    ],
+    [
+     90,
+     110
+    ],
+    [
+     78,
+     116
+    ],
+    [
+     64,
+     118
+    ]
+   ]
+  },
+  {
+   "id": "estrada_ruinas",
+   "width": 3,
+   "points": [
+    [
+     100,
+     100
+    ],
+    [
+     112,
+     92
+    ],
+    [
+     124,
+     82
+    ],
+    [
+     138,
+     74
+    ]
+   ]
+  },
+  {
+   "id": "estrada_cabana",
+   "width": 3,
+   "points": [
+    [
+     140,
+     74
+    ],
+    [
+     145,
+     64
+    ],
+    [
+     150,
+     54
+    ]
+   ]
+  },
+  {
+   "id": "estrada_lago",
+   "width": 3,
+   "points": [
+    [
+     98,
+     98
+    ],
+    [
+     84,
+     88
+    ],
+    [
+     71,
+     79
+    ]
+   ]
+  },
+  {
+   "id": "estrada_sul",
+   "width": 3,
+   "points": [
+    [
+     100,
+     106
+    ],
+    [
+     100,
+     125
+    ],
+    [
+     104,
+     150
+    ]
+   ]
+  },
+  {
+   "id": "estrada_pantano",
+   "width": 3,
+   "points": [
+    [
+     100,
+     106
+    ],
+    [
+     110,
+     125
+    ],
+    [
+     130,
+     145
+    ],
+    [
+     155,
+     158
+    ],
+    [
+     168,
+     162
+    ]
+   ]
+  },
+  {
+   "id": "estrada_covil_spino",
+   "width": 3,
+   "points": [
+    [
+     168,
+     162
+    ],
+    [
+     180,
+     175
+    ],
+    [
+     188,
+     184
+    ]
+   ]
+  },
+  {
+   "id": "estrada_ossario",
+   "width": 3,
+   "points": [
+    [
+     106,
+     100
+    ],
+    [
+     130,
+     104
+    ],
+    [
+     160,
+     112
+    ],
+    [
+     200,
+     120
+    ],
+    [
+     245,
+     126
+    ]
+   ]
+  },
+  {
+   "id": "estrada_covil_anquilo",
+   "width": 3,
+   "points": [
+    [
+     245,
+     126
+    ],
+    [
+     255,
+     140
+    ],
+    [
+     262,
+     150
+    ]
+   ]
+  },
+  {
+   "id": "estrada_caldeira",
+   "width": 3,
+   "points": [
+    [
+     150,
+     54
+    ],
+    [
+     172,
+     50
+    ],
+    [
+     200,
+     50
+    ],
+    [
+     222,
+     51
+    ],
+    [
+     240,
+     52
+    ]
+   ]
+  },
+  {
+   "id": "estrada_costa",
+   "width": 3,
+   "points": [
+    [
+     104,
+     150
+    ],
+    [
+     112,
+     200
+    ],
+    [
+     132,
+     240
+    ],
+    [
+     150,
+     252
+    ]
+   ]
+  }
+ ],
+ "spawnZones": [
+  {
+   "id": "compys_a",
+   "creature": "compy",
+   "x": 85,
+   "y": 88,
+   "radius": 9,
+   "count": 8,
+   "elite": 0.06
+  },
+  {
+   "id": "compys_b",
+   "creature": "compy",
+   "x": 118,
+   "y": 112,
+   "radius": 9,
+   "count": 7,
+   "elite": 0.06
+  },
+  {
+   "id": "compys_c",
+   "creature": "compy",
+   "x": 100,
+   "y": 76,
+   "radius": 9,
+   "count": 6,
+   "elite": 0.06
+  },
+  {
+   "id": "raptors_a",
+   "creature": "raptor",
+   "x": 52,
+   "y": 122,
+   "radius": 11,
+   "count": 7,
+   "power": 1.1,
+   "elite": 0.08
+  },
+  {
+   "id": "raptors_b",
+   "creature": "raptor",
+   "x": 70,
+   "y": 140,
+   "radius": 9,
+   "count": 6,
+   "power": 1.15,
+   "elite": 0.08
+  },
+  {
+   "id": "smilodon_a",
+   "creature": "smilodon",
+   "x": 48,
+   "y": 108,
+   "radius": 9,
+   "count": 2,
+   "power": 1.15,
+   "elite": 0.08
+  },
+  {
+   "id": "smilodon_b",
+   "creature": "smilodon",
+   "x": 125,
+   "y": 125,
+   "radius": 9,
+   "count": 2,
+   "power": 1.2,
+   "elite": 0.08
+  },
+  {
+   "id": "trikes_a",
+   "creature": "trike",
+   "x": 82,
+   "y": 140,
+   "radius": 9,
+   "count": 3,
+   "power": 1.1
+  },
+  {
+   "id": "trikes_b",
+   "creature": "trike",
+   "x": 122,
+   "y": 138,
+   "radius": 9,
+   "count": 3,
+   "power": 1.15
+  },
+  {
+   "id": "pteros_a",
+   "creature": "ptero",
+   "x": 148,
+   "y": 58,
+   "radius": 11,
+   "count": 4,
+   "power": 1.1
+  },
+  {
+   "id": "pteros_b",
+   "creature": "ptero",
+   "x": 160,
+   "y": 40,
+   "radius": 9,
+   "count": 3,
+   "power": 1.2
+  },
+  {
+   "id": "trex_a",
+   "creature": "trex",
+   "x": 160,
+   "y": 52,
+   "radius": 7,
+   "count": 1,
+   "power": 1.15,
+   "elite": 0.08
+  },
+  {
+   "id": "trex_b",
+   "creature": "trex",
+   "x": 140,
+   "y": 84,
+   "radius": 6,
+   "count": 1,
+   "power": 1.2,
+   "elite": 0.08
+  },
+  {
+   "id": "dilo_a",
+   "creature": "dilo",
+   "x": 168,
+   "y": 172,
+   "radius": 10,
+   "count": 5,
+   "power": 1.2,
+   "elite": 0.06
+  },
+  {
+   "id": "dilo_b",
+   "creature": "dilo",
+   "x": 182,
+   "y": 160,
+   "radius": 9,
+   "count": 5,
+   "power": 1.2,
+   "elite": 0.08
+  },
+  {
+   "id": "dilo_c",
+   "creature": "dilo",
+   "x": 160,
+   "y": 190,
+   "radius": 9,
+   "count": 4,
+   "power": 1.25,
+   "elite": 0.06
+  },
+  {
+   "id": "raptor_swamp",
+   "creature": "raptor",
+   "x": 178,
+   "y": 176,
+   "radius": 9,
+   "count": 4,
+   "power": 1.25,
+   "elite": 0.1
+  },
+  {
+   "id": "spino_boss",
+   "creature": "spino",
+   "x": 188,
+   "y": 184,
+   "radius": 3,
+   "count": 1
+  },
+  {
+   "id": "ankylo_a",
+   "creature": "ankylo",
+   "x": 235,
+   "y": 120,
+   "radius": 10,
+   "count": 3,
+   "power": 1.3
+  },
+  {
+   "id": "ankylo_b",
+   "creature": "ankylo",
+   "x": 255,
+   "y": 138,
+   "radius": 9,
+   "count": 3,
+   "power": 1.3
+  },
+  {
+   "id": "raptor_bad",
+   "creature": "raptor",
+   "x": 240,
+   "y": 140,
+   "radius": 11,
+   "count": 6,
+   "power": 1.35,
+   "elite": 0.12
+  },
+  {
+   "id": "smilodon_bad",
+   "creature": "smilodon",
+   "x": 225,
+   "y": 125,
+   "radius": 9,
+   "count": 3,
+   "power": 1.35,
+   "elite": 0.15
+  },
+  {
+   "id": "ptero_bad",
+   "creature": "ptero",
+   "x": 250,
+   "y": 110,
+   "radius": 12,
+   "count": 4,
+   "power": 1.3
+  },
+  {
+   "id": "trex_bad",
+   "creature": "trex",
+   "x": 262,
+   "y": 118,
+   "radius": 7,
+   "count": 1,
+   "power": 1.3,
+   "elite": 0.1
+  },
+  {
+   "id": "ankylo_boss",
+   "creature": "ankylo_elder",
+   "x": 262,
+   "y": 150,
+   "radius": 3,
+   "count": 1
+  },
+  {
+   "id": "ptero_cal",
+   "creature": "ptero",
+   "x": 225,
+   "y": 45,
+   "radius": 12,
+   "count": 5,
+   "power": 1.5
+  },
+  {
+   "id": "trex_cal",
+   "creature": "trex",
+   "x": 255,
+   "y": 60,
+   "radius": 8,
+   "count": 2,
+   "power": 1.4,
+   "elite": 0.1
+  },
+  {
+   "id": "raptor_cal",
+   "creature": "raptor",
+   "x": 245,
+   "y": 40,
+   "radius": 10,
+   "count": 6,
+   "power": 1.5,
+   "elite": 0.15
+  },
+  {
+   "id": "rex_boss",
+   "creature": "rex_alpha",
+   "x": 240,
+   "y": 54,
+   "radius": 3,
+   "count": 1
+  },
+  {
+   "id": "trike_coast",
+   "creature": "trike",
+   "x": 140,
+   "y": 245,
+   "radius": 12,
+   "count": 5,
+   "power": 1.1
+  },
+  {
+   "id": "ptero_coast",
+   "creature": "ptero",
+   "x": 160,
+   "y": 262,
+   "radius": 12,
+   "count": 3,
+   "power": 1.1
+  },
+  {
+   "id": "compy_coast",
+   "creature": "compy",
+   "x": 150,
+   "y": 255,
+   "radius": 10,
+   "count": 6,
+   "power": 1.1,
+   "elite": 0.06
+  },
+  {
+   "id": "raptor_coast",
+   "creature": "raptor",
+   "x": 125,
+   "y": 240,
+   "radius": 10,
+   "count": 4,
+   "power": 1.15,
+   "elite": 0.06
+  },
+  {
+   "id": "galli_a",
+   "creature": "galli",
+   "x": 132,
+   "y": 126,
+   "radius": 12,
+   "count": 5
+  },
+  {
+   "id": "galli_b",
+   "creature": "galli",
+   "x": 150,
+   "y": 90,
+   "radius": 12,
+   "count": 4
+  },
+  {
+   "id": "galli_c",
+   "creature": "galli",
+   "x": 70,
+   "y": 152,
+   "radius": 10,
+   "count": 4
+  },
+  {
+   "id": "para_a",
+   "creature": "para",
+   "x": 92,
+   "y": 150,
+   "radius": 10,
+   "count": 4
+  },
+  {
+   "id": "para_b",
+   "creature": "para",
+   "x": 166,
+   "y": 112,
+   "radius": 12,
+   "count": 5
+  },
+  {
+   "id": "para_c",
+   "creature": "para",
+   "x": 62,
+   "y": 182,
+   "radius": 12,
+   "count": 5
+  },
+  {
+   "id": "dimetro_a",
+   "creature": "dimetro",
+   "x": 235,
+   "y": 150,
+   "radius": 10,
+   "count": 3,
+   "power": 1.3,
+   "elite": 0.06
+  },
+  {
+   "id": "dimetro_b",
+   "creature": "dimetro",
+   "x": 200,
+   "y": 122,
+   "radius": 10,
+   "count": 3,
+   "power": 1.2,
+   "elite": 0.06
+  },
+  {
+   "id": "dimetro_c",
+   "creature": "dimetro",
+   "x": 186,
+   "y": 170,
+   "radius": 9,
+   "count": 3,
+   "power": 1.25,
+   "elite": 0.06
+  },
+  {
+   "id": "carno_a",
+   "creature": "carno",
+   "x": 252,
+   "y": 136,
+   "radius": 10,
+   "count": 2,
+   "power": 1.3,
+   "elite": 0.12
+  },
+  {
+   "id": "carno_b",
+   "creature": "carno",
+   "x": 215,
+   "y": 68,
+   "radius": 10,
+   "count": 2,
+   "power": 1.4,
+   "elite": 0.12
+  },
+  {
+   "id": "scorp_a",
+   "creature": "scorpion",
+   "x": 232,
+   "y": 142,
+   "radius": 9,
+   "count": 4,
+   "power": 1.3
+  },
+  {
+   "id": "scorp_b",
+   "creature": "scorpion",
+   "x": 260,
+   "y": 126,
+   "radius": 9,
+   "count": 4,
+   "power": 1.3
+  },
+  {
+   "id": "scorp_c",
+   "creature": "scorpion",
+   "x": 272,
+   "y": 108,
+   "radius": 9,
+   "count": 3,
+   "power": 1.35
+  }
+ ],
+ "pickupZones": [
+  {
+   "id": "ervas_floresta",
+   "item": "herb",
+   "x": 55,
+   "y": 125,
+   "radius": 28,
+   "count": 14,
+   "respawn": 90
+  },
+  {
+   "id": "ervas_campos",
+   "item": "herb",
+   "x": 100,
+   "y": 100,
+   "radius": 38,
+   "count": 8,
+   "respawn": 90
+  },
+  {
+   "id": "lenha_floresta",
+   "item": "wood",
+   "x": 60,
+   "y": 128,
+   "radius": 26,
+   "count": 12,
+   "respawn": 120,
+   "qty": [
+    2,
+    4
+   ]
+  },
+  {
+   "id": "silex_montanha",
+   "item": "flint",
+   "x": 150,
+   "y": 56,
+   "radius": 24,
+   "count": 6,
+   "respawn": 150,
+   "qty": [
+    1,
+    3
+   ]
+  },
+  {
+   "id": "lenha_vila_n",
+   "item": "wood",
+   "x": 100,
+   "y": 78,
+   "radius": 12,
+   "count": 14,
+   "respawn": 120,
+   "qty": [
+    2,
+    4
+   ]
+  },
+  {
+   "id": "lenha_vila_s",
+   "item": "wood",
+   "x": 100,
+   "y": 124,
+   "radius": 12,
+   "count": 14,
+   "respawn": 120,
+   "qty": [
+    2,
+    4
+   ]
+  },
+  {
+   "id": "lenha_vila_w",
+   "item": "wood",
+   "x": 80,
+   "y": 100,
+   "radius": 10,
+   "count": 10,
+   "respawn": 120,
+   "qty": [
+    2,
+    4
+   ]
+  },
+  {
+   "id": "lenha_vila_e",
+   "item": "wood",
+   "x": 126,
+   "y": 106,
+   "radius": 10,
+   "count": 10,
+   "respawn": 120,
+   "qty": [
+    2,
+    4
+   ]
+  },
+  {
+   "id": "silex_vila_e",
+   "item": "flint",
+   "x": 120,
+   "y": 90,
+   "radius": 14,
+   "count": 10,
+   "respawn": 150,
+   "qty": [
+    1,
+    3
+   ]
+  },
+  {
+   "id": "silex_vila_w",
+   "item": "flint",
+   "x": 84,
+   "y": 114,
+   "radius": 10,
+   "count": 8,
+   "respawn": 150,
+   "qty": [
+    1,
+    3
+   ]
+  },
+  {
+   "id": "lotus_pantano",
+   "item": "swamp_lotus",
+   "x": 172,
+   "y": 168,
+   "radius": 22,
+   "count": 14,
+   "respawn": 120
+  },
+  {
+   "id": "ambar_pantano",
+   "item": "amber",
+   "x": 175,
+   "y": 165,
+   "radius": 30,
+   "count": 4,
+   "respawn": 260
+  },
+  {
+   "id": "obsidiana_caldeira",
+   "item": "obsidian",
+   "x": 232,
+   "y": 55,
+   "radius": 22,
+   "count": 12,
+   "respawn": 200,
+   "qty": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "obsidiana_montanha",
+   "item": "obsidian",
+   "x": 168,
+   "y": 50,
+   "radius": 16,
+   "count": 5,
+   "respawn": 200,
+   "qty": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "ossos_ossuario",
+   "item": "big_bone",
+   "x": 245,
+   "y": 130,
+   "radius": 30,
+   "count": 12,
+   "respawn": 180,
+   "qty": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "lenha_costa",
+   "item": "wood",
+   "x": 150,
+   "y": 245,
+   "radius": 16,
+   "count": 10,
+   "respawn": 120,
+   "qty": [
+    2,
+    4
+   ]
+  },
+  {
+   "id": "ervas_pantano",
+   "item": "herb",
+   "x": 172,
+   "y": 172,
+   "radius": 26,
+   "count": 8,
+   "respawn": 100
+  }
+ ],
+ "village": {
+  "cx": 100,
+  "cy": 100,
+  "radius": 15,
+  "palisadeRadius": 13,
+  "brasa": {
+   "x": 100,
+   "y": 98
+  },
+  "raidRing": {
+   "min": 34,
+   "max": 44
+  },
+  "guardPosts": [
+   {
+    "x": 98,
+    "y": 104
+   },
+   {
+    "x": 104,
+    "y": 100
+   },
+   {
+    "x": 100,
+    "y": 92
+   },
+   {
+    "x": 96,
+    "y": 100
+   },
+   {
+    "x": 104,
+    "y": 94
+   },
+   {
+    "x": 96,
+    "y": 106
+   }
+  ],
+  "decor": [
+   {
+    "tier": 2,
+    "type": "hide_tent",
+    "x": 91,
+    "y": 104
+   },
+   {
+    "tier": 2,
+    "type": "totem",
+    "x": 107,
+    "y": 108
+   },
+   {
+    "tier": 2,
+    "type": "campfire",
+    "x": 106,
+    "y": 110
+   },
+   {
+    "tier": 3,
+    "type": "small_hut",
+    "x": 95,
+    "y": 108
+   },
+   {
+    "tier": 3,
+    "type": "small_hut",
+    "x": 106,
+    "y": 105
+   },
+   {
+    "tier": 3,
+    "type": "totem",
+    "x": 95,
+    "y": 94
+   },
+   {
+    "tier": 4,
+    "type": "small_hut",
+    "x": 92,
+    "y": 106
+   },
+   {
+    "tier": 4,
+    "type": "stone_basin",
+    "x": 96,
+    "y": 104
+   },
+   {
+    "tier": 4,
+    "type": "campfire",
+    "x": 96,
+    "y": 110
+   },
+   {
+    "tier": 4,
+    "type": "totem",
+    "x": 104,
+    "y": 94
+   }
+  ]
+ },
+ "buildPlots": [
+  {
+   "id": "tower_n",
+   "building": "tower_n",
+   "x": 100,
+   "y": 89
+  },
+  {
+   "id": "tower_e",
+   "building": "tower_e",
+   "x": 111,
+   "y": 97
+  },
+  {
+   "id": "tower_s",
+   "building": "tower_s",
+   "x": 103,
+   "y": 110
+  },
+  {
+   "id": "tower_w",
+   "building": "tower_w",
+   "x": 89,
+   "y": 100
+  },
+  {
+   "id": "forge",
+   "building": "forge",
+   "x": 109,
+   "y": 96
+  },
+  {
+   "id": "barracks",
+   "building": "barracks",
+   "x": 91,
+   "y": 96
+  },
+  {
+   "id": "tannery",
+   "building": "tannery",
+   "x": 108,
+   "y": 106
+  },
+  {
+   "id": "altar",
+   "building": "altar",
+   "x": 100,
+   "y": 93
+  },
+  {
+   "id": "depot",
+   "building": "depot",
+   "x": 102,
+   "y": 102
+  }
+ ],
+ "biomes": [
+  {
+   "type": "swamp",
+   "x": 175,
+   "y": 165,
+   "radius": 34
+  },
+  {
+   "type": "badlands",
+   "x": 245,
+   "y": 130,
+   "radius": 38
+  },
+  {
+   "type": "caldera",
+   "x": 240,
+   "y": 50,
+   "radius": 30
+  }
+ ]
+}

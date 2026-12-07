@@ -1,0 +1,3375 @@
+[
+ {
+  "id": "ugra",
+  "name": "Ugra",
+  "title": "Anciã da Tribo",
+  "x": 101,
+  "y": 96,
+  "look": {
+   "skin": "#d9a37c",
+   "hair": "#e4e0d8",
+   "shirt": "#8a5a3a",
+   "pants": "#6a4a30",
+   "style": "long",
+   "weapon": "staff",
+   "cloak": "#7a4a6a",
+   "bones": true
+  },
+  "dialogue": {
+   "entry": [
+    {
+     "when": {
+      "type": "questState",
+      "quest": "main_volcano",
+      "state": "ready"
+     },
+     "node": "volc_ready"
+    },
+    {
+     "when": {
+      "type": "questState",
+      "quest": "main_volcano",
+      "state": "active"
+     },
+     "node": "volc_active"
+    },
+    {
+     "when": {
+      "type": "questState",
+      "quest": "main_volcano",
+      "state": "completed"
+     },
+     "node": "ending"
+    },
+    {
+     "when": {
+      "type": "questState",
+      "quest": "main_ritual",
+      "state": "completed"
+     },
+     "node": "volc_offer"
+    },
+    {
+     "when": {
+      "type": "questState",
+      "quest": "main_ritual",
+      "state": "ready"
+     },
+     "node": "ritual_ready"
+    },
+    {
+     "when": {
+      "type": "questState",
+      "quest": "main_ritual",
+      "state": "active"
+     },
+     "node": "ritual_active"
+    },
+    {
+     "when": {
+      "type": "questState",
+      "quest": "main_bones",
+      "state": "completed"
+     },
+     "node": "ritual_offer"
+    },
+    {
+     "when": {
+      "type": "questState",
+      "quest": "main_trex",
+      "state": "ready"
+     },
+     "node": "trex_ready"
+    },
+    {
+     "when": {
+      "type": "questState",
+      "quest": "main_trex",
+      "state": "active"
+     },
+     "node": "trex_active"
+    },
+    {
+     "when": {
+      "type": "questState",
+      "quest": "main_trex",
+      "state": "completed"
+     },
+     "node": "finale"
+    },
+    {
+     "when": {
+      "type": "questState",
+      "quest": "main_raptors",
+      "state": "completed"
+     },
+     "node": "trex_offer"
+    },
+    {
+     "when": {
+      "type": "questState",
+      "quest": "main_firstday",
+      "state": "ready"
+     },
+     "node": "ready"
+    },
+    {
+     "when": {
+      "type": "questState",
+      "quest": "main_firstday",
+      "state": "active"
+     },
+     "node": "active"
+    },
+    {
+     "when": {
+      "type": "questState",
+      "quest": "main_firstday",
+      "state": "completed"
+     },
+     "node": "after"
+    },
+    {
+     "node": "intro"
+    }
+   ],
+   "nodes": {
+    "intro": {
+     "text": "Mais um que sobreviveu à noite... Eu sou Ugra, anciã da Aldeia da Brasa. Este é o Primeiro Dia da nossa tribo neste vale, e as feras já rondam os campos. Você tem braços fortes. Quer ajudar a tribo?",
+     "options": [
+      {
+       "text": "Sim. O que preciso fazer?",
+       "actions": [
+        {
+         "type": "startQuest",
+         "quest": "main_firstday"
+        }
+       ],
+       "next": "accepted"
+      },
+      {
+       "text": "Ainda não estou pronto."
+      }
+     ]
+    },
+    "accepted": {
+     "text": "Bom. Fale com Torg, o vigia, perto da trilha sul. Depois afaste 3 Compsognathus: são pequenos, mas atacam em bando. Golpeie com [Espaço] ou clicando, e corra com [Shift] quando precisar.",
+     "options": [
+      {
+       "text": "Entendido."
+      }
+     ]
+    },
+    "active": {
+     "text": "Ainda há trabalho: fale com Torg e afaste 3 Compsognathus dos campos. Cuide-se, filho do fogo.",
+     "options": [
+      {
+       "text": "Estou nisso."
+      },
+      {
+       "text": "Posso descansar junto ao fogo? (curar)",
+       "actions": [
+        {
+         "type": "heal"
+        }
+       ],
+       "next": "healed"
+      }
+     ]
+    },
+    "ready": {
+     "text": "Os campos estão em paz. Você tem o espírito de um caçador! Aceite estas peles e pastas, a tribo agradece.",
+     "options": [
+      {
+       "text": "Receber a recompensa",
+       "actions": [
+        {
+         "type": "completeQuest",
+         "quest": "main_firstday"
+        }
+       ],
+       "next": "done"
+      }
+     ]
+    },
+    "done": {
+     "text": "Que o fogo guie seus passos. Se quer mais desafios, o caçador Brakk, a oeste na Selva Antiga, está preocupado com os Velociraptors.",
+     "options": [
+      {
+       "text": "Obrigado, Ugra."
+      }
+     ]
+    },
+    "after": {
+     "text": "A tribo lhe deve muito. O caçador Brakk, na Selva Antiga, ainda precisa de ajuda com os Velociraptors. Posso lhe oferecer o calor do fogo, se quiser.",
+     "options": [
+      {
+       "text": "Como vai a aldeia?",
+       "next": "rep1",
+       "when": {
+        "type": "tier",
+        "min": 1,
+        "max": 1
+       }
+      },
+      {
+       "text": "Como vai a aldeia?",
+       "next": "rep2",
+       "when": {
+        "type": "tier",
+        "min": 2,
+        "max": 2
+       }
+      },
+      {
+       "text": "Como vai a aldeia?",
+       "next": "rep3",
+       "when": {
+        "type": "tier",
+        "min": 3,
+        "max": 3
+       }
+      },
+      {
+       "text": "Como vai a aldeia?",
+       "next": "rep4",
+       "when": {
+        "type": "tier",
+        "min": 4
+       }
+      },
+      {
+       "text": "Aceito o descanso (curar)",
+       "actions": [
+        {
+         "type": "heal"
+        }
+       ],
+       "next": "healed"
+      },
+      {
+       "text": "Estou bem, obrigado."
+      }
+     ]
+    },
+    "healed": {
+     "text": "Pronto. Suas forças voltaram. Boa caçada!",
+     "options": [
+      {
+       "text": "Obrigado."
+      }
+     ]
+    },
+    "trex_offer": {
+     "text": "Os raptors se calaram, e agora ouço algo muito pior: o chão treme nas Montanhas de Cinzas. É o Rei Tirano, o Tiranossauro. Só um caçador como você pode enfrentá-lo. Aceita?",
+     "options": [
+      {
+       "text": "Eu derrubarei o Rei Tirano.",
+       "actions": [
+        {
+         "type": "startQuest",
+         "quest": "main_trex"
+        }
+       ],
+       "next": "trex_accepted"
+      },
+      {
+       "text": "Preciso me preparar primeiro."
+      },
+      {
+       "text": "Cure-me antes. (curar)",
+       "actions": [
+        {
+         "type": "heal"
+        }
+       ],
+       "next": "healed"
+      }
+     ]
+    },
+    "trex_accepted": {
+     "text": "Ele vive entre as cinzas e os monólitos, a nordeste. É enorme, lento para atacar, mas um só golpe seu pode derrubar você. Observe o aviso vermelho antes do bote e recue. Leve pastas curativas e carne assada.",
+     "options": [
+      {
+       "text": "Estarei pronto."
+      }
+     ]
+    },
+    "trex_active": {
+     "text": "O Rei Tirano ainda ronda as Montanhas de Cinzas. Observe o aviso vermelho antes do ataque e recue. Cozinhe carne crua nas fogueiras para ter mais vida.",
+     "options": [
+      {
+       "text": "Vou enfrentá-lo."
+      },
+      {
+       "text": "Cure-me. (curar)",
+       "actions": [
+        {
+         "type": "heal"
+        }
+       ],
+       "next": "healed"
+      }
+     ]
+    },
+    "trex_ready": {
+     "text": "O chão parou de tremer! Você derrubou o Rei Tirano! Esta é uma vitória que a tribo lembrará por mil luas. Receba o Machado de Pedra do nosso melhor artesão.",
+     "options": [
+      {
+       "text": "Receber a recompensa",
+       "actions": [
+        {
+         "type": "completeQuest",
+         "quest": "main_trex"
+        }
+       ],
+       "next": "finale"
+      }
+     ]
+    },
+    "finale": {
+     "text": "Você derrubou o Rei Tirano... Mas a Noite Sem Fim ainda nos persegue, filho do fogo. As feras estão inquietas: algo as empurra para fora das montanhas, e elas virão atrás da nossa Brasa. Fale com Torg sobre as defesas da aldeia.",
+     "options": [
+      {
+       "text": "Aceitar: Uma Vila de Verdade",
+       "next": "ok_side_tier3",
+       "actions": [
+        {
+         "type": "startQuest",
+         "quest": "side_tier3"
+        }
+       ],
+       "when": {
+        "type": "questState",
+        "quest": "side_tier3",
+        "state": "inactive"
+       }
+      },
+      {
+       "text": "Entregar: Uma Vila de Verdade",
+       "next": "done_side_tier3",
+       "actions": [
+        {
+         "type": "completeQuest",
+         "quest": "side_tier3"
+        }
+       ],
+       "when": {
+        "type": "questState",
+        "quest": "side_tier3",
+        "state": "ready"
+       }
+      },
+      {
+       "text": "Como vai a aldeia?",
+       "next": "rep1",
+       "when": {
+        "type": "tier",
+        "min": 1,
+        "max": 1
+       }
+      },
+      {
+       "text": "Como vai a aldeia?",
+       "next": "rep2",
+       "when": {
+        "type": "tier",
+        "min": 2,
+        "max": 2
+       }
+      },
+      {
+       "text": "Como vai a aldeia?",
+       "next": "rep3",
+       "when": {
+        "type": "tier",
+        "min": 3,
+        "max": 3
+       }
+      },
+      {
+       "text": "Como vai a aldeia?",
+       "next": "rep4",
+       "when": {
+        "type": "tier",
+        "min": 4
+       }
+      },
+      {
+       "text": "Conte-me sobre a Noite Sem Fim.",
+       "next": "lore"
+      },
+      {
+       "text": "Abrir o menu da Aldeia.",
+       "actions": [
+        {
+         "type": "openVillage"
+        }
+       ]
+      },
+      {
+       "text": "Cure-me. (curar)",
+       "next": "healed",
+       "actions": [
+        {
+         "type": "heal"
+        }
+       ]
+      },
+      {
+       "text": "Até a próxima, Ugra."
+      }
+     ]
+    },
+    "lore": {
+     "text": "Antes deste vale, tínhamos uma terra quente e rica. Então o céu escureceu: cinza e fogo caíram por dias, e o sol sumiu. Chamamos de Noite Sem Fim. Sobrevivemos porque carreguei a Brasa Mãe, o fogo que nunca se apagou desde o primeiro de nós. Hoje é o Primeiro Dia deste vale, e ela precisa continuar acesa.",
+     "options": [
+      {
+       "text": "E os monólitos?",
+       "next": "lore2"
+      },
+      {
+       "text": "Entendi."
+      }
+     ]
+    },
+    "lore2": {
+     "text": "Dizem que os Primeiros, os que viveram aqui antes, aprenderam a acalmar o vulcão com fragmentos de um totem sagrado. Oru, o pintor, sabe mais. Se a montanha acordar de novo, só os fragmentos e a Brasa podem detê-la.",
+     "options": [
+      {
+       "text": "Vou descobrir."
+      }
+     ]
+    },
+    "ritual_offer": {
+     "text": "Dois fragmentos do totem em suas mãos... Os Primeiros eram reais! Com eles posso fazer o Ritual da Brasa, mas precisamos de um Altar da Brasa na aldeia. E preciso que você avance até a entrada da Caldeira, a nordeste, e veja o que desperta lá.",
+     "options": [
+      {
+       "text": "Farei isso.",
+       "actions": [
+        {
+         "type": "startQuest",
+         "quest": "main_ritual"
+        }
+       ],
+       "next": "ritual_accepted"
+      },
+      {
+       "text": "Preciso me preparar."
+      },
+      {
+       "text": "Abrir o menu da Aldeia.",
+       "actions": [
+        {
+         "type": "openVillage"
+        }
+       ]
+      }
+     ]
+    },
+    "ritual_accepted": {
+     "text": "Construa o Altar no menu da Aldeia (tecla V). Ele exige âmbar, sílex e madeira. Depois suba até a entrada da Caldeira: a trilha parte da cabana de Oru, rumo ao leste.",
+     "options": [
+      {
+       "text": "Entendido."
+      }
+     ]
+    },
+    "ritual_active": {
+     "text": "O Altar da Brasa e a entrada da Caldeira, filho do fogo. A aldeia confia em você.",
+     "options": [
+      {
+       "text": "Abrir o menu da Aldeia.",
+       "actions": [
+        {
+         "type": "openVillage"
+        }
+       ]
+      },
+      {
+       "text": "Cure-me. (curar)",
+       "next": "healed",
+       "actions": [
+        {
+         "type": "heal"
+        }
+       ]
+      },
+      {
+       "text": "Voltarei."
+      }
+     ]
+    },
+    "ritual_ready": {
+     "text": "O Altar queima, e você viu a Caldeira. O ritual está feito: a Brasa agora brilha mais forte! Receba nossa gratidão.",
+     "options": [
+      {
+       "text": "Receber a recompensa",
+       "actions": [
+        {
+         "type": "completeQuest",
+         "quest": "main_ritual"
+        }
+       ],
+       "next": "volc_offer"
+      }
+     ]
+    },
+    "volc_offer": {
+     "text": "O que você viu na Caldeira é o Rex Alfa, um tiranossauro cor de brasa que se alimenta do calor do vulcão e o desperta a cada rugido. Enquanto ele viver, a montanha não dormirá. Traga o Coração de Magma dele. É a última caçada do Primeiro Dia. Aceita?",
+     "options": [
+      {
+       "text": "Eu derrubarei o Rex Alfa.",
+       "next": "volc_accepted",
+       "actions": [
+        {
+         "type": "startQuest",
+         "quest": "main_volcano"
+        }
+       ]
+      },
+      {
+       "text": "Preciso me preparar primeiro."
+      },
+      {
+       "text": "Cure-me. (curar)",
+       "next": "healed",
+       "actions": [
+        {
+         "type": "heal"
+        }
+       ]
+      },
+      {
+       "text": "Abrir o menu da Aldeia.",
+       "actions": [
+        {
+         "type": "openVillage"
+        }
+       ]
+      }
+     ]
+    },
+    "volc_accepted": {
+     "text": "Ele ronda o Coração da Caldeira, sobre rios de lava. É enorme e, quando ferido, chama a matilha. Leve as melhores armas e armaduras que a forja puder fazer, pastas curativas, ensopado... e volte vivo.",
+     "options": [
+      {
+       "text": "Voltarei com o Coração de Magma."
+      }
+     ]
+    },
+    "volc_active": {
+     "text": "O Rex Alfa ainda ruge na Caldeira. Fabrique armas e armaduras melhores na forja e no curtume antes de ir.",
+     "options": [
+      {
+       "text": "Cure-me. (curar)",
+       "next": "healed",
+       "actions": [
+        {
+         "type": "heal"
+        }
+       ]
+      },
+      {
+       "text": "Abrir o menu da Aldeia.",
+       "actions": [
+        {
+         "type": "openVillage"
+        }
+       ]
+      },
+      {
+       "text": "Estou indo."
+      }
+     ]
+    },
+    "volc_ready": {
+     "text": "O vulcão se aquietou... Eu senti. Você trouxe o Coração de Magma e derrubou o Rei da Caldeira! Receba o que a tribo tem de melhor.",
+     "options": [
+      {
+       "text": "Receber a recompensa",
+       "actions": [
+        {
+         "type": "completeQuest",
+         "quest": "main_volcano"
+        }
+       ],
+       "next": "ending"
+      }
+     ]
+    },
+    "ending": {
+     "text": "O Primeiro Dia termina, e a Brasa Mãe arde forte. A tribo vai prosperar neste vale, e será por sua causa que os filhos de nossos filhos contarão esta história. Há muito vale ainda por explorar, caçador... e feras mais bravas esperando.",
+     "options": [
+      {
+       "text": "Como vai a aldeia?",
+       "next": "rep1",
+       "when": {
+        "type": "tier",
+        "min": 1,
+        "max": 1
+       }
+      },
+      {
+       "text": "Como vai a aldeia?",
+       "next": "rep2",
+       "when": {
+        "type": "tier",
+        "min": 2,
+        "max": 2
+       }
+      },
+      {
+       "text": "Como vai a aldeia?",
+       "next": "rep3",
+       "when": {
+        "type": "tier",
+        "min": 3,
+        "max": 3
+       }
+      },
+      {
+       "text": "Como vai a aldeia?",
+       "next": "rep4",
+       "when": {
+        "type": "tier",
+        "min": 4
+       }
+      },
+      {
+       "text": "Cure-me. (curar)",
+       "next": "healed",
+       "actions": [
+        {
+         "type": "heal"
+        }
+       ]
+      },
+      {
+       "text": "Abrir o menu da Aldeia.",
+       "actions": [
+        {
+         "type": "openVillage"
+        }
+       ]
+      },
+      {
+       "text": "Até a próxima, Ugra."
+      }
+     ]
+    },
+    "rep1": {
+     "text": "Ainda somos poucos, filho do fogo. Um acampamento ao redor da Brasa. Cada casa e cada oficina nos faz mais fortes: o depósito, a forja, os guardas... e quem sabe quantos virão se mudar para cá.",
+     "options": [
+      {
+       "text": "Vou ajudar a crescer."
+      }
+     ]
+    },
+    "rep2": {
+     "text": "Já somos uma aldeia de verdade: tem gente cuidando do depósito e das caças. Mas uma aldeia não é uma fortaleza. Os ataques crescem. Continue.",
+     "options": [
+      {
+       "text": "Continuarei."
+      }
+     ]
+    },
+    "rep3": {
+     "text": "Uma vila fortificada! Meus olhos de anciã nunca viram a tribo assim. Cantam à noite ao redor da Brasa. O vale é nosso, mas o vulcão ainda não dorme.",
+     "options": [
+      {
+       "text": "Ele vai dormir."
+      }
+     ]
+    },
+    "rep4": {
+     "text": "A Cidadela da Brasa. Nunca imaginei viver para ver isso. Seus feitos serão cantados por mil luas.",
+     "options": [
+      {
+       "text": "Foi um prazer, Ugra."
+      }
+     ]
+    },
+    "ok_side_tier3": {
+     "text": "Cresça a aldeia: construa, melhore e traga novos moradores. Quando a aldeia virar uma Vila Fortificada, eu saberei.",
+     "options": [
+      {
+       "text": "Certo."
+      }
+     ]
+    },
+    "done_side_tier3": {
+     "text": "Uma vila de verdade! A tribo canta seu nome.",
+     "options": [
+      {
+       "text": "Obrigado."
+      }
+     ]
+    }
+   }
+  }
+ },
+ {
+  "id": "torg",
+  "name": "Torg",
+  "title": "Vigia da Aldeia",
+  "x": 99,
+  "y": 108,
+  "look": {
+   "skin": "#c98f66",
+   "hair": "#3a2418",
+   "shirt": "#7a5a34",
+   "pants": "#5a4026",
+   "style": "short",
+   "paint": "#2a7a8a",
+   "weapon": "spear",
+   "bones": true
+  },
+  "dialogue": {
+   "entry": [
+    {
+     "when": {
+      "type": "questState",
+      "quest": "side_depot",
+      "state": "ready"
+     },
+     "node": "depot_ready"
+    },
+    {
+     "when": {
+      "type": "questState",
+      "quest": "main_palisade",
+      "state": "ready"
+     },
+     "node": "pal_ready"
+    },
+    {
+     "when": {
+      "type": "questState",
+      "quest": "main_palisade",
+      "state": "active"
+     },
+     "node": "pal_active"
+    },
+    {
+     "when": {
+      "type": "questState",
+      "quest": "main_palisade",
+      "state": "completed"
+     },
+     "node": "torg_after"
+    },
+    {
+     "when": {
+      "type": "questState",
+      "quest": "main_trex",
+      "state": "completed"
+     },
+     "node": "pal_offer"
+    },
+    {
+     "when": {
+      "type": "questState",
+      "quest": "main_firstday",
+      "state": "active"
+     },
+     "node": "quest"
+    },
+    {
+     "node": "idle"
+    }
+   ],
+   "nodes": {
+    "quest": {
+     "text": "A anciã o mandou, não foi? Os Compsognathus andam pelos campos ao norte e a leste. São pequenos e rápidos, atacam aos montes. Espere eles chegarem perto e golpeie. Use Shift para recuar rápido se precisar.",
+     "options": [
+      {
+       "text": "Obrigado pelo conselho."
+      }
+     ]
+    },
+    "idle": {
+     "text": "Sou o vigia desta trilha. Se seguir o caminho a nordeste, chega aos Monólitos Ancestrais. Dizem que as pedras guardam as histórias de uma tribo muito antiga.",
+     "options": [
+      {
+       "text": "Minha bolsa está sempre cheia...",
+       "next": "depot_talk",
+       "when": {
+        "type": "questState",
+        "quest": "side_depot",
+        "state": "inactive"
+       }
+      },
+      {
+       "text": "Há perigo nas trilhas?",
+       "next": "danger"
+      },
+      {
+       "text": "Até logo."
+      }
+     ]
+    },
+    "danger": {
+     "text": "Compsognathus perto da aldeia, Velociraptors e tigres-dentes-de-sabre na selva a oeste, tricerátops nos campos (não os provoque!), pteranodontes e o Rei Tirano nas montanhas. Quanto mais longe da aldeia, mais forte o que você encontra.",
+     "options": [
+      {
+       "text": "Vou me lembrar."
+      }
+     ]
+    },
+    "pal_offer": {
+     "text": "O rugido do Rei Tirano acordou as feras. À noite, elas descem em hordas e vêm direto para a Brasa. Precisamos de uma paliçada de troncos em volta da aldeia, com portões nas trilhas. Preciso de você para juntar lenha e sílex. Abra o menu da Aldeia (tecla V) para construir.",
+     "options": [
+      {
+       "text": "Eu levanto a paliçada.",
+       "next": "pal_accepted",
+       "actions": [
+        {
+         "type": "startQuest",
+         "quest": "main_palisade"
+        },
+        {
+         "type": "setFlag",
+         "flag": "raids_enabled"
+        }
+       ]
+      },
+      {
+       "text": "Ainda não."
+      }
+     ]
+    },
+    "pal_accepted": {
+     "text": "Você acha lenha nas florestas e campos (itens brilhantes no chão) e sílex nas rochas. São 30 lenhas e 8 sílex para o primeiro nível. Quando a paliçada ficar pronta, uma horda virá. Esteja pronto: elas chegam ao anoitecer.",
+     "options": [
+      {
+       "text": "Entendido."
+      }
+     ]
+    },
+    "pal_active": {
+     "text": "Ainda faltam troncos? A paliçada exige 30 lenhas e 8 sílex. Abra o menu da Aldeia (V) quando estiver dentro da aldeia.",
+     "options": [
+      {
+       "text": "Abrir o menu da Aldeia.",
+       "actions": [
+        {
+         "type": "openVillage"
+        }
+       ]
+      },
+      {
+       "text": "Estou juntando."
+      }
+     ]
+    },
+    "pal_ready": {
+     "text": "Os troncos estão firmes! Agora, só as hordas podem testar a muralha. Tome, a tribo agradece.",
+     "options": [
+      {
+       "text": "Receber a recompensa",
+       "actions": [
+        {
+         "type": "completeQuest",
+         "quest": "main_palisade"
+        }
+       ],
+       "next": "torg_after"
+      }
+     ]
+    },
+    "torg_after": {
+     "text": "A paliçada segura: as hordas chegam ao anoitecer e vêm pelos portões das trilhas. Torres e guardas cobrem os portões. Cada nível reforça a muralha. Aviso: se a Brasa Mãe se apagar, a tribo perde moral e suprimentos.",
+     "options": [
+      {
+       "text": "Abrir o menu da Aldeia.",
+       "actions": [
+        {
+         "type": "openVillage"
+        }
+       ]
+      },
+      {
+       "text": "Quando será o próximo ataque?",
+       "next": "torg_when"
+      },
+      {
+       "text": "Até logo."
+      }
+     ]
+    },
+    "torg_when": {
+     "text": "Eu sinto no vento: as hordas vêm a cada dois dias. Elas crescem a cada ataque, e outros bichos virão atrás. A fumaça no horizonte avisa umas horas antes.",
+     "options": [
+      {
+       "text": "Estarei pronto."
+      }
+     ]
+    },
+    "depot_talk": {
+     "text": "Todo caçador sofre com isso. O Depósito da Tribo guarda recursos na aldeia, e o que está guardado conta automaticamente para construir e fabricar. Também dá para vender o que sobrar no menu da bolsa. Mas só libero a obra depois que você ajudar Ugra com os compsognathus dos campos.",
+     "options": [
+      {
+       "text": "Pronto, vou construir o Depósito.",
+       "next": "ok_side_depot",
+       "actions": [
+        {
+         "type": "startQuest",
+         "quest": "side_depot"
+        }
+       ],
+       "when": {
+        "type": "questState",
+        "quest": "main_firstday",
+        "state": "completed"
+       }
+      },
+      {
+       "text": "Entendi."
+      }
+     ]
+    },
+    "ok_side_depot": {
+     "text": "Abra o menu da Aldeia (V) e construa o Depósito. Precisa de lenha e couro. Quando estiver pronto, aperte B para abrir o depósito ou E perto dele.",
+     "options": [
+      {
+       "text": "Certo."
+      }
+     ]
+    },
+    "depot_ready": {
+     "text": "Ótimo celeiro! Agora sua bolsa respira.",
+     "options": [
+      {
+       "text": "Receber a recompensa",
+       "actions": [
+        {
+         "type": "completeQuest",
+         "quest": "side_depot"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  }
+ },
+ {
+  "id": "nema",
+  "name": "Nema",
+  "title": "Curandeira",
+  "x": 104,
+  "y": 105,
+  "look": {
+   "skin": "#b8805a",
+   "hair": "#2a1a14",
+   "shirt": "#5a8a4a",
+   "pants": "#6a4a30",
+   "style": "hood",
+   "bag": true,
+   "cloak": "#3f6a38"
+  },
+  "dialogue": {
+   "entry": [
+    {
+     "when": {
+      "type": "questState",
+      "quest": "main_swamp",
+      "state": "ready"
+     },
+     "node": "sw_ready"
+    },
+    {
+     "when": {
+      "type": "questState",
+      "quest": "main_swamp",
+      "state": "active"
+     },
+     "node": "sw_active"
+    },
+    {
+     "when": {
+      "type": "questState",
+      "quest": "side_herbs",
+      "state": "ready"
+     },
+     "node": "herbs_ready"
+    },
+    {
+     "when": {
+      "type": "questState",
+      "quest": "side_herbs",
+      "state": "active"
+     },
+     "node": "herbs_active"
+    },
+    {
+     "when": {
+      "type": "questState",
+      "quest": "main_swamp",
+      "state": "completed"
+     },
+     "node": "shop"
+    },
+    {
+     "when": {
+      "type": "questState",
+      "quest": "main_forge",
+      "state": "completed"
+     },
+     "node": "sw_offer"
+    },
+    {
+     "when": {
+      "type": "questState",
+      "quest": "side_herbs",
+      "state": "completed"
+     },
+     "node": "shop"
+    },
+    {
+     "node": "intro"
+    }
+   ],
+   "nodes": {
+    "intro": {
+     "text": "Bem-vindo à minha tenda. Estou sem Ervas Medicinais e a tribo está cheia de feridos. Poderia colher 5 para mim? Eu pago em conchas e pastas.",
+     "options": [
+      {
+       "text": "Pode deixar.",
+       "actions": [
+        {
+         "type": "startQuest",
+         "quest": "side_herbs"
+        }
+       ],
+       "next": "accepted"
+      },
+      {
+       "text": "Quero ver o que você tem.",
+       "next": "shop"
+      },
+      {
+       "text": "Talvez mais tarde."
+      }
+     ]
+    },
+    "accepted": {
+     "text": "Ótimo! As ervas crescem nos campos e, principalmente, na selva. Procure o brilho verde no chão.",
+     "options": [
+      {
+       "text": "Certo."
+      }
+     ]
+    },
+    "herbs_active": {
+     "text": "Já reuniu as 5 ervas? Procure nos campos e na selva. Elas ficam caídas pelo chão.",
+     "options": [
+      {
+       "text": "Ainda estou procurando."
+      },
+      {
+       "text": "Quero ver o que você tem.",
+       "next": "shop"
+      }
+     ]
+    },
+    "herbs_ready": {
+     "text": "Perfeito! Folhas frescas e bem escolhidas. Aqui está o seu pagamento.",
+     "options": [
+      {
+       "text": "Entregar as ervas",
+       "actions": [
+        {
+         "type": "completeQuest",
+         "quest": "side_herbs"
+        }
+       ],
+       "next": "herbs_done"
+      }
+     ]
+    },
+    "herbs_done": {
+     "text": "Obrigada! Volte sempre que precisar de pastas curativas.",
+     "options": [
+      {
+       "text": "Quero ver o que você tem.",
+       "next": "shop"
+      },
+      {
+       "text": "Até logo."
+      }
+     ]
+    },
+    "shop": {
+     "text": "O que vai levar? Aceito conchas.",
+     "options": [
+      {
+       "text": "Aceitar: Primeiro Banquete",
+       "next": "ok_side_cook",
+       "actions": [
+        {
+         "type": "startQuest",
+         "quest": "side_cook"
+        }
+       ],
+       "when": {
+        "type": "questState",
+        "quest": "side_cook",
+        "state": "inactive"
+       }
+      },
+      {
+       "text": "Entregar: Primeiro Banquete",
+       "next": "done_side_cook",
+       "actions": [
+        {
+         "type": "completeQuest",
+         "quest": "side_cook"
+        }
+       ],
+       "when": {
+        "type": "questState",
+        "quest": "side_cook",
+        "state": "ready"
+       }
+      },
+      {
+       "text": "Pasta Curativa (25 conchas)",
+       "actions": [
+        {
+         "type": "buy",
+         "item": "healing_salve",
+         "qty": 1,
+         "price": 25
+        }
+       ],
+       "next": "bought",
+       "failNext": "nogold"
+      },
+      {
+       "text": "Infusão de Raízes (30 conchas)",
+       "actions": [
+        {
+         "type": "buy",
+         "item": "stamina_brew",
+         "qty": 1,
+         "price": 30
+        }
+       ],
+       "next": "bought",
+       "failNext": "nogold"
+      },
+      {
+       "text": "Carne Assada (8 conchas)",
+       "actions": [
+        {
+         "type": "buy",
+         "item": "roasted_meat",
+         "qty": 1,
+         "price": 8
+        }
+       ],
+       "next": "bought",
+       "failNext": "nogold"
+      },
+      {
+       "text": "Pasta Curativa Forte (60 conchas)",
+       "next": "bought",
+       "actions": [
+        {
+         "type": "buy",
+         "item": "greater_salve",
+         "qty": 1,
+         "price": 60
+        }
+       ],
+       "failNext": "nogold"
+      },
+      {
+       "text": "Aceitar: Carne para o Inverno",
+       "next": "ok_side_meat",
+       "actions": [
+        {
+         "type": "startQuest",
+         "quest": "side_meat"
+        }
+       ],
+       "when": {
+        "type": "questState",
+        "quest": "side_meat",
+        "state": "inactive"
+       }
+      },
+      {
+       "text": "Entregar a carne crua.",
+       "next": "done_side_meat",
+       "actions": [
+        {
+         "type": "completeQuest",
+         "quest": "side_meat"
+        }
+       ],
+       "when": {
+        "type": "questState",
+        "quest": "side_meat",
+        "state": "ready"
+       }
+      },
+      {
+       "text": "Nada, obrigado."
+      }
+     ]
+    },
+    "bought": {
+     "text": "Boa escolha! Mais alguma coisa?",
+     "options": [
+      {
+       "text": "Quero comprar mais.",
+       "next": "shop"
+      },
+      {
+       "text": "É só isso."
+      }
+     ]
+    },
+    "nogold": {
+     "text": "Hmm... faltam conchas ou espaço na sua bolsa de couro.",
+     "options": [
+      {
+       "text": "Vou ver outra coisa.",
+       "next": "shop"
+      },
+      {
+       "text": "Volto depois."
+      }
+     ]
+    },
+    "sw_offer": {
+     "text": "Trouxe más notícias: uma febre corre pela aldeia, trazida pelos mosquitos do pântano a sudeste. Só a Lótus do Pântano cura. Mas dilofossauros guardam essas águas e cospem veneno à distância. Preciso de 6 lótus. Aceita?",
+     "options": [
+      {
+       "text": "Vou ao pântano.",
+       "next": "sw_accepted",
+       "actions": [
+        {
+         "type": "startQuest",
+         "quest": "main_swamp"
+        }
+       ]
+      },
+      {
+       "text": "Quero ver o que você tem.",
+       "next": "shop"
+      },
+      {
+       "text": "Ainda não."
+      }
+     ]
+    },
+    "sw_accepted": {
+     "text": "Siga a trilha sudeste da aldeia. Os dilofossauros cospem veneno: ande em zigue-zague e ataque quando estiverem recarregando. Cuidado com a lama: ela atrasa.",
+     "options": [
+      {
+       "text": "Certo."
+      }
+     ]
+    },
+    "sw_active": {
+     "text": "Já tem as 6 lótus? A febre piora a cada dia.",
+     "options": [
+      {
+       "text": "Ainda estou procurando."
+      },
+      {
+       "text": "Quero ver o que você tem.",
+       "next": "shop"
+      }
+     ]
+    },
+    "sw_ready": {
+     "text": "Flores azuis perfeitas! Vou preparar a cura agora mesmo. Tome o amuleto de âmbar, que mereci guardar.",
+     "options": [
+      {
+       "text": "Entregar as lótus",
+       "actions": [
+        {
+         "type": "completeQuest",
+         "quest": "main_swamp"
+        }
+       ],
+       "next": "shop"
+      }
+     ]
+    },
+    "ok_side_meat": {
+     "text": "Obrigada! Quando tiver 12 pedaços de carne crua, volte aqui.",
+     "options": [
+      {
+       "text": "Certo.",
+       "next": "shop"
+      }
+     ]
+    },
+    "done_side_meat": {
+     "text": "Hum, que cheiro bom! A tribo vai comer bem neste inverno.",
+     "options": [
+      {
+       "text": "Voltar à loja.",
+       "next": "shop"
+      },
+      {
+       "text": "Até logo."
+      }
+     ]
+    },
+    "ok_side_cook": {
+     "text": "Cozinhe 6 carnes numa fogueira (carne crua + tecla E perto do fogo). A tribo vai fazer um banquete.",
+     "options": [
+      {
+       "text": "Certo."
+      }
+     ]
+    },
+    "done_side_cook": {
+     "text": "Que cheiro maravilhoso! Pegue estes ensopados, você mereceu.",
+     "options": [
+      {
+       "text": "Obrigado."
+      }
+     ]
+    }
+   }
+  }
+ },
+ {
+  "id": "brakk",
+  "name": "Brakk",
+  "title": "Caçador de Raptors",
+  "x": 65,
+  "y": 121,
+  "look": {
+   "skin": "#d9a37c",
+   "hair": "#6a3a1a",
+   "shirt": "#6a7a3a",
+   "pants": "#4a3a2a",
+   "style": "cap",
+   "paint": "#c0392b",
+   "weapon": "axe",
+   "cloak": "#4a3a24",
+   "antlers": true,
+   "beard": true
+  },
+  "dialogue": {
+   "entry": [
+    {
+     "when": {
+      "type": "questState",
+      "quest": "main_raptors",
+      "state": "ready"
+     },
+     "node": "ready"
+    },
+    {
+     "when": {
+      "type": "questState",
+      "quest": "main_raptors",
+      "state": "active"
+     },
+     "node": "active"
+    },
+    {
+     "when": {
+      "type": "questState",
+      "quest": "main_raptors",
+      "state": "completed"
+     },
+     "node": "done"
+    },
+    {
+     "when": {
+      "type": "questState",
+      "quest": "main_firstday",
+      "state": "completed"
+     },
+     "node": "intro"
+    },
+    {
+     "node": "locked"
+    }
+   ],
+   "nodes": {
+    "locked": {
+     "text": "Não confio em desconhecidos. Se a anciã Ugra confiar em você, volte aqui e a gente conversa.",
+     "options": [
+      {
+       "text": "Entendi."
+      }
+     ]
+    },
+    "intro": {
+     "text": "Então foi você que limpou os campos da aldeia. Bom. Preciso de alguém assim: Velociraptors tomaram a selva e já perdi duas armadilhas. Abata 4 deles e eu o recompenso à altura.",
+     "options": [
+      {
+       "text": "Eu cuido dos raptors.",
+       "actions": [
+        {
+         "type": "startQuest",
+         "quest": "main_raptors"
+        }
+       ],
+       "next": "accepted"
+      },
+      {
+       "text": "Preciso me preparar antes."
+      }
+     ]
+    },
+    "accepted": {
+     "text": "Eles caçam em bando pela mata densa, perto do acampamento. São rápidos: mantenha distância e golpeie quando investirem. E cozinhe carne crua na fogueira, é boa para recuperar a vida.",
+     "options": [
+      {
+       "text": "Pode deixar."
+      }
+     ]
+    },
+    "active": {
+     "text": "Ainda restam raptors por aí. Abata 4 deles e volte. Fique de olho na barra de energia.",
+     "options": [
+      {
+       "text": "Voltarei em breve."
+      }
+     ]
+    },
+    "ready": {
+     "text": "Ouvi o bando se calar. Você cumpriu a palavra! Esta lança de osso me serviu por anos, e este elmo de crânio é de um raptor que eu mesmo abati. Agora são seus.",
+     "options": [
+      {
+       "text": "Aceitar a recompensa",
+       "actions": [
+        {
+         "type": "completeQuest",
+         "quest": "main_raptors"
+        }
+       ],
+       "next": "done"
+      }
+     ]
+    },
+    "done": {
+     "text": "A selva está mais calma graças a você. Fale com a anciã Ugra: ela tem notícias ruins das montanhas. Há também monólitos antigos a nordeste e um pintor de cavernas.",
+     "options": [
+      {
+       "text": "Aceitar: Ovos para a Tribo",
+       "next": "ok_side_eggs",
+       "actions": [
+        {
+         "type": "startQuest",
+         "quest": "side_eggs"
+        }
+       ],
+       "when": {
+        "type": "questState",
+        "quest": "side_eggs",
+        "state": "inactive"
+       }
+      },
+      {
+       "text": "Entregar: Ovos para a Tribo",
+       "next": "done_side_eggs",
+       "actions": [
+        {
+         "type": "completeQuest",
+         "quest": "side_eggs"
+        }
+       ],
+       "when": {
+        "type": "questState",
+        "quest": "side_eggs",
+        "state": "ready"
+       }
+      },
+      {
+       "text": "Aceitar: Praga da Planície Ossária",
+       "next": "ok_side_scorp",
+       "actions": [
+        {
+         "type": "startQuest",
+         "quest": "side_scorp"
+        }
+       ],
+       "when": {
+        "type": "questState",
+        "quest": "side_scorp",
+        "state": "inactive"
+       }
+      },
+      {
+       "text": "Entregar: Praga da Planície Ossária",
+       "next": "done_side_scorp",
+       "actions": [
+        {
+         "type": "completeQuest",
+         "quest": "side_scorp"
+        }
+       ],
+       "when": {
+        "type": "questState",
+        "quest": "side_scorp",
+        "state": "ready"
+       }
+      },
+      {
+       "text": "Aceitar: Caça aos Gigantes",
+       "next": "ok_side_giants",
+       "actions": [
+        {
+         "type": "startQuest",
+         "quest": "side_giants"
+        }
+       ],
+       "when": {
+        "type": "questState",
+        "quest": "side_giants",
+        "state": "inactive"
+       }
+      },
+      {
+       "text": "Entregar: Caça aos Gigantes",
+       "next": "done_side_giants",
+       "actions": [
+        {
+         "type": "completeQuest",
+         "quest": "side_giants"
+        }
+       ],
+       "when": {
+        "type": "questState",
+        "quest": "side_giants",
+        "state": "ready"
+       }
+      },
+      {
+       "text": "Até a próxima."
+      }
+     ]
+    },
+    "ok_side_giants": {
+     "text": "Os tricerátops pastam nos campos ao sul. Eles só atacam se provocados, mas atacam com tudo. Fique longe da gola e dos chifres, e bata de lado.",
+     "options": [
+      {
+       "text": "Certo."
+      }
+     ]
+    },
+    "done_side_giants": {
+     "text": "Carne para o inverno inteiro! Tome esse elmo: dois chifres, do primeiro tricerátops que abati.",
+     "options": [
+      {
+       "text": "Obrigado."
+      }
+     ]
+    },
+    "ok_side_eggs": {
+     "text": "Às vezes aparece um ninho de raptor longe da aldeia (aviso no minimapa). Pegue 3 ovos, mas a mãe não está longe.",
+     "options": [
+      {
+       "text": "Certo."
+      }
+     ]
+    },
+    "done_side_eggs": {
+     "text": "Ovos perfeitos! A tribo vai ter o que contar. Tome.",
+     "options": [
+      {
+       "text": "Obrigado."
+      }
+     ]
+    },
+    "ok_side_scorp": {
+     "text": "Escorpiões gigantes infestaram a Planície Ossária, a leste. O ferrão deles envenena: leve antídotos e abata 8.",
+     "options": [
+      {
+       "text": "Certo."
+      }
+     ]
+    },
+    "done_side_scorp": {
+     "text": "Menos pragas para as caravanas! Tome estes antídotos.",
+     "options": [
+      {
+       "text": "Obrigado."
+      }
+     ]
+    }
+   }
+  }
+ },
+ {
+  "id": "oru",
+  "name": "Oru",
+  "title": "Pintor de Cavernas",
+  "x": 150,
+  "y": 54,
+  "look": {
+   "skin": "#e0b894",
+   "hair": "#bfbfc8",
+   "shirt": "#9a5a3a",
+   "pants": "#4a4a5a",
+   "style": "bald",
+   "weapon": "staff",
+   "bag": true,
+   "beard": true
+  },
+  "dialogue": {
+   "entry": [
+    {
+     "when": {
+      "type": "questState",
+      "quest": "main_bones",
+      "state": "ready"
+     },
+     "node": "bn_ready"
+    },
+    {
+     "when": {
+      "type": "questState",
+      "quest": "main_bones",
+      "state": "active"
+     },
+     "node": "bn_active"
+    },
+    {
+     "when": {
+      "type": "questState",
+      "quest": "main_bones",
+      "state": "completed"
+     },
+     "node": "bn_after"
+    },
+    {
+     "when": {
+      "type": "questState",
+      "quest": "main_spino",
+      "state": "completed"
+     },
+     "node": "bn_offer"
+    },
+    {
+     "when": {
+      "type": "questState",
+      "quest": "side_monoliths",
+      "state": "ready"
+     },
+     "node": "ready"
+    },
+    {
+     "when": {
+      "type": "questState",
+      "quest": "side_monoliths",
+      "state": "active"
+     },
+     "node": "active"
+    },
+    {
+     "when": {
+      "type": "questState",
+      "quest": "side_monoliths",
+      "state": "completed"
+     },
+     "node": "done"
+    },
+    {
+     "node": "intro"
+    }
+   ],
+   "nodes": {
+    "intro": {
+     "text": "Poucos sobem até minha caverna... Eu pinto as histórias nas paredes, mas os Monólitos Ancestrais andam sussurrando nos meus sonhos. Vá até lá, caçador, escute com os próprios ouvidos e depois me conte.",
+     "options": [
+      {
+       "text": "Vou até os monólitos.",
+       "actions": [
+        {
+         "type": "startQuest",
+         "quest": "side_monoliths"
+        }
+       ],
+       "next": "accepted"
+      },
+      {
+       "text": "Não tenho tempo para isso."
+      }
+     ]
+    },
+    "accepted": {
+     "text": "Siga a trilha de pedra montanha abaixo, a sudoeste daqui. Cuidado com os dinossauros: eles não gostam de visitas.",
+     "options": [
+      {
+       "text": "Certo."
+      }
+     ]
+    },
+    "active": {
+     "text": "Ainda não visitou os monólitos? Ficam no fim da trilha de pedra, a sudoeste.",
+     "options": [
+      {
+       "text": "Estou a caminho."
+      }
+     ]
+    },
+    "ready": {
+     "text": "Então você também ouviu... São os espíritos dos primeiros caçadores, ainda velando a pedra. Leve este amuleto: o dente foi de um deles.",
+     "options": [
+      {
+       "text": "Aceitar o amuleto",
+       "actions": [
+        {
+         "type": "completeQuest",
+         "quest": "side_monoliths"
+        }
+       ],
+       "next": "done"
+      }
+     ]
+    },
+    "done": {
+     "text": "Que as montanhas o protejam, caçador.",
+     "options": [
+      {
+       "text": "Aceitar: Olhos do Vale",
+       "next": "ok_side_explore",
+       "actions": [
+        {
+         "type": "startQuest",
+         "quest": "side_explore"
+        }
+       ],
+       "when": {
+        "type": "questState",
+        "quest": "side_explore",
+        "state": "inactive"
+       }
+      },
+      {
+       "text": "Entregar: Olhos do Vale",
+       "next": "done_side_explore",
+       "actions": [
+        {
+         "type": "completeQuest",
+         "quest": "side_explore"
+        }
+       ],
+       "when": {
+        "type": "questState",
+        "quest": "side_explore",
+        "state": "ready"
+       }
+      },
+      {
+       "text": "E a você, Oru."
+      }
+     ]
+    },
+    "bn_offer": {
+     "text": "Você trouxe o fragmento do pântano, e eu sonhei com o segundo: ossos do tamanho de montanhas, a leste. O Cemitério dos Gigantes. O Anquilossauro Ancião guarda o fragmento, a besta mais antiga do vale. Ninguém voltou de lá, mas você não é ninguém.",
+     "options": [
+      {
+       "text": "Eu trarei o fragmento.",
+       "next": "bn_accepted",
+       "actions": [
+        {
+         "type": "startQuest",
+         "quest": "main_bones"
+        }
+       ]
+      },
+      {
+       "text": "Preciso me preparar."
+      }
+     ]
+    },
+    "bn_accepted": {
+     "text": "Siga a estrada de pedra do Monólito rumo ao leste. O Ancião é lento, mas cada pancada da cauda esmaga ossos. Os filhotes que ele chama são piores que ele.",
+     "options": [
+      {
+       "text": "Certo."
+      }
+     ]
+    },
+    "bn_active": {
+     "text": "O Cemitério dos Gigantes fica a leste. Traga o fragmento e o Ancião derrubado.",
+     "options": [
+      {
+       "text": "Estou indo."
+      }
+     ]
+    },
+    "bn_ready": {
+     "text": "O fragmento de ossos... Os dois juntos formam a chave dos Primeiros. Leve-os à Ugra: o ritual da Brasa pode começar.",
+     "options": [
+      {
+       "text": "Entregar o fragmento",
+       "actions": [
+        {
+         "type": "completeQuest",
+         "quest": "main_bones"
+        }
+       ],
+       "next": "bn_after"
+      }
+     ]
+    },
+    "bn_after": {
+     "text": "Fale com Ugra, ela sabe o que fazer com os fragmentos. Que as montanhas guiem você.",
+     "options": [
+      {
+       "text": "Aceitar: Olhos do Vale",
+       "next": "ok_side_explore",
+       "actions": [
+        {
+         "type": "startQuest",
+         "quest": "side_explore"
+        }
+       ],
+       "when": {
+        "type": "questState",
+        "quest": "side_explore",
+        "state": "inactive"
+       }
+      },
+      {
+       "text": "Entregar: Olhos do Vale",
+       "next": "done_side_explore",
+       "actions": [
+        {
+         "type": "completeQuest",
+         "quest": "side_explore"
+        }
+       ],
+       "when": {
+        "type": "questState",
+        "quest": "side_explore",
+        "state": "ready"
+       }
+      },
+      {
+       "text": "Aceitar: O Chifre do Carnotauro",
+       "next": "ok_side_carno",
+       "actions": [
+        {
+         "type": "startQuest",
+         "quest": "side_carno"
+        }
+       ],
+       "when": {
+        "type": "questState",
+        "quest": "side_carno",
+        "state": "inactive"
+       }
+      },
+      {
+       "text": "Entregar: O Chifre do Carnotauro",
+       "next": "done_side_carno",
+       "actions": [
+        {
+         "type": "completeQuest",
+         "quest": "side_carno"
+        }
+       ],
+       "when": {
+        "type": "questState",
+        "quest": "side_carno",
+        "state": "ready"
+       }
+      },
+      {
+       "text": "Até logo, Oru."
+      }
+     ]
+    },
+    "ok_side_explore": {
+     "text": "O vale é maior do que parece. Descubra 8 lugares (aparecem como \"Local descoberto\"): monólitos, covis, acampamentos... Quero pintá-los.",
+     "options": [
+      {
+       "text": "Certo."
+      }
+     ]
+    },
+    "done_side_explore": {
+     "text": "Que mapa maravilhoso você desenhou nos meus sonhos! Este âmbar é seu.",
+     "options": [
+      {
+       "text": "Obrigado."
+      }
+     ]
+    },
+    "ok_side_carno": {
+     "text": "O Carnotauro, o predador de chifres, vive na Planície Ossária e nas encostas da Caldeira. Traga 2 chifres. Ele investe de longe: desvie para o lado quando ele baixar a cabeça.",
+     "options": [
+      {
+       "text": "Certo."
+      }
+     ]
+    },
+    "done_side_carno": {
+     "text": "Chifres enormes! Vou pintar essa caçada nas paredes. Aceite este peitoral.",
+     "options": [
+      {
+       "text": "Obrigado."
+      }
+     ]
+    }
+   }
+  }
+ },
+ {
+  "id": "kaia",
+  "name": "Kaia",
+  "title": "Capitã da Guarda",
+  "x": 95,
+  "y": 99,
+  "look": {
+   "skin": "#b8805a",
+   "hair": "#2a1a14",
+   "shirt": "#7a3a2a",
+   "pants": "#4a3a2a",
+   "style": "long",
+   "paint": "#2a7a8a",
+   "weapon": "spear",
+   "bones": true,
+   "cloak": "#5a3a2a"
+  },
+  "dialogue": {
+   "entry": [
+    {
+     "when": {
+      "type": "questState",
+      "quest": "main_raid1",
+      "state": "ready"
+     },
+     "node": "raid_ready"
+    },
+    {
+     "when": {
+      "type": "questState",
+      "quest": "main_raid1",
+      "state": "active"
+     },
+     "node": "raid_active"
+    },
+    {
+     "when": {
+      "type": "questState",
+      "quest": "main_raid1",
+      "state": "completed"
+     },
+     "node": "hub"
+    },
+    {
+     "when": {
+      "type": "questState",
+      "quest": "main_palisade",
+      "state": "completed"
+     },
+     "node": "raid_offer"
+    },
+    {
+     "node": "locked"
+    }
+   ],
+   "nodes": {
+    "locked": {
+     "text": "Sou Kaia, capitã dos guerreiros. Quando a paliçada estiver de pé, vamos conversar sobre defesa. Fale com Torg.",
+     "options": [
+      {
+       "text": "Certo."
+      }
+     ]
+    },
+    "raid_offer": {
+     "text": "Então a paliçada está de pé. Bom. Mas muros sozinhos não seguram uma horda: precisamos de uma torre de vigia, e de você. Ao anoitecer, as feras descem. Sinta o cheiro de fumaça no ar: é o aviso. Aceita defender a Brasa?",
+     "options": [
+      {
+       "text": "Eu defendo a Brasa.",
+       "next": "raid_accepted",
+       "actions": [
+        {
+         "type": "startQuest",
+         "quest": "main_raid1"
+        }
+       ]
+      },
+      {
+       "text": "Preciso me preparar."
+      }
+     ]
+    },
+    "raid_accepted": {
+     "text": "Construa uma Torre de Vigia (menu da Aldeia, tecla V) e esteja pronto ao anoitecer. Os invasores correm direto para a Brasa: abata-os antes que a apaguem. As torres e a paliçada ajudam, mas é você quem vai decidir a noite.",
+     "options": [
+      {
+       "text": "Entendido."
+      }
+     ]
+    },
+    "raid_active": {
+     "text": "A horda vem ao anoitecer. Construa uma torre e fique perto da Brasa Mãe. Mate os invasores antes que a apaguem!",
+     "options": [
+      {
+       "text": "Abrir o menu da Aldeia.",
+       "actions": [
+        {
+         "type": "openVillage"
+        }
+       ]
+      },
+      {
+       "text": "Estou pronto."
+      }
+     ]
+    },
+    "raid_ready": {
+     "text": "A Brasa ainda arde! Você lutou como uma verdadeira guerreira. Tome este escudo: foi do meu pai.",
+     "options": [
+      {
+       "text": "Receber a recompensa",
+       "actions": [
+        {
+         "type": "completeQuest",
+         "quest": "main_raid1"
+        }
+       ],
+       "next": "hub"
+      }
+     ]
+    },
+    "hub": {
+     "text": "Capitã Kaia. A aldeia é só tão forte quanto o que você construir: torres, muros mais grossos, guardas. O que vai ser?",
+     "options": [
+      {
+       "text": "Aceitar: Olhos nas Torres",
+       "next": "ok_side_towers",
+       "actions": [
+        {
+         "type": "startQuest",
+         "quest": "side_towers"
+        }
+       ],
+       "when": {
+        "type": "questState",
+        "quest": "side_towers",
+        "state": "inactive"
+       }
+      },
+      {
+       "text": "Entregar: Olhos nas Torres",
+       "next": "done_side_towers",
+       "actions": [
+        {
+         "type": "completeQuest",
+         "quest": "side_towers"
+        }
+       ],
+       "when": {
+        "type": "questState",
+        "quest": "side_towers",
+        "state": "ready"
+       }
+      },
+      {
+       "text": "Aceitar: Guardas da Tribo",
+       "next": "ok_side_guards",
+       "actions": [
+        {
+         "type": "startQuest",
+         "quest": "side_guards"
+        }
+       ],
+       "when": {
+        "type": "questState",
+        "quest": "side_guards",
+        "state": "inactive"
+       }
+      },
+      {
+       "text": "Entregar: Guardas da Tribo",
+       "next": "done_side_guards",
+       "actions": [
+        {
+         "type": "completeQuest",
+         "quest": "side_guards"
+        }
+       ],
+       "when": {
+        "type": "questState",
+        "quest": "side_guards",
+        "state": "ready"
+       }
+      },
+      {
+       "text": "Abrir o menu da Aldeia.",
+       "actions": [
+        {
+         "type": "openVillage"
+        }
+       ]
+      },
+      {
+       "text": "Cure-me. (curar)",
+       "next": "healed",
+       "actions": [
+        {
+         "type": "heal"
+        }
+       ]
+      },
+      {
+       "text": "Até logo."
+      }
+     ]
+    },
+    "ok_side_towers": {
+     "text": "Duas torres, pelo menos. Elas atiram sozinhas nos inimigos que chegam perto da paliçada.",
+     "options": [
+      {
+       "text": "Certo."
+      }
+     ]
+    },
+    "done_side_towers": {
+     "text": "Olhos em toda parte! A tribo dorme melhor. Aqui, couro para suas armaduras.",
+     "options": [
+      {
+       "text": "Obrigado."
+      }
+     ]
+    },
+    "ok_side_guards": {
+     "text": "Construa a Cabana dos Guardas. Cada nível recruta mais um guerreiro, que fica de vigia e luta ao seu lado nos ataques.",
+     "options": [
+      {
+       "text": "Certo."
+      }
+     ]
+    },
+    "done_side_guards": {
+     "text": "A guarda está formada! Tome estas botas. Vão precisar de muito chão pela frente.",
+     "options": [
+      {
+       "text": "Obrigado."
+      }
+     ]
+    },
+    "healed": {
+     "text": "Pronto. Voltou à forma. Vá, a tribo precisa de você.",
+     "options": [
+      {
+       "text": "Obrigado."
+      }
+     ]
+    }
+   }
+  }
+ },
+ {
+  "id": "tuk",
+  "name": "Tuk",
+  "title": "Artesão de Pedra",
+  "x": 111,
+  "y": 99,
+  "look": {
+   "skin": "#d9a37c",
+   "hair": "#3a2418",
+   "shirt": "#6a5a4a",
+   "pants": "#5a4026",
+   "style": "bald",
+   "weapon": "club",
+   "beard": true,
+   "bag": true
+  },
+  "dialogue": {
+   "entry": [
+    {
+     "when": {
+      "type": "questState",
+      "quest": "main_forge",
+      "state": "ready"
+     },
+     "node": "forge_ready"
+    },
+    {
+     "when": {
+      "type": "questState",
+      "quest": "main_forge",
+      "state": "active"
+     },
+     "node": "forge_active"
+    },
+    {
+     "when": {
+      "type": "questState",
+      "quest": "main_forge",
+      "state": "completed"
+     },
+     "node": "hub"
+    },
+    {
+     "when": {
+      "type": "questState",
+      "quest": "main_raid1",
+      "state": "completed"
+     },
+     "node": "forge_offer"
+    },
+    {
+     "node": "locked"
+    }
+   ],
+   "nodes": {
+    "locked": {
+     "text": "Tuk, artesão. Faço ferramentas e armas. Mas sem uma boa defesa, não adianta forjar nada: ajude Kaia antes.",
+     "options": [
+      {
+       "text": "Certo."
+      }
+     ]
+    },
+    "forge_offer": {
+     "text": "Você segurou a horda, ouvi dizer! Então vou lhe dizer o que a tribo precisa: armas de verdade. Machados, lanças, marretas que partem crânio de raptor. Para isso, preciso de uma Forja de Pedra. Constrói pra mim?",
+     "options": [
+      {
+       "text": "Construo a forja.",
+       "next": "forge_accepted",
+       "actions": [
+        {
+         "type": "startQuest",
+         "quest": "main_forge"
+        }
+       ]
+      },
+      {
+       "text": "Depois."
+      }
+     ]
+    },
+    "forge_accepted": {
+     "text": "Menu da Aldeia, tecla V. Lenha e sílex, bastante sílex. Quando a forja estiver acesa, eu ensino você a fabricar.",
+     "options": [
+      {
+       "text": "Certo."
+      }
+     ]
+    },
+    "forge_active": {
+     "text": "A forja ainda não está de pé. Preciso de lenha e sílex.",
+     "options": [
+      {
+       "text": "Abrir o menu da Aldeia.",
+       "actions": [
+        {
+         "type": "openVillage"
+        }
+       ]
+      },
+      {
+       "text": "Estou juntando."
+      }
+     ]
+    },
+    "forge_ready": {
+     "text": "Que beleza de forja! O fogo já está quente. Agora posso trabalhar. Tome o sílex e uma faca de presente.",
+     "options": [
+      {
+       "text": "Receber a recompensa",
+       "actions": [
+        {
+         "type": "completeQuest",
+         "quest": "main_forge"
+        }
+       ],
+       "next": "hub"
+      }
+     ]
+    },
+    "hub": {
+     "text": "Pronto para forjar. Armas na Forja, armaduras no Curtume, amuletos e pastas no Altar. Cada oficina melhora de nível com materiais. Abra o menu de Ofício (tecla K).",
+     "options": [
+      {
+       "text": "Aceitar: Mãos de Artesão",
+       "next": "ok_side_craft",
+       "actions": [
+        {
+         "type": "startQuest",
+         "quest": "side_craft"
+        }
+       ],
+       "when": {
+        "type": "questState",
+        "quest": "side_craft",
+        "state": "inactive"
+       }
+      },
+      {
+       "text": "Entregar: Mãos de Artesão",
+       "next": "done_side_craft",
+       "actions": [
+        {
+         "type": "completeQuest",
+         "quest": "side_craft"
+        }
+       ],
+       "when": {
+        "type": "questState",
+        "quest": "side_craft",
+        "state": "ready"
+       }
+      },
+      {
+       "text": "Fabricar armas (Forja).",
+       "actions": [
+        {
+         "type": "openCrafting",
+         "station": "forge"
+        }
+       ]
+      },
+      {
+       "text": "Fabricar armaduras (Curtume).",
+       "actions": [
+        {
+         "type": "openCrafting",
+         "station": "tannery"
+        }
+       ]
+      },
+      {
+       "text": "Fabricar amuletos e pastas (Altar).",
+       "actions": [
+        {
+         "type": "openCrafting",
+         "station": "altar"
+        }
+       ]
+      },
+      {
+       "text": "Aceitar: Vidro Vulcânico",
+       "next": "ok_side_obsidian",
+       "actions": [
+        {
+         "type": "startQuest",
+         "quest": "side_obsidian"
+        }
+       ],
+       "when": {
+        "type": "questState",
+        "quest": "side_obsidian",
+        "state": "inactive"
+       }
+      },
+      {
+       "text": "Entregar: Vidro Vulcânico",
+       "next": "done_side_obsidian",
+       "actions": [
+        {
+         "type": "completeQuest",
+         "quest": "side_obsidian"
+        }
+       ],
+       "when": {
+        "type": "questState",
+        "quest": "side_obsidian",
+        "state": "ready"
+       }
+      },
+      {
+       "text": "Abrir o menu da Aldeia.",
+       "actions": [
+        {
+         "type": "openVillage"
+        }
+       ]
+      },
+      {
+       "text": "Até logo."
+      }
+     ]
+    },
+    "ok_side_obsidian": {
+     "text": "Obsidiana: vidro negro das Montanhas de Cinzas. Perto da Caverna de Oru e da Caldeira. Cuidado com os pteranodontes.",
+     "options": [
+      {
+       "text": "Certo."
+      }
+     ]
+    },
+    "done_side_obsidian": {
+     "text": "Que vidro perfeito! Vou fazer lâminas dignas de um rei. Tome estas pastas.",
+     "options": [
+      {
+       "text": "Obrigado."
+      }
+     ]
+    },
+    "ok_side_craft": {
+     "text": "Fabrique 3 itens quaisquer (aperte K ou E perto de uma oficina). Quero ver se você tem mão boa.",
+     "options": [
+      {
+       "text": "Certo."
+      }
+     ]
+    },
+    "done_side_craft": {
+     "text": "Boas peças! Você tem jeito. Tome o sílex.",
+     "options": [
+      {
+       "text": "Obrigado."
+      }
+     ]
+    }
+   }
+  }
+ },
+ {
+  "id": "zul",
+  "name": "Zul",
+  "title": "Xamã do Pântano",
+  "x": 168,
+  "y": 162,
+  "look": {
+   "skin": "#a8704a",
+   "hair": "#d8d0c0",
+   "shirt": "#3f6a58",
+   "pants": "#4a3a2a",
+   "style": "hood",
+   "weapon": "staff",
+   "antlers": true,
+   "beard": true,
+   "cloak": "#2f5a4a",
+   "bones": true
+  },
+  "dialogue": {
+   "entry": [
+    {
+     "when": {
+      "type": "questState",
+      "quest": "main_spino",
+      "state": "ready"
+     },
+     "node": "sp_ready"
+    },
+    {
+     "when": {
+      "type": "questState",
+      "quest": "main_spino",
+      "state": "active"
+     },
+     "node": "sp_active"
+    },
+    {
+     "when": {
+      "type": "questState",
+      "quest": "main_spino",
+      "state": "completed"
+     },
+     "node": "hub"
+    },
+    {
+     "when": {
+      "type": "questState",
+      "quest": "main_swamp",
+      "state": "completed"
+     },
+     "node": "sp_offer"
+    },
+    {
+     "when": {
+      "type": "questState",
+      "quest": "main_forge",
+      "state": "completed"
+     },
+     "node": "zul_intro"
+    },
+    {
+     "node": "locked"
+    }
+   ],
+   "nodes": {
+    "locked": {
+     "text": "Um forasteiro no pântano... Este lugar devora os fracos. Volte quando sua aldeia estiver mais forte.",
+     "options": [
+      {
+       "text": "Entendi."
+      }
+     ]
+    },
+    "zul_intro": {
+     "text": "Você chegou até aqui, no pântano. Os dilofossauros cospem veneno, e a lama atrasa seus passos. Se você quer ajudar a curar a febre da tribo, procure a Lótus: ela cresce nas poças mais fundas.",
+     "options": [
+      {
+       "text": "Aceitar: Veneno para a Xamã",
+       "next": "ok_side_venom",
+       "actions": [
+        {
+         "type": "startQuest",
+         "quest": "side_venom"
+        }
+       ],
+       "when": {
+        "type": "questState",
+        "quest": "side_venom",
+        "state": "inactive"
+       }
+      },
+      {
+       "text": "Entregar: Veneno para a Xamã",
+       "next": "done_side_venom",
+       "actions": [
+        {
+         "type": "completeQuest",
+         "quest": "side_venom"
+        }
+       ],
+       "when": {
+        "type": "questState",
+        "quest": "side_venom",
+        "state": "ready"
+       }
+      },
+      {
+       "text": "Cure-me. (curar)",
+       "next": "healed",
+       "actions": [
+        {
+         "type": "heal"
+        }
+       ]
+      },
+      {
+       "text": "Até logo."
+      }
+     ]
+    },
+    "sp_offer": {
+     "text": "A febre baixou, mas não acabou: a fonte dela é o Espinossauro, o gigante que envenena a água do pântano. Ele guarda um fragmento do totem dos Primeiros. Derrube-o, e a água será limpa. Aceita?",
+     "options": [
+      {
+       "text": "Eu derrubo o Espinossauro.",
+       "next": "sp_accepted",
+       "actions": [
+        {
+         "type": "startQuest",
+         "quest": "main_spino"
+        }
+       ]
+      },
+      {
+       "text": "Preciso me preparar."
+      },
+      {
+       "text": "Cure-me. (curar)",
+       "next": "healed",
+       "actions": [
+        {
+         "type": "heal"
+        }
+       ]
+      }
+     ]
+    },
+    "sp_accepted": {
+     "text": "O covil fica a sudeste, entre as águas mais fundas. Ele é rápido, e quando se ferir muito, chama dilofossauros. Seu rabo e sua boca são tudo o que precisa temer... e o veneno dos filhotes.",
+     "options": [
+      {
+       "text": "Certo."
+      }
+     ]
+    },
+    "sp_active": {
+     "text": "O Espinossauro ainda envenena as águas, sudeste daqui. Traga o fragmento do totem.",
+     "options": [
+      {
+       "text": "Cure-me. (curar)",
+       "next": "healed",
+       "actions": [
+        {
+         "type": "heal"
+        }
+       ]
+      },
+      {
+       "text": "Estou indo."
+      }
+     ]
+    },
+    "sp_ready": {
+     "text": "Você realmente o derrubou! A água já clareia. Tome estas botas e escamas, você merece.",
+     "options": [
+      {
+       "text": "Receber a recompensa",
+       "actions": [
+        {
+         "type": "completeQuest",
+         "quest": "main_spino"
+        }
+       ],
+       "next": "hub"
+      }
+     ]
+    },
+    "hub": {
+     "text": "Você libertou o pântano. As águas voltam a correr limpas. O fragmento do totem é seu, mas Oru sabe mais sobre ele.",
+     "options": [
+      {
+       "text": "Aceitar: Velas do Sol",
+       "next": "ok_side_dimetro",
+       "actions": [
+        {
+         "type": "startQuest",
+         "quest": "side_dimetro"
+        }
+       ],
+       "when": {
+        "type": "questState",
+        "quest": "side_dimetro",
+        "state": "inactive"
+       }
+      },
+      {
+       "text": "Entregar: Velas do Sol",
+       "next": "done_side_dimetro",
+       "actions": [
+        {
+         "type": "completeQuest",
+         "quest": "side_dimetro"
+        }
+       ],
+       "when": {
+        "type": "questState",
+        "quest": "side_dimetro",
+        "state": "ready"
+       }
+      },
+      {
+       "text": "Aceitar: Veneno para a Xamã",
+       "next": "ok_side_venom",
+       "actions": [
+        {
+         "type": "startQuest",
+         "quest": "side_venom"
+        }
+       ],
+       "when": {
+        "type": "questState",
+        "quest": "side_venom",
+        "state": "inactive"
+       }
+      },
+      {
+       "text": "Entregar: Veneno para a Xamã",
+       "next": "done_side_venom",
+       "actions": [
+        {
+         "type": "completeQuest",
+         "quest": "side_venom"
+        }
+       ],
+       "when": {
+        "type": "questState",
+        "quest": "side_venom",
+        "state": "ready"
+       }
+      },
+      {
+       "text": "Cure-me. (curar)",
+       "next": "healed",
+       "actions": [
+        {
+         "type": "heal"
+        }
+       ]
+      },
+      {
+       "text": "Até logo, Zul."
+      }
+     ]
+    },
+    "ok_side_venom": {
+     "text": "Cinco glândulas de dilofossauro. Cuidado: o veneno cai bem em quem não desvia.",
+     "options": [
+      {
+       "text": "Certo."
+      }
+     ]
+    },
+    "done_side_venom": {
+     "text": "Excelente! Meus unguentos ficarão fortes. Tome estas pastas.",
+     "options": [
+      {
+       "text": "Obrigado."
+      }
+     ]
+    },
+    "healed": {
+     "text": "O pântano lhe dá forças. Vá em paz.",
+     "options": [
+      {
+       "text": "Obrigado."
+      }
+     ]
+    },
+    "ok_side_dimetro": {
+     "text": "Os dimetrodontes aquecem o sangue ao sol com as velas das costas. As nervuras servem para meus unguentos. Traga 3 velas, vivem nas margens do pântano e na estrada leste.",
+     "options": [
+      {
+       "text": "Certo."
+      }
+     ]
+    },
+    "done_side_dimetro": {
+     "text": "Ótimas velas! Meus unguentos vão aquecer a tribo. Tome estas escamas.",
+     "options": [
+      {
+       "text": "Obrigado."
+      }
+     ]
+    }
+   }
+  }
+ },
+ {
+  "id": "ayo",
+  "name": "Ayo",
+  "title": "Coletora",
+  "x": 98,
+  "y": 101,
+  "look": {
+   "skin": "#b8805a",
+   "hair": "#2a1a14",
+   "shirt": "#5a8a4a",
+   "pants": "#6a4a30",
+   "style": "long",
+   "bag": true
+  },
+  "villager": {
+   "requires": {
+    "type": "building",
+    "building": "depot",
+    "level": 1
+   },
+   "production": [
+    {
+     "item": "wood",
+     "qty": [
+      4,
+      8
+     ]
+    },
+    {
+     "item": "herb",
+     "qty": [
+      2,
+      4
+     ]
+    }
+   ]
+  },
+  "dialogue": {
+   "entry": [
+    {
+     "when": {
+      "type": "questState",
+      "quest": "side_deposit",
+      "state": "ready"
+     },
+     "node": "dep_ready"
+    },
+    {
+     "when": {
+      "type": "questState",
+      "quest": "side_deposit",
+      "state": "active"
+     },
+     "node": "dep_active"
+    },
+    {
+     "when": {
+      "type": "tier",
+      "min": 3
+     },
+     "node": "t3"
+    },
+    {
+     "node": "t1"
+    }
+   ],
+   "nodes": {
+    "t1": {
+     "text": "Vim cuidar do depósito. Todo amanhecer eu saio para juntar lenha e ervas e guardo tudo lá dentro. Quanto maior a aldeia, mais eu consigo trazer.",
+     "options": [
+      {
+       "text": "Guardar meus recursos no depósito.",
+       "actions": [
+        {
+         "type": "openDepot"
+        }
+       ]
+      },
+      {
+       "text": "Aceitar: Estoque da Tribo",
+       "next": "ok_side_deposit",
+       "actions": [
+        {
+         "type": "startQuest",
+         "quest": "side_deposit"
+        }
+       ],
+       "when": {
+        "type": "questState",
+        "quest": "side_deposit",
+        "state": "inactive"
+       }
+      },
+      {
+       "text": "Entregar: Estoque da Tribo",
+       "next": "done_side_deposit",
+       "actions": [
+        {
+         "type": "completeQuest",
+         "quest": "side_deposit"
+        }
+       ],
+       "when": {
+        "type": "questState",
+        "quest": "side_deposit",
+        "state": "ready"
+       }
+      },
+      {
+       "text": "Até logo."
+      }
+     ]
+    },
+    "t3": {
+     "text": "A vila cresceu tanto que preciso de ajudantes! O depósito está cheio de lenha e ervas, graças a todos. Você também pode guardar seus recursos lá, sabia?",
+     "options": [
+      {
+       "text": "Guardar meus recursos.",
+       "actions": [
+        {
+         "type": "openDepot"
+        }
+       ]
+      },
+      {
+       "text": "Aceitar: Estoque da Tribo",
+       "next": "ok_side_deposit",
+       "actions": [
+        {
+         "type": "startQuest",
+         "quest": "side_deposit"
+        }
+       ],
+       "when": {
+        "type": "questState",
+        "quest": "side_deposit",
+        "state": "inactive"
+       }
+      },
+      {
+       "text": "Entregar: Estoque da Tribo",
+       "next": "done_side_deposit",
+       "actions": [
+        {
+         "type": "completeQuest",
+         "quest": "side_deposit"
+        }
+       ],
+       "when": {
+        "type": "questState",
+        "quest": "side_deposit",
+        "state": "ready"
+       }
+      },
+      {
+       "text": "Até logo."
+      }
+     ]
+    },
+    "ok_side_deposit": {
+     "text": "Guarde 60 itens no depósito (menu do Depósito, tecla B, ou fale comigo e peça para guardar). Cada recurso que você guarda conta.",
+     "options": [
+      {
+       "text": "Certo."
+      }
+     ]
+    },
+    "done_side_deposit": {
+     "text": "Quanta fartura! Tome este âmbar, para dar sorte à tribo.",
+     "options": [
+      {
+       "text": "Obrigado."
+      }
+     ]
+    },
+    "dep_active": {
+     "text": "Guarde 60 itens no depósito. Quando fizer isso, volto a falar com você.",
+     "options": [
+      {
+       "text": "Guardar agora.",
+       "actions": [
+        {
+         "type": "openDepot"
+        }
+       ]
+      },
+      {
+       "text": "Certo."
+      }
+     ]
+    },
+    "dep_ready": {
+     "text": "Você guardou tudo isso! Que fartura. Tome este âmbar.",
+     "options": [
+      {
+       "text": "Receber a recompensa",
+       "actions": [
+        {
+         "type": "completeQuest",
+         "quest": "side_deposit"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  }
+ },
+ {
+  "id": "rok",
+  "name": "Rok",
+  "title": "Caçador da Tribo",
+  "x": 105,
+  "y": 99,
+  "look": {
+   "skin": "#d9a37c",
+   "hair": "#6a3a1a",
+   "shirt": "#8a5a3a",
+   "pants": "#5a4026",
+   "style": "cap",
+   "weapon": "spear",
+   "paint": "#c0392b"
+  },
+  "villager": {
+   "requires": {
+    "type": "building",
+    "building": "barracks",
+    "level": 1
+   },
+   "production": [
+    {
+     "item": "raw_meat",
+     "qty": [
+      3,
+      6
+     ]
+    },
+    {
+     "item": "hide",
+     "qty": [
+      1,
+      3
+     ]
+    }
+   ]
+  },
+  "dialogue": {
+   "entry": [
+    {
+     "when": {
+      "type": "questState",
+      "quest": "side_galli",
+      "state": "ready"
+     },
+     "node": "gl_ready"
+    },
+    {
+     "node": "hub"
+    }
+   ],
+   "nodes": {
+    "hub": {
+     "text": "Ouvi que você é caçador. Eu vigio e cuido da carne da tribo: todo amanhecer saio e volto com carne e couro para o depósito. Se uma manada passar perto da aldeia, não perca: é muita carne.",
+     "options": [
+      {
+       "text": "Aceitar: Caça Veloz",
+       "next": "ok_side_galli",
+       "actions": [
+        {
+         "type": "startQuest",
+         "quest": "side_galli"
+        }
+       ],
+       "when": {
+        "type": "questState",
+        "quest": "side_galli",
+        "state": "inactive"
+       }
+      },
+      {
+       "text": "Entregar: Caça Veloz",
+       "next": "done_side_galli",
+       "actions": [
+        {
+         "type": "completeQuest",
+         "quest": "side_galli"
+        }
+       ],
+       "when": {
+        "type": "questState",
+        "quest": "side_galli",
+        "state": "ready"
+       }
+      },
+      {
+       "text": "Dicas de caça?",
+       "next": "tips"
+      },
+      {
+       "text": "Até logo."
+      }
+     ]
+    },
+    "tips": {
+     "text": "Raptors e compys atacam em bando e cercam você pelos lados: não se deixe encurralar. Os dentes-de-sabre e raptors dão botes: olhe o aviso vermelho no chão e role para o lado (tecla F). Tricerátops investem em linha reta: sai da frente.",
+     "options": [
+      {
+       "text": "Valeu, Rok."
+      }
+     ]
+    },
+    "ok_side_galli": {
+     "text": "Gallimimus são rápidos, correm quando você chega perto. Cerque ou use a funda. Abata 5.",
+     "options": [
+      {
+       "text": "Certo."
+      }
+     ]
+    },
+    "done_side_galli": {
+     "text": "Boa caçada! Tome este ensopado.",
+     "options": [
+      {
+       "text": "Obrigado."
+      }
+     ]
+    },
+    "gl_ready": {
+     "text": "Aquelas penas voando... você pegou 5, hein? Tome sua recompensa.",
+     "options": [
+      {
+       "text": "Receber a recompensa",
+       "actions": [
+        {
+         "type": "completeQuest",
+         "quest": "side_galli"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  }
+ },
+ {
+  "id": "dun",
+  "name": "Dun",
+  "title": "Garimpeiro",
+  "x": 108,
+  "y": 100,
+  "look": {
+   "skin": "#c98f66",
+   "hair": "#2a2a2a",
+   "shirt": "#6a5a4a",
+   "pants": "#4a3a2a",
+   "style": "bald",
+   "beard": true,
+   "weapon": "club"
+  },
+  "villager": {
+   "requires": {
+    "type": "building",
+    "building": "forge",
+    "level": 1
+   },
+   "production": [
+    {
+     "item": "flint",
+     "qty": [
+      4,
+      8
+     ]
+    },
+    {
+     "item": "big_bone",
+     "qty": [
+      1,
+      2
+     ]
+    }
+   ]
+  },
+  "dialogue": {
+   "entry": [
+    {
+     "node": "hub"
+    }
+   ],
+   "nodes": {
+    "hub": {
+     "text": "Cuido da pedra e do osso da forja: todo amanhecer trago sílex e ossos para o depósito. Se a forja crescer, trago mais. Tuk fica feliz.",
+     "options": [
+      {
+       "text": "Como vai o garimpo?",
+       "next": "dig"
+      },
+      {
+       "text": "Até logo."
+      }
+     ]
+    },
+    "dig": {
+     "text": "O melhor sílex fica nas encostas, perto das Montanhas. A obsidiana, só na Caldeira. Cuidado com os pteranodontes: mergulham sem aviso.",
+     "options": [
+      {
+       "text": "Valeu, Dun."
+      }
+     ]
+    }
+   }
+  }
+ },
+ {
+  "id": "pip",
+  "name": "Pip",
+  "title": "Criança Curiosa",
+  "x": 102,
+  "y": 100,
+  "look": {
+   "skin": "#e0b894",
+   "hair": "#4a2a1a",
+   "shirt": "#c0583a",
+   "pants": "#6a4a30",
+   "style": "short",
+   "paint": "#2a7a8a"
+  },
+  "villager": {
+   "requires": {
+    "type": "tier",
+    "min": 2
+   }
+  },
+  "dialogue": {
+   "entry": [
+    {
+     "when": {
+      "type": "tier",
+      "min": 4
+     },
+     "node": "t4"
+    },
+    {
+     "when": {
+      "type": "tier",
+      "min": 3
+     },
+     "node": "t3"
+    },
+    {
+     "node": "t2"
+    }
+   ],
+   "nodes": {
+    "t2": {
+     "text": "Meu nome é Pip! Eu vi um dinossauro de pescoço comprido ontem de manhã! Ugra disse que são parassaurolofos e que vêm em manadas. Eles são mansos, mas é muita carne!",
+     "options": [
+      {
+       "text": "Legal, Pip."
+      }
+     ]
+    },
+    "t3": {
+     "text": "A vila tá enorme! Agora tem guarda, torre, tudo! Eu quero ser caçador quando crescer, que nem você!",
+     "options": [
+      {
+       "text": "Você vai ser, Pip."
+      }
+     ]
+    },
+    "t4": {
+     "text": "Você é a lenda do Primeiro Dia! Eu vou contar pra todo mundo! Sabia que dizem que o vulcão tem um coração de fogo?",
+     "options": [
+      {
+       "text": "Eu sei, Pip."
+      }
+     ]
+    }
+   }
+  }
+ },
+ {
+  "id": "karu",
+  "name": "Karu",
+  "title": "Mercador Viajante",
+  "x": 96,
+  "y": 106,
+  "look": {
+   "skin": "#a8704a",
+   "hair": "#bfbfc8",
+   "shirt": "#8a3a5a",
+   "pants": "#4a3a2a",
+   "style": "hood",
+   "bag": true,
+   "cloak": "#5a2a4a",
+   "antlers": false
+  },
+  "villager": {
+   "requires": {
+    "type": "event",
+    "event": "merchant"
+   },
+   "eventOnly": "merchant"
+  },
+  "dialogue": {
+   "entry": [
+    {
+     "node": "hub"
+    }
+   ],
+   "nodes": {
+    "hub": {
+     "text": "Saudações! Sou Karu, de uma tribo distante. Trago mercadorias raras. Parto ao anoitecer, então olhe depressa!",
+     "options": [
+      {
+       "text": "Âmbar (60 conchas)",
+       "next": "bought",
+       "actions": [
+        {
+         "type": "buy",
+         "item": "amber",
+         "qty": 1,
+         "price": 60
+        }
+       ],
+       "failNext": "nogold"
+      },
+      {
+       "text": "Obsidiana (45 conchas)",
+       "next": "bought",
+       "actions": [
+        {
+         "type": "buy",
+         "item": "obsidian",
+         "qty": 1,
+         "price": 45
+        }
+       ],
+       "failNext": "nogold"
+      },
+      {
+       "text": "Escama de Dinossauro (40 conchas)",
+       "next": "bought",
+       "actions": [
+        {
+         "type": "buy",
+         "item": "dino_scale",
+         "qty": 1,
+         "price": 40
+        }
+       ],
+       "failNext": "nogold"
+      },
+      {
+       "text": "Presa de Dente-de-Sabre (55 conchas)",
+       "next": "bought",
+       "actions": [
+        {
+         "type": "buy",
+         "item": "saber_fang",
+         "qty": 1,
+         "price": 55
+        }
+       ],
+       "failNext": "nogold"
+      },
+      {
+       "text": "Pasta Curativa Forte (90 conchas)",
+       "next": "bought",
+       "actions": [
+        {
+         "type": "buy",
+         "item": "greater_salve",
+         "qty": 1,
+         "price": 90
+        }
+       ],
+       "failNext": "nogold"
+      },
+      {
+       "text": "Antídoto de Lótus (35 conchas)",
+       "next": "bought",
+       "actions": [
+        {
+         "type": "buy",
+         "item": "antidote",
+         "qty": 1,
+         "price": 35
+        }
+       ],
+       "failNext": "nogold"
+      },
+      {
+       "text": "Alguma novidade do vale?",
+       "next": "rumor"
+      },
+      {
+       "text": "Até logo."
+      }
+     ]
+    },
+    "bought": {
+     "text": "Ótima escolha! Mais alguma coisa?",
+     "options": [
+      {
+       "text": "Quero comprar mais.",
+       "next": "hub"
+      },
+      {
+       "text": "É só isso."
+      }
+     ]
+    },
+    "nogold": {
+     "text": "Hmm. Faltam conchas ou espaço na sua bolsa. Tente guardar algo no depósito!",
+     "options": [
+      {
+       "text": "Volto já.",
+       "next": "hub"
+      },
+      {
+       "text": "Até logo."
+      }
+     ]
+    },
+    "rumor": {
+     "text": "Vindo pela trilha leste, ouvi rugidos na Planície Ossária: um carnotauro, e escorpiões enormes. E na Caldeira... algo cor de brasa. Não vá sem armadura boa!",
+     "options": [
+      {
+       "text": "Obrigado, Karu."
+      }
+     ]
+    }
+   }
+  }
+ }
+]

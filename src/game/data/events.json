@@ -1,0 +1,52 @@
+[
+ {
+  "id": "migration",
+  "name": "Migração de Gigantes",
+  "description": "Uma manada de parassaurolofos cruza o vale perto da aldeia. É hora de caçar!",
+  "kind": "migration",
+  "weight": 3,
+  "minDay": 2,
+  "cooldown": 4,
+  "duration": 170
+ },
+ {
+  "id": "merchant",
+  "name": "O Mercador Karu",
+  "description": "Karu, mercador de outra tribo, chegou à aldeia com mercadorias raras. Ele parte ao anoitecer.",
+  "kind": "merchant",
+  "weight": 3,
+  "minDay": 3,
+  "cooldown": 3,
+  "duration": 240
+ },
+ {
+  "id": "ashfall",
+  "name": "Chuva de Cinzas",
+  "description": "O vulcão cospe cinzas sobre o vale. Os predadores ficam inquietos e enxergam você de mais longe.",
+  "kind": "ashfall",
+  "weight": 2,
+  "minDay": 4,
+  "cooldown": 5,
+  "duration": 200
+ },
+ {
+  "id": "nest",
+  "name": "Ninho de Ovos",
+  "description": "Alguém avistou um ninho de raptor fora da aldeia. Os ovos valem muito, mas a mãe não está longe.",
+  "kind": "nest",
+  "weight": 2,
+  "minDay": 3,
+  "cooldown": 4,
+  "duration": 420
+ },
+ {
+  "id": "hunter",
+  "name": "Caçador Ferido",
+  "description": "Um caçador ferido pede ajuda na estrada. Leve uma pasta curativa.",
+  "kind": "hunter",
+  "weight": 2,
+  "minDay": 3,
+  "cooldown": 4,
+  "duration": 360
+ }
+]

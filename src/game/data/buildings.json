@@ -1,0 +1,644 @@
+[
+ {
+  "id": "palisade",
+  "name": "Paliçada",
+  "kind": "palisade",
+  "description": "Muralha de troncos afiados em volta da aldeia. As hordas precisam quebrá-la para entrar, fora dos portões das trilhas. É reparada ao amanhecer.",
+  "levels": [
+   {
+    "cost": [
+     {
+      "item": "wood",
+      "qty": 30
+     },
+     {
+      "item": "flint",
+      "qty": 8
+     }
+    ],
+    "stats": {
+     "wallHp": 70
+    },
+    "requiresFlag": {
+     "flag": "raids_enabled",
+     "hint": "Fale com Torg sobre a paliçada."
+    }
+   },
+   {
+    "cost": [
+     {
+      "item": "wood",
+      "qty": 50
+     },
+     {
+      "item": "flint",
+      "qty": 14
+     },
+     {
+      "item": "hide",
+      "qty": 4
+     }
+    ],
+    "requiresQuest": "main_raid1",
+    "stats": {
+     "wallHp": 150
+    }
+   },
+   {
+    "cost": [
+     {
+      "item": "wood",
+      "qty": 80
+     },
+     {
+      "item": "flint",
+      "qty": 24
+     },
+     {
+      "item": "big_bone",
+      "qty": 10
+     },
+     {
+      "item": "hide",
+      "qty": 8
+     }
+    ],
+    "requiresQuest": "main_spino",
+    "stats": {
+     "wallHp": 260
+    }
+   }
+  ]
+ },
+ {
+  "id": "tower_n",
+  "name": "Torre Norte",
+  "kind": "tower",
+  "description": "Torre de vigia com arremessadores de lança. Atira sozinha nos inimigos que chegam perto.",
+  "levels": [
+   {
+    "cost": [
+     {
+      "item": "wood",
+      "qty": 14
+     },
+     {
+      "item": "flint",
+      "qty": 6
+     }
+    ],
+    "requiresBuilding": {
+     "id": "palisade",
+     "level": 1
+    },
+    "stats": {
+     "towerDamage": 14,
+     "towerRange": 210,
+     "towerCooldown": 1.7
+    }
+   },
+   {
+    "cost": [
+     {
+      "item": "wood",
+      "qty": 24
+     },
+     {
+      "item": "flint",
+      "qty": 10
+     },
+     {
+      "item": "big_bone",
+      "qty": 4
+     }
+    ],
+    "stats": {
+     "towerDamage": 24,
+     "towerRange": 225,
+     "towerCooldown": 1.5
+    }
+   },
+   {
+    "cost": [
+     {
+      "item": "wood",
+      "qty": 36
+     },
+     {
+      "item": "obsidian",
+      "qty": 4
+     },
+     {
+      "item": "big_bone",
+      "qty": 8
+     }
+    ],
+    "stats": {
+     "towerDamage": 38,
+     "towerRange": 245,
+     "towerCooldown": 1.3
+    }
+   }
+  ]
+ },
+ {
+  "id": "tower_e",
+  "name": "Torre Leste",
+  "kind": "tower",
+  "description": "Torre de vigia com arremessadores de lança. Atira sozinha nos inimigos que chegam perto.",
+  "levels": [
+   {
+    "cost": [
+     {
+      "item": "wood",
+      "qty": 14
+     },
+     {
+      "item": "flint",
+      "qty": 6
+     }
+    ],
+    "requiresBuilding": {
+     "id": "palisade",
+     "level": 1
+    },
+    "stats": {
+     "towerDamage": 14,
+     "towerRange": 210,
+     "towerCooldown": 1.7
+    }
+   },
+   {
+    "cost": [
+     {
+      "item": "wood",
+      "qty": 24
+     },
+     {
+      "item": "flint",
+      "qty": 10
+     },
+     {
+      "item": "big_bone",
+      "qty": 4
+     }
+    ],
+    "stats": {
+     "towerDamage": 24,
+     "towerRange": 225,
+     "towerCooldown": 1.5
+    }
+   },
+   {
+    "cost": [
+     {
+      "item": "wood",
+      "qty": 36
+     },
+     {
+      "item": "obsidian",
+      "qty": 4
+     },
+     {
+      "item": "big_bone",
+      "qty": 8
+     }
+    ],
+    "stats": {
+     "towerDamage": 38,
+     "towerRange": 245,
+     "towerCooldown": 1.3
+    }
+   }
+  ]
+ },
+ {
+  "id": "tower_s",
+  "name": "Torre Sul",
+  "kind": "tower",
+  "description": "Torre de vigia com arremessadores de lança. Atira sozinha nos inimigos que chegam perto.",
+  "levels": [
+   {
+    "cost": [
+     {
+      "item": "wood",
+      "qty": 14
+     },
+     {
+      "item": "flint",
+      "qty": 6
+     }
+    ],
+    "requiresBuilding": {
+     "id": "palisade",
+     "level": 1
+    },
+    "stats": {
+     "towerDamage": 14,
+     "towerRange": 210,
+     "towerCooldown": 1.7
+    }
+   },
+   {
+    "cost": [
+     {
+      "item": "wood",
+      "qty": 24
+     },
+     {
+      "item": "flint",
+      "qty": 10
+     },
+     {
+      "item": "big_bone",
+      "qty": 4
+     }
+    ],
+    "stats": {
+     "towerDamage": 24,
+     "towerRange": 225,
+     "towerCooldown": 1.5
+    }
+   },
+   {
+    "cost": [
+     {
+      "item": "wood",
+      "qty": 36
+     },
+     {
+      "item": "obsidian",
+      "qty": 4
+     },
+     {
+      "item": "big_bone",
+      "qty": 8
+     }
+    ],
+    "stats": {
+     "towerDamage": 38,
+     "towerRange": 245,
+     "towerCooldown": 1.3
+    }
+   }
+  ]
+ },
+ {
+  "id": "tower_w",
+  "name": "Torre Oeste",
+  "kind": "tower",
+  "description": "Torre de vigia com arremessadores de lança. Atira sozinha nos inimigos que chegam perto.",
+  "levels": [
+   {
+    "cost": [
+     {
+      "item": "wood",
+      "qty": 14
+     },
+     {
+      "item": "flint",
+      "qty": 6
+     }
+    ],
+    "requiresBuilding": {
+     "id": "palisade",
+     "level": 1
+    },
+    "stats": {
+     "towerDamage": 14,
+     "towerRange": 210,
+     "towerCooldown": 1.7
+    }
+   },
+   {
+    "cost": [
+     {
+      "item": "wood",
+      "qty": 24
+     },
+     {
+      "item": "flint",
+      "qty": 10
+     },
+     {
+      "item": "big_bone",
+      "qty": 4
+     }
+    ],
+    "stats": {
+     "towerDamage": 24,
+     "towerRange": 225,
+     "towerCooldown": 1.5
+    }
+   },
+   {
+    "cost": [
+     {
+      "item": "wood",
+      "qty": 36
+     },
+     {
+      "item": "obsidian",
+      "qty": 4
+     },
+     {
+      "item": "big_bone",
+      "qty": 8
+     }
+    ],
+    "stats": {
+     "towerDamage": 38,
+     "towerRange": 245,
+     "towerCooldown": 1.3
+    }
+   }
+  ]
+ },
+ {
+  "id": "forge",
+  "name": "Forja de Pedra",
+  "kind": "forge",
+  "description": "Bancada de pedra com fogo constante. Fabrica armas melhores com sílex, ossos, garras e presas.",
+  "levels": [
+   {
+    "cost": [
+     {
+      "item": "wood",
+      "qty": 20
+     },
+     {
+      "item": "flint",
+      "qty": 20
+     }
+    ],
+    "requiresBuilding": {
+     "id": "palisade",
+     "level": 1
+    }
+   },
+   {
+    "cost": [
+     {
+      "item": "wood",
+      "qty": 40
+     },
+     {
+      "item": "flint",
+      "qty": 30
+     },
+     {
+      "item": "hide",
+      "qty": 6
+     },
+     {
+      "item": "big_bone",
+      "qty": 4
+     }
+    ]
+   },
+   {
+    "cost": [
+     {
+      "item": "obsidian",
+      "qty": 8
+     },
+     {
+      "item": "big_bone",
+      "qty": 8
+     },
+     {
+      "item": "dino_scale",
+      "qty": 6
+     }
+    ],
+    "requiresQuest": "main_spino"
+   }
+  ]
+ },
+ {
+  "id": "barracks",
+  "name": "Cabana dos Guardas",
+  "kind": "barracks",
+  "description": "Alojamento dos guerreiros da tribo. Cada nível recruta mais um guarda, que defende a aldeia e ajuda você nas hordas.",
+  "levels": [
+   {
+    "cost": [
+     {
+      "item": "wood",
+      "qty": 24
+     },
+     {
+      "item": "hide",
+      "qty": 6
+     }
+    ],
+    "requiresBuilding": {
+     "id": "palisade",
+     "level": 1
+    },
+    "stats": {
+     "guards": 1
+    }
+   },
+   {
+    "cost": [
+     {
+      "item": "wood",
+      "qty": 36
+     },
+     {
+      "item": "hide",
+      "qty": 10
+     },
+     {
+      "item": "big_bone",
+      "qty": 6
+     }
+    ],
+    "stats": {
+     "guards": 2
+    }
+   },
+   {
+    "cost": [
+     {
+      "item": "wood",
+      "qty": 50
+     },
+     {
+      "item": "hide",
+      "qty": 16
+     },
+     {
+      "item": "big_bone",
+      "qty": 10
+     },
+     {
+      "item": "dino_scale",
+      "qty": 6
+     }
+    ],
+    "stats": {
+     "guards": 3
+    }
+   }
+  ]
+ },
+ {
+  "id": "tannery",
+  "name": "Curtume",
+  "kind": "tannery",
+  "description": "Armações com peles esticadas. Fabrica armaduras, botas e escudos.",
+  "levels": [
+   {
+    "cost": [
+     {
+      "item": "wood",
+      "qty": 16
+     },
+     {
+      "item": "hide",
+      "qty": 6
+     },
+     {
+      "item": "flint",
+      "qty": 6
+     }
+    ],
+    "requiresBuilding": {
+     "id": "palisade",
+     "level": 1
+    }
+   },
+   {
+    "cost": [
+     {
+      "item": "wood",
+      "qty": 30
+     },
+     {
+      "item": "hide",
+      "qty": 12
+     },
+     {
+      "item": "dino_scale",
+      "qty": 4
+     }
+    ]
+   },
+   {
+    "cost": [
+     {
+      "item": "hide",
+      "qty": 20
+     },
+     {
+      "item": "dino_scale",
+      "qty": 10
+     },
+     {
+      "item": "spino_sail",
+      "qty": 1
+     }
+    ],
+    "requiresQuest": "main_spino"
+   }
+  ]
+ },
+ {
+  "id": "altar",
+  "name": "Altar da Brasa",
+  "kind": "altar",
+  "description": "Altar sagrado onde a Brasa Mãe é honrada. Prepara pastas e amuletos e fortalece a Brasa contra os ataques.",
+  "levels": [
+   {
+    "cost": [
+     {
+      "item": "wood",
+      "qty": 12
+     },
+     {
+      "item": "amber",
+      "qty": 2
+     },
+     {
+      "item": "flint",
+      "qty": 10
+     }
+    ],
+    "requiresQuest": "main_bones"
+   },
+   {
+    "cost": [
+     {
+      "item": "amber",
+      "qty": 6
+     },
+     {
+      "item": "obsidian",
+      "qty": 8
+     },
+     {
+      "item": "big_bone",
+      "qty": 6
+     }
+    ],
+    "requiresQuest": "main_ritual"
+   }
+  ]
+ },
+ {
+  "id": "depot",
+  "name": "Depósito da Tribo",
+  "kind": "depot",
+  "description": "Celeiro onde a tribo guarda recursos. Os materiais guardados contam sozinhos para construir e fabricar, então a sua bolsa fica livre. Cada nível aumenta o espaço (40/80/140).",
+  "levels": [
+   {
+    "cost": [
+     {
+      "item": "wood",
+      "qty": 20
+     },
+     {
+      "item": "hide",
+      "qty": 4
+     }
+    ],
+    "requiresQuest": "main_firstday"
+   },
+   {
+    "cost": [
+     {
+      "item": "wood",
+      "qty": 40
+     },
+     {
+      "item": "hide",
+      "qty": 8
+     },
+     {
+      "item": "flint",
+      "qty": 10
+     }
+    ]
+   },
+   {
+    "cost": [
+     {
+      "item": "wood",
+      "qty": 70
+     },
+     {
+      "item": "big_bone",
+      "qty": 8
+     },
+     {
+      "item": "dino_scale",
+      "qty": 4
+     }
+    ],
+    "requiresQuest": "main_raid1"
+   }
+  ]
+ }
+]

@@ -1,0 +1,184 @@
+[
+ {
+  "id": "raid1",
+  "name": "A Noite do Rugido",
+  "waves": [
+   {
+    "creature": "compy",
+    "count": 8
+   },
+   {
+    "creature": "raptor",
+    "count": 2
+   }
+  ],
+  "reward": {
+   "xp": 160,
+   "gold": 50,
+   "items": [
+    {
+     "id": "hide",
+     "qty": 3
+    }
+   ]
+  }
+ },
+ {
+  "id": "raid2",
+  "name": "Garras ao Anoitecer",
+  "waves": [
+   {
+    "creature": "raptor",
+    "count": 6
+   },
+   {
+    "creature": "compy",
+    "count": 6
+   }
+  ],
+  "reward": {
+   "xp": 240,
+   "gold": 80,
+   "items": [
+    {
+     "id": "big_bone",
+     "qty": 3
+    },
+    {
+     "id": "hide",
+     "qty": 3
+    }
+   ]
+  }
+ },
+ {
+  "id": "raid3",
+  "name": "Dentes na Escuridão",
+  "waves": [
+   {
+    "creature": "raptor",
+    "count": 5
+   },
+   {
+    "creature": "smilodon",
+    "count": 3
+   }
+  ],
+  "reward": {
+   "xp": 340,
+   "gold": 110,
+   "items": [
+    {
+     "id": "saber_fang",
+     "qty": 2
+    },
+    {
+     "id": "hide",
+     "qty": 4
+    }
+   ]
+  }
+ },
+ {
+  "id": "raid4",
+  "name": "A Debandada",
+  "waves": [
+   {
+    "creature": "trike",
+    "count": 4
+   },
+   {
+    "creature": "raptor",
+    "count": 5
+   },
+   {
+    "creature": "smilodon",
+    "count": 2
+   }
+  ],
+  "reward": {
+   "xp": 460,
+   "gold": 150,
+   "items": [
+    {
+     "id": "trike_horn",
+     "qty": 2
+    },
+    {
+     "id": "dino_scale",
+     "qty": 3
+    }
+   ]
+  }
+ },
+ {
+  "id": "raid5",
+  "name": "Sombras do Pântano",
+  "waves": [
+   {
+    "creature": "dilo",
+    "count": 6,
+    "power": 1.2
+   },
+   {
+    "creature": "raptor",
+    "count": 6,
+    "power": 1.2
+   },
+   {
+    "creature": "smilodon",
+    "count": 3,
+    "power": 1.2
+   }
+  ],
+  "reward": {
+   "xp": 620,
+   "gold": 190,
+   "items": [
+    {
+     "id": "amber",
+     "qty": 2
+    },
+    {
+     "id": "dino_scale",
+     "qty": 4
+    }
+   ]
+  }
+ },
+ {
+  "id": "raid6",
+  "name": "O Rei Desce a Montanha",
+  "waves": [
+   {
+    "creature": "trex",
+    "count": 1,
+    "power": 1.1
+   },
+   {
+    "creature": "raptor",
+    "count": 8,
+    "power": 1.3
+   },
+   {
+    "creature": "smilodon",
+    "count": 4,
+    "power": 1.3
+   }
+  ],
+  "reward": {
+   "xp": 900,
+   "gold": 260,
+   "items": [
+    {
+     "id": "trex_tooth",
+     "qty": 1
+    },
+    {
+     "id": "big_bone",
+     "qty": 5
+    }
+   ]
+  }
+ }
+]

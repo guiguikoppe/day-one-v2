@@ -1,0 +1,416 @@
+[
+ {
+  "id": "r_flint_knife",
+  "result": "flint_knife",
+  "qty": 1,
+  "station": "forge",
+  "minLevel": 1,
+  "ingredients": [
+   {
+    "item": "flint",
+    "qty": 3
+   },
+   {
+    "item": "wood",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "r_sling",
+  "result": "hunter_sling",
+  "qty": 1,
+  "station": "forge",
+  "minLevel": 1,
+  "ingredients": [
+   {
+    "item": "wood",
+    "qty": 2
+   },
+   {
+    "item": "hide",
+    "qty": 2
+   },
+   {
+    "item": "flint",
+    "qty": 2
+   }
+  ]
+ },
+ {
+  "id": "r_maul",
+  "result": "stone_maul",
+  "qty": 1,
+  "station": "forge",
+  "minLevel": 1,
+  "ingredients": [
+   {
+    "item": "wood",
+    "qty": 4
+   },
+   {
+    "item": "flint",
+    "qty": 8
+   },
+   {
+    "item": "big_bone",
+    "qty": 2
+   }
+  ]
+ },
+ {
+  "id": "r_claw_blade",
+  "result": "claw_blade",
+  "qty": 1,
+  "station": "forge",
+  "minLevel": 1,
+  "ingredients": [
+   {
+    "item": "raptor_claw",
+    "qty": 4
+   },
+   {
+    "item": "wood",
+    "qty": 2
+   },
+   {
+    "item": "hide",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "r_fang_spear",
+  "result": "fang_spear",
+  "qty": 1,
+  "station": "forge",
+  "minLevel": 2,
+  "ingredients": [
+   {
+    "item": "saber_fang",
+    "qty": 3
+   },
+   {
+    "item": "wood",
+    "qty": 4
+   },
+   {
+    "item": "hide",
+    "qty": 2
+   }
+  ]
+ },
+ {
+  "id": "r_obsidian_axe",
+  "result": "obsidian_axe",
+  "qty": 1,
+  "station": "forge",
+  "minLevel": 2,
+  "ingredients": [
+   {
+    "item": "obsidian",
+    "qty": 6
+   },
+   {
+    "item": "wood",
+    "qty": 3
+   },
+   {
+    "item": "hide",
+    "qty": 2
+   }
+  ]
+ },
+ {
+  "id": "r_rex_cleaver",
+  "result": "rex_cleaver",
+  "qty": 1,
+  "station": "forge",
+  "minLevel": 3,
+  "ingredients": [
+   {
+    "item": "trex_tooth",
+    "qty": 3
+   },
+   {
+    "item": "obsidian",
+    "qty": 6
+   },
+   {
+    "item": "big_bone",
+    "qty": 4
+   }
+  ]
+ },
+ {
+  "id": "r_hide_boots",
+  "result": "hide_boots",
+  "qty": 1,
+  "station": "tannery",
+  "minLevel": 1,
+  "ingredients": [
+   {
+    "item": "hide",
+    "qty": 3
+   }
+  ]
+ },
+ {
+  "id": "r_wood_shield",
+  "result": "wood_shield",
+  "qty": 1,
+  "station": "tannery",
+  "minLevel": 1,
+  "ingredients": [
+   {
+    "item": "wood",
+    "qty": 6
+   },
+   {
+    "item": "hide",
+    "qty": 2
+   }
+  ]
+ },
+ {
+  "id": "r_bone_plate",
+  "result": "bone_plate",
+  "qty": 1,
+  "station": "tannery",
+  "minLevel": 1,
+  "ingredients": [
+   {
+    "item": "big_bone",
+    "qty": 6
+   },
+   {
+    "item": "hide",
+    "qty": 4
+   }
+  ]
+ },
+ {
+  "id": "r_horn_helm",
+  "result": "horn_helm",
+  "qty": 1,
+  "station": "tannery",
+  "minLevel": 1,
+  "ingredients": [
+   {
+    "item": "trike_horn",
+    "qty": 3
+   },
+   {
+    "item": "hide",
+    "qty": 2
+   }
+  ]
+ },
+ {
+  "id": "r_raptor_boots",
+  "result": "raptor_boots",
+  "qty": 1,
+  "station": "tannery",
+  "minLevel": 2,
+  "ingredients": [
+   {
+    "item": "raptor_claw",
+    "qty": 4
+   },
+   {
+    "item": "hide",
+    "qty": 4
+   },
+   {
+    "item": "dino_scale",
+    "qty": 2
+   }
+  ]
+ },
+ {
+  "id": "r_scale_mail",
+  "result": "scale_mail",
+  "qty": 1,
+  "station": "tannery",
+  "minLevel": 2,
+  "ingredients": [
+   {
+    "item": "dino_scale",
+    "qty": 10
+   },
+   {
+    "item": "hide",
+    "qty": 6
+   }
+  ]
+ },
+ {
+  "id": "r_trike_shield",
+  "result": "trike_shield",
+  "qty": 1,
+  "station": "tannery",
+  "minLevel": 2,
+  "ingredients": [
+   {
+    "item": "trike_horn",
+    "qty": 4
+   },
+   {
+    "item": "hide",
+    "qty": 4
+   },
+   {
+    "item": "dino_scale",
+    "qty": 4
+   }
+  ]
+ },
+ {
+  "id": "r_rex_helm",
+  "result": "rex_helm",
+  "qty": 1,
+  "station": "tannery",
+  "minLevel": 3,
+  "ingredients": [
+   {
+    "item": "trex_tooth",
+    "qty": 3
+   },
+   {
+    "item": "big_bone",
+    "qty": 6
+   }
+  ]
+ },
+ {
+  "id": "r_rex_mantle",
+  "result": "rex_mantle",
+  "qty": 1,
+  "station": "tannery",
+  "minLevel": 3,
+  "ingredients": [
+   {
+    "item": "hide",
+    "qty": 8
+   },
+   {
+    "item": "dino_scale",
+    "qty": 12
+   },
+   {
+    "item": "spino_sail",
+    "qty": 1
+   },
+   {
+    "item": "trex_tooth",
+    "qty": 2
+   }
+  ]
+ },
+ {
+  "id": "r_greater_salve",
+  "result": "greater_salve",
+  "qty": 1,
+  "station": "altar",
+  "minLevel": 1,
+  "ingredients": [
+   {
+    "item": "healing_salve",
+    "qty": 2
+   },
+   {
+    "item": "herb",
+    "qty": 4
+   },
+   {
+    "item": "amber",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "r_hunter_stew",
+  "result": "hunter_stew",
+  "qty": 1,
+  "station": "altar",
+  "minLevel": 1,
+  "ingredients": [
+   {
+    "item": "raw_meat",
+    "qty": 3
+   },
+   {
+    "item": "herb",
+    "qty": 2
+   }
+  ]
+ },
+ {
+  "id": "r_amber_charm",
+  "result": "amber_charm",
+  "qty": 1,
+  "station": "altar",
+  "minLevel": 1,
+  "ingredients": [
+   {
+    "item": "amber",
+    "qty": 3
+   },
+   {
+    "item": "saber_fang",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "r_fang_necklace",
+  "result": "fang_necklace",
+  "qty": 1,
+  "station": "altar",
+  "minLevel": 1,
+  "ingredients": [
+   {
+    "item": "saber_fang",
+    "qty": 4
+   },
+   {
+    "item": "hide",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "r_magma_charm",
+  "result": "magma_charm",
+  "qty": 1,
+  "station": "altar",
+  "minLevel": 2,
+  "ingredients": [
+   {
+    "item": "magma_heart",
+    "qty": 1
+   },
+   {
+    "item": "obsidian",
+    "qty": 4
+   }
+  ]
+ },
+ {
+  "id": "r_antidote",
+  "result": "antidote",
+  "qty": 2,
+  "station": "altar",
+  "minLevel": 1,
+  "ingredients": [
+   {
+    "item": "swamp_lotus",
+    "qty": 2
+   },
+   {
+    "item": "herb",
+    "qty": 2
+   }
+  ]
+ }
+]

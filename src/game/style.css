@@ -1,0 +1,11 @@
+
+/* ---------- inventário: ferramentas, depósito, status ---------- */
+.invtools { display: flex; align-items: center; gap: 8px; margin: -4px 0 8px; } .invtools .muted { margin-right: auto; font-size: 13px; }
+.btn.danger { background: linear-gradient(180deg, #a83a2a, #6a1a10); border-color: #e0634a; }
+.hint2 { flex-basis: 100%; font-size: 11px; }
+.grid.wide { grid-template-columns: repeat(8, 46px); gap: 5px; } .grid.wide .slot { width: 46px; height: 46px; } .grid.wide .slot img { width: 30px; height: 30px; }
+.grid.bag { grid-template-columns: repeat(6, 46px); gap: 5px; } .grid.bag .slot { width: 46px; height: 46px; } .grid.bag .slot img { width: 30px; height: 30px; }
+.depot-head { display: flex; align-items: center; gap: 10px; margin-bottom: 8px; } .depot-head .muted { margin-right: auto; }
+.hud-status { position: absolute; left: 74px; top: 126px; display: flex; gap: 6px; flex-wrap: wrap; width: 260px; }
+.stbadge { padding: 2px 8px; border-radius: 10px; font-size: 12px; border: 1px solid #0a0604; text-shadow: 0 1px 2px #000; }
+.stbadge.bleed { background: #8a1a22; } .stbadge.poison { background: #4a7a22; } .stbadge.stun { background: #8a7a1a; } .stbadge.slow { background: #3a5a8a; } .stbadge.cd { background: #3a2a1a; color: #e8dcc0; }

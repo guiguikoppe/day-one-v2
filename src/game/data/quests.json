@@ -1,0 +1,940 @@
+[
+ {
+  "id": "main_firstday",
+  "type": "main",
+  "title": "O Primeiro Dia",
+  "description": "A anciã Ugra pediu ajuda para proteger a Aldeia da Brasa. Fale com o vigia Torg e afaste os pequenos Compsognathus que rondam as plantações.",
+  "giver": "ugra",
+  "turnIn": "ugra",
+  "objectives": [
+   {
+    "id": "o1",
+    "type": "talk",
+    "target": "torg",
+    "count": 1,
+    "text": "Falar com o vigia Torg"
+   },
+   {
+    "id": "o2",
+    "type": "kill",
+    "target": "compy",
+    "count": 3,
+    "text": "Afastar Compsognathus"
+   }
+  ],
+  "rewards": {
+   "xp": 70,
+   "gold": 30,
+   "items": [
+    {
+     "id": "hide_vest",
+     "qty": 1
+    },
+    {
+     "id": "healing_salve",
+     "qty": 2
+    }
+   ]
+  }
+ },
+ {
+  "id": "side_herbs",
+  "type": "side",
+  "title": "Ervas para Nema",
+  "description": "A curandeira Nema está sem Ervas Medicinais para as pastas curativas. Colete 5 delas pelos campos e pela selva e entregue a ela.",
+  "giver": "nema",
+  "turnIn": "nema",
+  "objectives": [
+   {
+    "id": "o1",
+    "type": "collect",
+    "target": "herb",
+    "count": 5,
+    "text": "Coletar Ervas Medicinais",
+    "consume": true
+   }
+  ],
+  "rewards": {
+   "xp": 40,
+   "gold": 20,
+   "items": [
+    {
+     "id": "healing_salve",
+     "qty": 3
+    }
+   ]
+  }
+ },
+ {
+  "id": "main_raptors",
+  "type": "main",
+  "title": "Garras na Selva",
+  "description": "Um bando de Velociraptors tomou a Selva Antiga, a oeste da aldeia. O caçador Brakk quer o bando reduzido antes que ataque a tribo.",
+  "giver": "brakk",
+  "turnIn": "brakk",
+  "requires": "main_firstday",
+  "objectives": [
+   {
+    "id": "o1",
+    "type": "kill",
+    "target": "raptor",
+    "count": 4,
+    "text": "Abater Velociraptors"
+   }
+  ],
+  "rewards": {
+   "xp": 140,
+   "gold": 60,
+   "items": [
+    {
+     "id": "bone_spear",
+     "qty": 1
+    },
+    {
+     "id": "skull_helm",
+     "qty": 1
+    }
+   ]
+  }
+ },
+ {
+  "id": "side_monoliths",
+  "type": "side",
+  "title": "Sussurros dos Monólitos",
+  "description": "O pintor de cavernas Oru sente algo nos Monólitos Ancestrais, no fim da trilha de pedra. Vá até lá e volte para contar o que sentiu.",
+  "giver": "oru",
+  "turnIn": "oru",
+  "objectives": [
+   {
+    "id": "o1",
+    "type": "visit",
+    "target": "monolitos",
+    "count": 1,
+    "text": "Visitar os Monólitos Ancestrais"
+   }
+  ],
+  "rewards": {
+   "xp": 90,
+   "gold": 40,
+   "items": [
+    {
+     "id": "tooth_amulet",
+     "qty": 1
+    }
+   ]
+  }
+ },
+ {
+  "id": "main_trex",
+  "type": "main",
+  "title": "O Rei da Montanha",
+  "description": "Um Tiranossauro Rex ronda as Montanhas de Cinzas e ameaça toda a tribo. Só um caçador experiente pode derrubá-lo. Prepare-se bem: leve pastas curativas e carne assada.",
+  "giver": "ugra",
+  "turnIn": "ugra",
+  "requires": "main_raptors",
+  "objectives": [
+   {
+    "id": "o1",
+    "type": "kill",
+    "target": "trex",
+    "count": 1,
+    "text": "Derrotar o Tiranossauro Rex"
+   }
+  ],
+  "rewards": {
+   "xp": 260,
+   "gold": 120,
+   "items": [
+    {
+     "id": "stone_axe",
+     "qty": 1
+    },
+    {
+     "id": "healing_salve",
+     "qty": 3
+    }
+   ]
+  }
+ },
+ {
+  "id": "main_palisade",
+  "type": "main",
+  "title": "Muros de Madeira",
+  "description": "O rugido do Rei Tirano espalhou o medo entre as feras. À noite, hordas descem das montanhas e das selvas até a aldeia. Torg quer erguer uma paliçada: abra o menu da Aldeia (tecla V), junte lenha e sílex e construa o primeiro nível.",
+  "giver": "torg",
+  "turnIn": "torg",
+  "requires": "main_trex",
+  "objectives": [
+   {
+    "id": "o1",
+    "type": "build",
+    "target": "palisade",
+    "count": 1,
+    "text": "Construir a Paliçada"
+   }
+  ],
+  "rewards": {
+   "xp": 120,
+   "gold": 60,
+   "items": [
+    {
+     "id": "healing_salve",
+     "qty": 3
+    }
+   ]
+  }
+ },
+ {
+  "id": "main_raid1",
+  "type": "main",
+  "title": "A Noite do Rugido",
+  "description": "Fumaça preta nas montanhas: a primeira horda marcha rumo à Brasa Mãe. A capitã Kaia pede que você construa uma torre de vigia e defenda a aldeia durante o ataque. Mate os invasores antes que apaguem a Brasa!",
+  "giver": "kaia",
+  "turnIn": "kaia",
+  "requires": "main_palisade",
+  "objectives": [
+   {
+    "id": "o1",
+    "type": "build",
+    "target": "tower",
+    "count": 1,
+    "text": "Construir uma Torre de Vigia"
+   },
+   {
+    "id": "o2",
+    "type": "raid",
+    "target": "any",
+    "count": 1,
+    "text": "Sobreviver ao primeiro ataque à aldeia"
+   }
+  ],
+  "rewards": {
+   "xp": 240,
+   "gold": 90,
+   "items": [
+    {
+     "id": "wood_shield",
+     "qty": 1
+    },
+    {
+     "id": "healing_salve",
+     "qty": 2
+    }
+   ]
+  }
+ },
+ {
+  "id": "main_forge",
+  "type": "main",
+  "title": "O Fogo do Artesão",
+  "description": "O artesão Tuk só trabalha se tiver uma forja de verdade. Construa a Forja de Pedra e ele passa a fabricar armas para a tribo.",
+  "giver": "tuk",
+  "turnIn": "tuk",
+  "requires": "main_raid1",
+  "objectives": [
+   {
+    "id": "o1",
+    "type": "build",
+    "target": "forge",
+    "count": 1,
+    "text": "Construir a Forja de Pedra"
+   }
+  ],
+  "rewards": {
+   "xp": 220,
+   "gold": 70,
+   "items": [
+    {
+     "id": "flint",
+     "qty": 10
+    },
+    {
+     "id": "flint_knife",
+     "qty": 1
+    }
+   ]
+  }
+ },
+ {
+  "id": "side_towers",
+  "type": "side",
+  "title": "Olhos nas Torres",
+  "description": "Kaia quer a aldeia vigiada por todos os lados. Construa pelo menos duas torres de vigia.",
+  "giver": "kaia",
+  "turnIn": "kaia",
+  "requires": "main_raid1",
+  "objectives": [
+   {
+    "id": "o1",
+    "type": "build",
+    "target": "tower",
+    "count": 2,
+    "text": "Construir duas Torres de Vigia"
+   }
+  ],
+  "rewards": {
+   "xp": 150,
+   "gold": 60,
+   "items": [
+    {
+     "id": "hide",
+     "qty": 4
+    }
+   ]
+  }
+ },
+ {
+  "id": "side_guards",
+  "type": "side",
+  "title": "Guardas da Tribo",
+  "description": "Sozinha, a Brasa não se defende. Construa a Cabana dos Guardas para recrutar guerreiros que lutam ao seu lado.",
+  "giver": "kaia",
+  "turnIn": "kaia",
+  "requires": "main_raid1",
+  "objectives": [
+   {
+    "id": "o1",
+    "type": "build",
+    "target": "barracks",
+    "count": 1,
+    "text": "Construir a Cabana dos Guardas"
+   }
+  ],
+  "rewards": {
+   "xp": 160,
+   "gold": 70,
+   "items": [
+    {
+     "id": "hide_boots",
+     "qty": 1
+    }
+   ]
+  }
+ },
+ {
+  "id": "main_swamp",
+  "type": "main",
+  "title": "Febre do Pântano",
+  "description": "Uma febre se espalha pela tribo, trazida pelos mosquitos do pântano a sudeste. Nema precisa de Lótus do Pântano para a cura, e os dilofossauros que cospem veneno guardam as águas.",
+  "giver": "nema",
+  "turnIn": "nema",
+  "requires": "main_forge",
+  "objectives": [
+   {
+    "id": "o1",
+    "type": "collect",
+    "target": "swamp_lotus",
+    "count": 6,
+    "text": "Colher Lótus do Pântano",
+    "consume": true
+   },
+   {
+    "id": "o2",
+    "type": "kill",
+    "target": "dilo",
+    "count": 4,
+    "text": "Abater Dilofossauros"
+   }
+  ],
+  "rewards": {
+   "xp": 320,
+   "gold": 100,
+   "items": [
+    {
+     "id": "amber_charm",
+     "qty": 1
+    }
+   ]
+  }
+ },
+ {
+  "id": "side_obsidian",
+  "type": "side",
+  "title": "Vidro Vulcânico",
+  "description": "Tuk sonha com lâminas de obsidiana, o vidro negro das Montanhas de Cinzas. Traga 6 pedaços.",
+  "giver": "tuk",
+  "turnIn": "tuk",
+  "requires": "main_forge",
+  "objectives": [
+   {
+    "id": "o1",
+    "type": "collect",
+    "target": "obsidian",
+    "count": 6,
+    "text": "Coletar Obsidiana",
+    "consume": true
+   }
+  ],
+  "rewards": {
+   "xp": 260,
+   "gold": 120,
+   "items": [
+    {
+     "id": "greater_salve",
+     "qty": 2
+    }
+   ]
+  }
+ },
+ {
+  "id": "main_spino",
+  "type": "main",
+  "title": "O Gigante do Pântano",
+  "description": "A xamã Zul diz que a febre nasce do covil do Espinossauro, um gigante que envenena a água. Derrube-o e traga o fragmento de totem que ele guarda.",
+  "giver": "zul",
+  "turnIn": "zul",
+  "requires": "main_swamp",
+  "objectives": [
+   {
+    "id": "o1",
+    "type": "kill",
+    "target": "spino",
+    "count": 1,
+    "text": "Derrotar o Espinossauro"
+   },
+   {
+    "id": "o2",
+    "type": "collect",
+    "target": "totem_fragment_swamp",
+    "count": 1,
+    "text": "Recuperar o Fragmento do Totem: Pântano"
+   }
+  ],
+  "rewards": {
+   "xp": 700,
+   "gold": 200,
+   "items": [
+    {
+     "id": "raptor_boots",
+     "qty": 1
+    },
+    {
+     "id": "dino_scale",
+     "qty": 6
+    }
+   ]
+  }
+ },
+ {
+  "id": "side_venom",
+  "type": "side",
+  "title": "Veneno para a Xamã",
+  "description": "Zul usa a glândula dos dilofossauros em seus unguentos. Traga 5 glândulas de veneno.",
+  "giver": "zul",
+  "turnIn": "zul",
+  "requires": "main_forge",
+  "objectives": [
+   {
+    "id": "o1",
+    "type": "collect",
+    "target": "venom_gland",
+    "count": 5,
+    "text": "Coletar Glândulas de Veneno",
+    "consume": true
+   }
+  ],
+  "rewards": {
+   "xp": 240,
+   "gold": 80,
+   "items": [
+    {
+     "id": "greater_salve",
+     "qty": 2
+    }
+   ]
+  }
+ },
+ {
+  "id": "main_bones",
+  "type": "main",
+  "title": "O Ossuário dos Gigantes",
+  "description": "Oru tem sonhado com ossos enormes: o Cemitério dos Gigantes, a leste, guarda o segundo fragmento do totem, vigiado pelo Anquilossauro Ancião, que ninguém jamais derrubou.",
+  "giver": "oru",
+  "turnIn": "oru",
+  "requires": "main_spino",
+  "objectives": [
+   {
+    "id": "o1",
+    "type": "kill",
+    "target": "ankylo_elder",
+    "count": 1,
+    "text": "Derrotar o Anquilossauro Ancião"
+   },
+   {
+    "id": "o2",
+    "type": "collect",
+    "target": "totem_fragment_bones",
+    "count": 1,
+    "text": "Recuperar o Fragmento do Totem: Ossos"
+   }
+  ],
+  "rewards": {
+   "xp": 900,
+   "gold": 240,
+   "items": [
+    {
+     "id": "fang_necklace",
+     "qty": 1
+    },
+    {
+     "id": "amber",
+     "qty": 3
+    }
+   ]
+  }
+ },
+ {
+  "id": "main_ritual",
+  "type": "main",
+  "title": "O Ritual da Brasa",
+  "description": "Com os dois fragmentos, Ugra pode despertar o poder da Brasa Mãe. Construa o Altar da Brasa na aldeia e avance até a entrada da Caldeira, a nordeste, para ver com os próprios olhos o que desperta no vulcão.",
+  "giver": "ugra",
+  "turnIn": "ugra",
+  "requires": "main_bones",
+  "objectives": [
+   {
+    "id": "o1",
+    "type": "build",
+    "target": "altar",
+    "count": 1,
+    "text": "Construir o Altar da Brasa"
+   },
+   {
+    "id": "o2",
+    "type": "visit",
+    "target": "caldeira_entrada",
+    "count": 1,
+    "text": "Avistar a Caldeira do Vulcão"
+   }
+  ],
+  "rewards": {
+   "xp": 500,
+   "gold": 200,
+   "items": [
+    {
+     "id": "amber",
+     "qty": 3
+    },
+    {
+     "id": "greater_salve",
+     "qty": 3
+    }
+   ]
+  }
+ },
+ {
+  "id": "main_volcano",
+  "type": "main",
+  "title": "O Coração da Montanha",
+  "description": "O vulcão está acordando, e quem o desperta é o Rex Alfa, um tiranossauro de couro cor de brasa que ronda o coração da Caldeira. Derrube-o e traga o Coração de Magma. É a última caçada do Primeiro Dia.",
+  "giver": "ugra",
+  "turnIn": "ugra",
+  "requires": "main_ritual",
+  "objectives": [
+   {
+    "id": "o1",
+    "type": "kill",
+    "target": "rex_alpha",
+    "count": 1,
+    "text": "Derrotar o Rex Alfa, Rei da Caldeira"
+   },
+   {
+    "id": "o2",
+    "type": "collect",
+    "target": "magma_heart",
+    "count": 1,
+    "text": "Trazer o Coração de Magma"
+   }
+  ],
+  "rewards": {
+   "xp": 2000,
+   "gold": 600,
+   "items": [
+    {
+     "id": "rex_cleaver",
+     "qty": 1
+    },
+    {
+     "id": "greater_salve",
+     "qty": 5
+    }
+   ]
+  }
+ },
+ {
+  "id": "side_giants",
+  "type": "side",
+  "title": "Caça aos Gigantes",
+  "description": "O estoque de carne da tribo está acabando. Brakk quer 5 tricerátops abatidos nos campos ao sul. Cuidado: eles só atacam se provocados, mas atacam com força.",
+  "giver": "brakk",
+  "turnIn": "brakk",
+  "requires": "main_raptors",
+  "objectives": [
+   {
+    "id": "o1",
+    "type": "kill",
+    "target": "trike",
+    "count": 5,
+    "text": "Abater Tricerátops"
+   }
+  ],
+  "rewards": {
+   "xp": 260,
+   "gold": 90,
+   "items": [
+    {
+     "id": "horn_helm",
+     "qty": 1
+    }
+   ]
+  }
+ },
+ {
+  "id": "side_meat",
+  "type": "side",
+  "title": "Carne para o Inverno",
+  "description": "Nema quer carne crua para os ensopados da tribo. Traga 12 pedaços (cozinhe o resto na fogueira).",
+  "giver": "nema",
+  "turnIn": "nema",
+  "requires": "main_forge",
+  "objectives": [
+   {
+    "id": "o1",
+    "type": "collect",
+    "target": "raw_meat",
+    "count": 12,
+    "text": "Entregar Carne Crua",
+    "consume": true
+   }
+  ],
+  "rewards": {
+   "xp": 150,
+   "gold": 80,
+   "items": [
+    {
+     "id": "hunter_stew",
+     "qty": 3
+    }
+   ]
+  }
+ },
+ {
+  "id": "side_depot",
+  "type": "side",
+  "title": "Um Lugar para Guardar",
+  "description": "Sua bolsa vive cheia, e Torg sabe a solução: o Depósito da Tribo. Construa-o na aldeia (menu da Aldeia, tecla V). Depois, o que você guardar lá conta para construir e fabricar, e ainda dá para vender o que sobrar.",
+  "giver": "torg",
+  "turnIn": "torg",
+  "requires": "main_firstday",
+  "objectives": [
+   {
+    "id": "o1",
+    "type": "build",
+    "target": "depot",
+    "count": 1,
+    "text": "Construir o Depósito da Tribo"
+   }
+  ],
+  "rewards": {
+   "xp": 90,
+   "gold": 30,
+   "items": [
+    {
+     "id": "hide",
+     "qty": 4
+    }
+   ]
+  }
+ },
+ {
+  "id": "side_deposit",
+  "type": "side",
+  "title": "Estoque da Tribo",
+  "description": "Ayo quer ver o depósito cheio. Guarde 60 itens nele (tecla B, ou peça a Ayo). Recursos de missões ativas ficam na bolsa automaticamente.",
+  "giver": "ayo",
+  "turnIn": "ayo",
+  "requires": "side_depot",
+  "objectives": [
+   {
+    "id": "o1",
+    "type": "deposit",
+    "target": "items",
+    "count": 60,
+    "text": "Guardar itens no depósito"
+   }
+  ],
+  "rewards": {
+   "xp": 150,
+   "gold": 60,
+   "items": [
+    {
+     "id": "amber",
+     "qty": 1
+    }
+   ]
+  }
+ },
+ {
+  "id": "side_cook",
+  "type": "side",
+  "title": "Primeiro Banquete",
+  "description": "Nema quer ensopado para a tribo inteira. Cozinhe 6 pedaços de carne crua numa fogueira (aperte E perto do fogo).",
+  "giver": "nema",
+  "turnIn": "nema",
+  "requires": "main_firstday",
+  "objectives": [
+   {
+    "id": "o1",
+    "type": "cook",
+    "target": "meat",
+    "count": 6,
+    "text": "Cozinhar carne na fogueira"
+   }
+  ],
+  "rewards": {
+   "xp": 100,
+   "gold": 40,
+   "items": [
+    {
+     "id": "hunter_stew",
+     "qty": 2
+    }
+   ]
+  }
+ },
+ {
+  "id": "side_craft",
+  "type": "side",
+  "title": "Mãos de Artesão",
+  "description": "Tuk quer ver se você tem mão boa. Fabrique 3 itens quaisquer nas oficinas da aldeia (tecla K).",
+  "giver": "tuk",
+  "turnIn": "tuk",
+  "requires": "main_forge",
+  "objectives": [
+   {
+    "id": "o1",
+    "type": "craft",
+    "target": "any",
+    "count": 3,
+    "text": "Fabricar itens"
+   }
+  ],
+  "rewards": {
+   "xp": 200,
+   "gold": 60,
+   "items": [
+    {
+     "id": "flint",
+     "qty": 10
+    }
+   ]
+  }
+ },
+ {
+  "id": "side_explore",
+  "type": "side",
+  "title": "Olhos do Vale",
+  "description": "Oru quer pintar o vale inteiro nas paredes da caverna. Descubra 8 locais (monólitos, covis, acampamentos, entradas...).",
+  "giver": "oru",
+  "turnIn": "oru",
+  "requires": "side_monoliths",
+  "objectives": [
+   {
+    "id": "o1",
+    "type": "explore",
+    "target": "any",
+    "count": 8,
+    "text": "Descobrir locais do vale"
+   }
+  ],
+  "rewards": {
+   "xp": 350,
+   "gold": 120,
+   "items": [
+    {
+     "id": "amber",
+     "qty": 3
+    }
+   ]
+  }
+ },
+ {
+  "id": "side_eggs",
+  "type": "side",
+  "title": "Ovos para a Tribo",
+  "description": "Às vezes surge um ninho de raptor longe da aldeia (aparece no minimapa). Brakk quer 3 ovos. Cuidado: a mãe não está longe.",
+  "giver": "brakk",
+  "turnIn": "brakk",
+  "requires": "main_raptors",
+  "objectives": [
+   {
+    "id": "o1",
+    "type": "collect",
+    "target": "raptor_egg",
+    "count": 3,
+    "text": "Pegar Ovos de Raptor",
+    "consume": true
+   }
+  ],
+  "rewards": {
+   "xp": 260,
+   "gold": 100,
+   "items": [
+    {
+     "id": "greater_salve",
+     "qty": 2
+    },
+    {
+     "id": "amber",
+     "qty": 1
+    }
+   ]
+  }
+ },
+ {
+  "id": "side_dimetro",
+  "type": "side",
+  "title": "Velas do Sol",
+  "description": "Zul usa as velas dos dimetrodontes nos unguentos. Traga 3 velas de dimetrodonte (margens do pântano e estrada leste).",
+  "giver": "zul",
+  "turnIn": "zul",
+  "requires": "main_swamp",
+  "objectives": [
+   {
+    "id": "o1",
+    "type": "collect",
+    "target": "dimetro_sail",
+    "count": 3,
+    "text": "Coletar Velas de Dimetrodonte",
+    "consume": true
+   }
+  ],
+  "rewards": {
+   "xp": 380,
+   "gold": 120,
+   "items": [
+    {
+     "id": "dino_scale",
+     "qty": 5
+    }
+   ]
+  }
+ },
+ {
+  "id": "side_scorp",
+  "type": "side",
+  "title": "Praga da Planície Ossária",
+  "description": "Escorpiões gigantes infestaram a Planície Ossária. O veneno deles é traiçoeiro: leve antídotos e abata 8.",
+  "giver": "brakk",
+  "turnIn": "brakk",
+  "requires": "main_spino",
+  "objectives": [
+   {
+    "id": "o1",
+    "type": "kill",
+    "target": "scorpion",
+    "count": 8,
+    "text": "Abater Escorpiões Gigantes"
+   }
+  ],
+  "rewards": {
+   "xp": 420,
+   "gold": 140,
+   "items": [
+    {
+     "id": "antidote",
+     "qty": 3
+    }
+   ]
+  }
+ },
+ {
+  "id": "side_galli",
+  "type": "side",
+  "title": "Caça Veloz",
+  "description": "Rok quer 5 gallimimus abatidos. Eles são rápidos e fogem. Cerque-os ou use a funda.",
+  "giver": "rok",
+  "turnIn": "rok",
+  "requires": "side_depot",
+  "objectives": [
+   {
+    "id": "o1",
+    "type": "kill",
+    "target": "galli",
+    "count": 5,
+    "text": "Abater Gallimimus"
+   }
+  ],
+  "rewards": {
+   "xp": 160,
+   "gold": 60,
+   "items": [
+    {
+     "id": "hunter_stew",
+     "qty": 2
+    }
+   ]
+  }
+ },
+ {
+  "id": "side_tier3",
+  "type": "side",
+  "title": "Uma Vila de Verdade",
+  "description": "Ugra quer ver a aldeia crescer: construa, melhore, traga novos moradores. Quando virar uma Vila Fortificada, a tribo comemora.",
+  "giver": "ugra",
+  "turnIn": "ugra",
+  "requires": "main_forge",
+  "objectives": [
+   {
+    "id": "o1",
+    "type": "tier",
+    "target": "tier",
+    "count": 3,
+    "text": "Aldeia no nível 3 (Vila Fortificada)"
+   }
+  ],
+  "rewards": {
+   "xp": 600,
+   "gold": 200,
+   "items": [
+    {
+     "id": "amber",
+     "qty": 2
+    },
+    {
+     "id": "greater_salve",
+     "qty": 3
+    }
+   ]
+  }
+ },
+ {
+  "id": "side_carno",
+  "type": "side",
+  "title": "O Chifre do Carnotauro",
+  "description": "O carnotauro investe em linha reta: desvie quando ele baixar a cabeça. Oru quer 2 chifres para pintar a caçada.",
+  "giver": "oru",
+  "turnIn": "oru",
+  "requires": "main_bones",
+  "objectives": [
+   {
+    "id": "o1",
+    "type": "collect",
+    "target": "carno_horn",
+    "count": 2,
+    "text": "Coletar Chifres de Carnotauro",
+    "consume": true
+   }
+  ],
+  "rewards": {
+   "xp": 500,
+   "gold": 160,
+   "items": [
+    {
+     "id": "bone_plate",
+     "qty": 1
+    }
+   ]
+  }
+ }
+]
